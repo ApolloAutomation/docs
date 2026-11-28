@@ -15,44 +15,6 @@ Every tab starts with a **Start here** card that lists your sensor's first steps
     - **Adding a zone closes History.** Pressing **Add whole-room zone** or **Add coverage zone** now closes the History replay first, as **Draw shape** does.
     - **A note when an LD2460 overrides a saved Ceiling.** If **Ceiling** is saved but the radar reports a side (wall) mount, **Map settings** now explains that Wall is used and how to change it: [Map settings says Ceiling is saved, but Wall is used](/products/general/setup/apollo-mmwave-mounting.md#ceiling-saved-but-wall-used).
 
-??? info "What's new in 2.5.1"
-
-    - **A ceiling map that fits.** On **Ceiling**, an LD2450's zone map is now short and wide around the strip the radar covers, instead of nearly square with empty space under the strip. It fits again when you change the heights, resize the card, or open and close **Expand**: [Mount an LD2450 on the ceiling](/products/general/setup/apollo-mmwave-mounting.md#mount-an-ld2450-on-the-ceiling).
-
-??? info "What's new in 2.5.0"
-
-    - **High and Ceiling mounts.** Under **Map settings** on the zone map, **Mounted on** offers **Wall**, **High**, and **Ceiling** for the LD2450 in an R PRO-1 or MTR-1. On **High** and **Ceiling** the map takes the mount height out of every position, so dots, zones, hold times, Walk, and History match where people are on the floor: [Choose Wall, High, or Ceiling](#choose-wall-high-or-ceiling).
-    - **A guide for each mount.** [Mount your radar high or on the ceiling](/products/general/setup/apollo-mmwave-mounting.md) walks you through each mount step by step: the heights, the room side of a ceiling sensor, **Add coverage zone**, and a test of where the radar's view starts and ends.
-    - **LD2460 tracking radars.** ESPHome devices that use the `ld2460` component get a tab with the zone map for up to 5 people, on a wall or the ceiling, with **Add whole-room zone** and **Test center and edge**.
-    - **The support file** shows each radar's mount and the settings in use: [Send Apollo a support file](#send-apollo-a-support-file).
-
-??? info "What's new in 2.4.2"
-
-    - **A new name.** Apollo mmWave is now called Apollo mmWave Dashboard. A setup from before 2.4.2 keeps **Apollo mmWave** as the name of its entry and its sidebar dashboard until you rename them: [Updating to Apollo mmWave Dashboard 2.4.2](apollo-mmwave-dashboard-setup.md#updating-to-apollo-mmwave-dashboard-242).
-    - **Shapes has its own button.** To draw an ellipse or a polygon, press **Shapes**, the icon with a triangle over a square and a circle in the map's bottom-left corner. ✎ now only means **Draw shape**: [Draw a zone](#draw-a-zone).
-
-??? info "What's new in 2.4.1"
-
-    2.4.1 is about the zone map of R PRO-1 and MTR-1 tabs, after feedback from people who draw zones on a phone and on a large monitor.
-
-    - **Draw shape first.** A drag on the map draws only after you press **Draw shape** (**Redraw shape** once the zone has a shape) in the zone's editor, or ✎ beside its button. A banner on the map names the zone it draws, such as **Drawing Couch**, with **Cancel**: [Draw a zone](#draw-a-zone). **Add zone** does this for you, so a new zone is still one press and one drag.
-    - **Undo that survives a reload.** After each shape saves, the message offers **Undo**, and the zone's editor keeps **Restore previous shape**, which still works after the page reloads or from another device: [Undo a shape change](#undo-a-shape-change).
-    - **You can see which zone you picked.** While you edit on an unlocked map, a picked zone that has a shape is drawn bright with a dot on each corner and the others fade, and zone names move apart where zones overlap: [Pick a zone in the Zones panel](#pick-a-zone-in-the-zones-panel).
-    - **Expand is easier to find.** The button in the map's top-right corner reads **Expand** where the map has room, and on a phone held upright a strip of zone buttons stays under the expanded map: [Expand the map](#expand-the-map).
-
-??? info "What's new in 2.4.0"
-
-    Most of 2.4.0 is on the zone map of R PRO-1 and MTR-1 tabs, and the [eight zone steps](#draw-zones-on-the-r-pro-1-and-mtr-1) walk you through it.
-
-    - **A Zones panel under the map.** Add a zone, then name it and set its **Type** and **Hold** right there: [Add a zone](#add-a-zone).
-    - **Expand map.** One press gives the zone map the whole window, with the **Zones** panel beside it: [Expand the map](#expand-the-map).
-    - **A map that shows what's happening.** Zones light up while someone is in them, and each target is a numbered dot with a trail: [Read the map](#read-the-map).
-    - **Ignore zones and hold times**, for a fan or a curtain, and for someone who sits still: [Ignore a spot or hold a zone](#ignore-a-spot-or-hold-a-zone).
-    - **Zoom up to 8x** with corners that snap to round values, plus [marking corners by walking](#mark-corners-by-walking) and [movement history](#replay-movement-history): [Zoom in and move the map](#zoom-in-and-move-the-map).
-    - **Target X and Y in mm.** Apollo mmWave switches an R PRO-1's or MTR-1's position sensors to mm for you: [Target X and Y units](#target-x-and-y-units).
-    - **On MSR-1 and MSR-2 tabs**, a line under the Gate Energy chart says whether the radar reports a target: [Third column](#third-column).
-    - **After an update**, the cards tell you when the page needs a reload: [Load the new cards](apollo-mmwave-dashboard-setup.md#load-the-new-cards).
-
 Here's the **Start here** card on an R PRO-1 with the LD2412, which covers both radars. On an MSR-1 or MSR-2 it lists five steps for its one radar, and on an MTR-1, or an R PRO-1 without the LD2412, three zone map steps.
 
 ![The Start here card for an R PRO-1 named R PRO-1 Normal Temperature Test, Apollo mmWave with two radars: the LD2412 senses people anywhere in range, even sitting still, and the LD2450 tracks where people are and drives the zone map. Six numbered steps follow: fix anything the LD2412's Radar setup card flags, press Calibrate with empty room on the Auto-calibrate card and leave the room, set Max Gate and Min Gate on the Detection Range card (each gate is about 2.5 ft), set Radar Timeout on the same card, walk the room while you watch the Gate Energy chart, and for the LD2450 fix anything Radar setup flags above the zone map, set Cone rotation under Map settings, then press Add zone, draw the zone, and walk into it. Then the line In automations, use LD2412 Presence (Radar Target on this tab) for the whole room, or a zone's presence sensor for one part of it., followed by the Full tuning guide and All settings for this device links](/assets/apollo-mmwave-start-here.png)
