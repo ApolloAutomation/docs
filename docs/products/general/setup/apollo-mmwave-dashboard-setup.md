@@ -292,12 +292,12 @@ The version numbers are the ones on your system. Only one card on the page shows
 
     Make a full Home Assistant backup under **Settings → System → Backups** before you update, as [Upgrade from an older setup](#upgrade-from-an-older-setup) shows, so you can go back if something goes wrong.
 
-2.6.0 adds a Map view to the Gate Energy card. Update as [Update Apollo mmWave Dashboard](#update-apollo-mmwave) shows. Your zones, thresholds, calibration values, and automations carry over as they are, and nothing needs doing by hand unless your dashboard resources are managed in YAML. After the restart and a reload, check these if they apply to you:
+2.6.0 adds a Map view to the Gate Energy card. Update as [Update Apollo mmWave Dashboard](#update-apollo-mmwave) shows. Your zones, thresholds, calibration values, and automations carry over as they are, and nothing needs doing by hand unless your dashboard resources are managed in YAML. If you're coming from version 1.x or 2.0, read [Upgrade from an older setup](#upgrade-from-an-older-setup) first, since some cards and automations need a change by hand. After the restart and a reload, check these if they apply to you:
 
 - **The new Map view.** On an MSR-1, an MSR-2, or an R PRO-1 with the LD2412 addon, **Chart** and **Map** at the top of the Gate Energy card switch between the bars and a map of the same gates by distance from the sensor. The map names the gates that keep presence on, such as **Held on by: moving at gate 3, still at gate 3.** The card still opens on **Chart**. See [See the gates as a map](apollo-mmwave-dashboard.md#see-the-gates-as-a-map).
 - **Coming from 2.5.2 or earlier.** You also get the 2.5.3 fixes. On an LD2450 set to **High** or **Ceiling**, **Coverage** and the History heatmap now paint the time someone spent right under the radar, along the wall line. An expanded ceiling map turned with **Map rotation:** keeps its buttons clear of the strip, and a height typed as the limit its field shows is accepted.
 - **A card still looks like 2.5.3.** Reload it as [Load the new cards](#load-the-new-cards) shows. Until the page runs the 2.6.0 cards, the Gate Energy card has no **Chart** and **Map** buttons, and the **Radar setup** card shows **Apollo mmWave Dashboard was updated to 2.6.0, but this page still runs 2.5.3.** with a **Reload** button.
-- **Dashboard resources managed in YAML.** Replace both `?v=` addresses with the ones the log warning lists (see [An Apollo card shows an error after an update](#an-apollo-card-shows-an-error-after-an-update)).
+- **Dashboard resources managed in YAML.** Replace both `?v=` addresses with the ones the log warning lists (see [An Apollo card shows an error after an update](#an-apollo-card-shows-an-error-after-an-update)), then restart Home Assistant and reload the page again.
 
 Coming from 2.5.1 or earlier? Read the notes below too.
 
