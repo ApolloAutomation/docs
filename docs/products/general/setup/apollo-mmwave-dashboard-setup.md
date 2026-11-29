@@ -18,7 +18,7 @@ What each tab holds depends on the radar inside the sensor:
 | Apollo MTR-1 | LD2450 | A zone map, with the radar's setup check, live status, and controls beside it |
 | An ESPHome device with an LD2460 tracking radar | LD2460 (ESPHome's `ld2460` component), with or without an LD2412 | A zone map for up to 5 people on a wall or the ceiling, with the radar's live status beside it, plus the LD2412 tuning cards when it has one |
 
-Every tab starts with a **Start here** card that lists your sensor's first steps, and ends with a **Device** card that shows its firmware versions and restarts it. LD2410, LD2412, LD2450, and LD2460 are the model numbers of the radar chips, and the card titles use them. From 2.5.0, an LD2450 zone map works with the sensor on a wall, high up, or on the ceiling, 2.5.1 fits a ceiling map to its strip, and 2.5.2 keeps it fitting when you turn the map (see [Mount your radar high or on the ceiling](/products/general/setup/apollo-mmwave-mounting.md)).
+Every tab starts with a **Start here** card that lists your sensor's first steps, and ends with a **Device** card that shows its firmware versions and restarts it. LD2410, LD2412, LD2450, and LD2460 are the model numbers of the radar chips, and the card titles use them. From 2.5.0, an LD2450 zone map works with the sensor on a wall, high up, or on the ceiling, 2.5.1 fits a ceiling map to its strip, and 2.5.2 keeps it fitting when you turn the map (see [Mount your radar high or on the ceiling](/products/general/setup/apollo-mmwave-mounting.md)). From 2.6.0, the Gate Energy card on an LD2410 or LD2412 tab has a **Map** view beside its chart (see [See the gates as a map](apollo-mmwave-dashboard.md#see-the-gates-as-a-map)).
 
 If you built the [MSR-2 tuning dashboard](/products/msr2/setup/msr2-tuning-dashboard.md) by hand, this replaces it. The integration ships its own cards and updates them along with itself, so Streamline Card, Plotly Graph Card, and the YAML generator are no longer needed.
 
@@ -105,7 +105,7 @@ Both sensors use the LD2410 radar chip, so their tabs look the same, and the tun
 - **Start here** sits at the top. It names your sensor and lists five steps, from **Fix anything the Radar setup card flags.** to walking the room while you watch the Gate Energy chart. Under the steps it says to use **Radar Target** in automations for the whole room, and to raise **Radar Timeout** to 60 s or more if it turns off while someone sits still. Its links open the tuning guide on this wiki and your sensor's own page in Home Assistant.
 - Under it, the **Radar setup** card checks the radar's settings and offers a fix when one is off. On a sensor that's ready to go it reads **Radar settings look good.**
 - **Auto-calibrate** comes next, with the **Calibrate with empty room** and **Preview only** buttons. If your sensor still has its factory thresholds and has never been calibrated, the card adds **These look like factory thresholds. Calibrating sets them for your room.**
-- The **LD2410 Gate Energy** chart is dimmed behind **Turn on Radar Engineering Mode to see gate energy values**, with a **Turn on Radar Engineering Mode** button below. That's expected: the radar only reports gate energy while **Radar Engineering Mode**, a diagnostic setting, is on. You don't need to press the button before calibrating; the calibration turns the mode on for its listen and puts it back the way it was afterward.
+- The **LD2410 Gate Energy** chart is dimmed behind **Turn on Radar Engineering Mode to see gate energy values**, with a **Turn on Radar Engineering Mode** button below. That's expected: the radar only reports gate energy while **Radar Engineering Mode**, a diagnostic setting, is on. You don't need to press the button before calibrating; the calibration turns the mode on for its listen and puts it back the way it was afterward. From 2.6.0, **Chart** and **Map** at the top of the card switch between the bars and [a map of the same gates](apollo-mmwave-dashboard.md#see-the-gates-as-a-map).
 
     ![The LD2410 Gate Energy chart dimmed, with the message Turn on Radar Engineering Mode to see gate energy values and a Turn on Radar Engineering Mode button](/assets/apollo-mmwave-gate-energy-engineering-off.png)
 
@@ -281,16 +281,27 @@ An update takes effect after a restart, and a browser or the Home Assistant app 
 
 On updates from 2.4.0 or later, the cards tell you when one of these steps is still to do. The **Radar setup** card shows a notice above its checks. A zone map card, view-only ones included, shows it under its title when it comes before any **Radar setup** card on the page, as on a dashboard of your own:
 
-- **Apollo mmWave Dashboard was updated to 2.5.2, but this page still runs 2.5.1.**, with a **Reload** button and the line **In the Home Assistant app, if Reload does not help, close the app fully and open it again.** The page still runs the cards from before the update. Press **Reload**. Cards from 2.4.1 and earlier start this notice with **Apollo mmWave** instead of **Apollo mmWave Dashboard**.
-- **Apollo mmWave Dashboard 2.5.2 is installed, but Home Assistant still runs 2.5.1. Restart Home Assistant to finish updating.** The page already runs the new cards, but Home Assistant hasn't restarted since the update. Restart it as step 1 shows, and the notice turns into the **Reload** one if the page needs it.
+- **Apollo mmWave Dashboard was updated to 2.6.0, but this page still runs 2.5.3.**, with a **Reload** button and the line **In the Home Assistant app, if Reload does not help, close the app fully and open it again.** The page still runs the cards from before the update. Press **Reload**. Cards from 2.4.1 and earlier start this notice with **Apollo mmWave** instead of **Apollo mmWave Dashboard**.
+- **Apollo mmWave Dashboard 2.6.0 is installed, but Home Assistant still runs 2.5.3. Restart Home Assistant to finish updating.** The page already runs the new cards, but Home Assistant hasn't restarted since the update. Restart it as step 1 shows, and the notice turns into the **Reload** one if the page needs it.
 
 The version numbers are the ones on your system. Only one card on the page shows the notice, and it goes away once the page and Home Assistant run the same version. Cards from earlier releases have no such check, so on the update to 2.4.0 itself, no notice doesn't mean the page runs the new cards: do the steps above anyway.
 
-### Updating to Apollo mmWave Dashboard 2.5.2
+### Updating to Apollo mmWave Dashboard 2.6.0
 
 !!! warning "Make a backup first"
 
     Make a full Home Assistant backup under **Settings → System → Backups** before you update, as [Upgrade from an older setup](#upgrade-from-an-older-setup) shows, so you can go back if something goes wrong.
+
+2.6.0 adds a Map view to the Gate Energy card. Update as [Update Apollo mmWave Dashboard](#update-apollo-mmwave) shows. Your zones, thresholds, calibration values, and automations carry over as they are, and nothing needs doing by hand unless your dashboard resources are managed in YAML. If you're coming from version 1.x or 2.0, read [Upgrade from an older setup](#upgrade-from-an-older-setup) first, since some cards and automations need a change by hand. After the restart and a reload, check these if they apply to you:
+
+- **The new Map view.** On an MSR-1, an MSR-2, or an R PRO-1 with the LD2412 addon, **Chart** and **Map** at the top of the Gate Energy card switch between the bars and a map of the same gates by distance from the sensor. The map names the gates that keep presence on, such as **Held on by: moving at gate 3, still at gate 3.** The card still opens on **Chart**. See [See the gates as a map](apollo-mmwave-dashboard.md#see-the-gates-as-a-map).
+- **Coming from 2.5.2 or earlier.** You also get the 2.5.3 fixes. On an LD2450 set to **High** or **Ceiling**, **Coverage** and the History heatmap now paint the time someone spent right under the radar, along the wall line. An expanded ceiling map turned with **Map rotation:** keeps its buttons clear of the strip, and a height typed as the limit its field shows is accepted.
+- **A card still looks like 2.5.3.** Reload it as [Load the new cards](#load-the-new-cards) shows. Until the page runs the 2.6.0 cards, the Gate Energy card has no **Chart** and **Map** buttons, and the **Radar setup** card shows **Apollo mmWave Dashboard was updated to 2.6.0, but this page still runs 2.5.3.** with a **Reload** button.
+- **Dashboard resources managed in YAML.** Replace both `?v=` addresses with the ones the log warning lists (see [An Apollo card shows an error after an update](#an-apollo-card-shows-an-error-after-an-update)), then restart Home Assistant and reload the page again.
+
+Coming from 2.5.1 or earlier? Read the notes below too.
+
+### Updating to Apollo mmWave Dashboard 2.5.2
 
 Update as [Update Apollo mmWave Dashboard](#update-apollo-mmwave) shows, then restart Home Assistant and reload the page as [Load the new cards](#load-the-new-cards) shows. Your zones and mount settings carry over as they are. 2.5.2 changes three things:
 
