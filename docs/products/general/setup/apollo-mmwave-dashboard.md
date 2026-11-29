@@ -16,7 +16,7 @@ Here's the **Start here** card on an R PRO-1 with the LD2412, which covers both 
 !!! note "Before you start"
 
     - The Apollo mmWave Dashboard integration is installed, and its dashboard is in your Home Assistant sidebar as **Apollo mmWave Dashboard** (**Apollo mmWave** on a setup from before 2.4.2). If it isn't, sign in as an administrator (from 2.2.6, the dashboard is for administrators only unless you unticked that box), or follow the [Apollo mmWave Dashboard setup guide](apollo-mmwave-dashboard-setup.md) to add it.
-    - This guide shows Apollo mmWave Dashboard 2.5.2. On an older version some cards look different, so [update it](apollo-mmwave-dashboard-setup.md#upgrade-from-an-older-setup) first. If a card this guide describes isn't on your tab, see [If your dashboard is missing cards](apollo-mmwave-dashboard-setup.md#if-your-dashboard-is-missing-cards).
+    - This guide shows Apollo mmWave Dashboard 2.6.0. On an older version some cards look different, so [update it](apollo-mmwave-dashboard-setup.md#upgrade-from-an-older-setup) first. If a card this guide describes isn't on your tab, see [If your dashboard is missing cards](apollo-mmwave-dashboard-setup.md#if-your-dashboard-is-missing-cards).
     - Your radar is online in Home Assistant through ESPHome.
     - Your sensor is mounted where it will stay. A calibration, and the zones you draw, describe the room from the sensor's position, so moving the sensor later means calibrating again or redrawing your zones.
     - A calibration needs the room empty for about a minute and a half: people and pets out, robot vacuum docked.
@@ -187,6 +187,8 @@ Open **Apollo mmWave Dashboard** from your sidebar (**Apollo mmWave** on a setup
 
     While Radar Engineering Mode is off, the chart is dimmed with **Turn on Radar Engineering Mode to see gate energy values** and a **Turn on Radar Engineering Mode** button you can press right there.
 
+    From 2.6.0, **Chart** and **Map** at the top of the card switch between these bars and a map of the same gates, drawn by distance from the sensor (see [See the gates as a map](#see-the-gates-as-a-map)).
+
 - **LD2410 Move Thresholds**: one slider per gate (**G0** to **G8** on an MSR-1 or MSR-2, **G0** to **G13** on an R PRO-1) to set each gate's move threshold. Each row is named for how far out its gate reaches, from **G0 (at the sensor)** to **G8 (about 6 m)**, in feet when Home Assistant uses US customary units. The sliders start locked, like the Detection Range ones. A note underneath recaps how thresholds work.
 
 ### Fourth column
@@ -210,6 +212,7 @@ Every R PRO-1 has an LD2450 radar, and the optional LD2412 addon adds a second o
 - The LD2412 has 14 gates, **G0** to **G13**, so a calibration sets 28 thresholds.
 - **LD2412 Detection Range** has **Distance Resolution** instead of Gate Size, and **Max Gate** and **Min Gate** instead of Max Move Gate and Max Still Gate. Gates below Min Gate or beyond Max Gate are dimmed in the result table, for example **G0: not used (below Min Gate 1)**.
 - There is no Zone Config card, and the Distances chart shows the gates and the Max Gate and Min Gate bars without live distance bars.
+- The Gate Energy card's **Map** view shows no zones and no target arc (see [See the gates as a map](#see-the-gates-as-a-map)).
 - Before it writes, the calibration asks the radar for its current thresholds (**Reading the radar's current thresholds...**), so what it saves for Undo matches the radar.
 
 ![The Auto-calibrate card on an R PRO-1, titled LD2412 · R PRO-1 Normal Temperature Test, with a fourth checklist item asking you to run Start Dynamic Background Correction first, the reminder to raise Radar Timeout to 60 s or more if Radar Target turns off while someone sits still, the Calibrate with empty room and Preview only buttons, then Last calibrated Oct 21, 08:02 AM, 7 of 28 thresholds changed., the Undo (restore your previous values) button with Saved Oct 21, 08:02 AM. under it, and Show last result](/assets/apollo-mmwave-calibrate-r-pro-1.png)
@@ -261,6 +264,59 @@ The **Detection Range** card helps too: [Set the range and timeout](#set-the-ran
 !!! tip "Calibrate first, then fine-tune"
 
     A new calibration sets every threshold again, including ones you changed by hand. If you calibrate after fine-tuning and prefer your own values, **Undo** brings them back.
+
+### See the gates as a map
+
+The Gate Energy card has a second view, **Map**, that draws the same gates by distance from the sensor instead of as bars. It answers one question at a glance: which gate, and which kind of energy, keeps presence on. It needs Apollo mmWave Dashboard 2.6.0 or later, on an MSR-1, an MSR-2, or an R PRO-1 with the LD2412 addon.
+
+To open it, press **Map** at the top of the Gate Energy card. **Chart** brings the bars back. The card opens on **Chart**, and each browser remembers your choice for each radar.
+
+![The LD2410 Gate Energy card in its Map view, with Chart and Map buttons at the top left, Map selected, and a Presence on pill at the top right. A fan opens upward from a dot marked sensor, cut into bands numbered 1 to 8 just inside its left edge, with 1.5 m, 3 m, 4.5 m and 6 m marked along that edge. The moving stripes of gates 3, 4 and 5 are solid purple and the still stripe of gate 4 is solid green, the other stripes are faint, and the still stripes of gates 7 and 8 are hatched. Dashed arcs mark the zone edges, with Zone 1, Zone 2 occupied in bold, and Zone 3 beside the right edge. A dark arc across the fan is labeled 2.6 m moving and still, and gate 4 has a blue outline. Under the fan: Held on by: moving at gates 3, 4 and 5, still at gate 4., then Gate 4 (2.25 to 3 m): moving 71 of 20 (over threshold), still 52 of 30 (over threshold)., a legend with Moving over threshold, Still over threshold, Gate off and Zone edge, and the line Each gate has two stripes: moving inside, still outside. The numbers inside the left edge are gate numbers. The fan shows distance only, not direction.](/assets/apollo-mmwave-gate-map-zones.png)
+
+The map is a fan that opens upward from a dot marked **sensor**. Here's how to read it:
+
+- **One band per gate.** The fan is cut into bands, one for each gate, each as deep as the gate really is. Gate 0 is the small wedge at the sensor. The numbers just inside the left edge are the gate numbers: every gate on an MSR-1 or MSR-2, every second gate on an R PRO-1 (every third on a narrow card).
+- **A distance scale.** Distances from the sensor are marked along the left edge (under it on an R PRO-1), in m, or in ft when Home Assistant uses US customary units.
+- **Two stripes in each band.** The inner stripe is the gate's moving energy, in purple, and the outer stripe is its still energy, in green.
+- **Faint or solid.** A stripe is faint while its energy is below the gate's threshold and gets stronger as the energy climbs. Once the energy is above the threshold, the stripe turns solid. A solid stripe is the map's version of an outlined bar on the chart. The legend calls them **Moving over threshold** and **Still over threshold**.
+- **Hatched gates are off.** A gate outside the range the radar uses is filled with gray diagonal lines (hatched) and never turns solid, because the radar ignores its energy: past **Max Move Gate** for moving stripes and **Max Still Gate** for still stripes, or outside **Min Gate** to **Max Gate** on an R PRO-1. The legend calls it **Gate off**.
+- **Zones** (MSR-1 and MSR-2). A dashed arc marks each edge of the three distance zones from the **Zone Config** card (**Zone edge** in the legend), with **Zone 1** to **Zone 3** beside the fan's right edge. While someone is in a zone, its name turns bold and reads, for example, **Zone 2 occupied**.
+- **The target arc** (MSR-1 and MSR-2). While the radar reports someone, a dark arc across the whole fan marks the distance it gives, labeled such as **2.6 m moving**, **1.9 m still**, or **2.6 m moving and still**. If the radar reports someone but its distance reads unknown, there is no arc.
+- **The presence pill.** Beside the buttons, a pill reads **Presence on** or **Clear**. It follows **Radar Target** (**LD2412 Presence** on an R PRO-1), the sensor your automations use for the whole room. It reads **Presence unknown** while that sensor has no reading.
+- **The "Held on by" line.** Under the fan, a line names every gate whose energy is above its threshold right now, such as **Held on by: moving at gate 3, still at gate 3.** While the pill reads **Clear**, the same line starts with **Over threshold:** instead, and with no solid stripe it reads **Nothing is over its threshold.**
+- **A gate's numbers.** Under that, the map says **Select a gate to see its energy and thresholds.** Click or tap a gate, or move to it with **Tab**, and the gate gets an outline while the line gives its distance and its energy against its threshold: **Gate 3 (1.5 to 2.25 m): moving 9 of 30, still 63 of 40 (over threshold).** Here the still energy is 63 and the still threshold is 40. A hatched stripe reads **off**, and a gate that is hatched all the way through reads **off. It is outside the range the radar uses.** **Esc** clears the selection.
+
+!!! note "The map shows distance, not direction"
+
+    The fan is as wide as the radar's view, but the radar only measures how far away something is. It can't tell left from right, so a stripe or an arc always runs across the whole fan. The map says so under its legend: **The fan shows distance only, not direction.**
+
+An R PRO-1's LD2412 has 14 gates, **0** to **13**, and its map leaves two things out. It has no distance zones, so there are no dashed arcs and no zone names. It also reports no distance the map can use, so there is no target arc. The stripes, the hatching, the pill, and the line under the fan work the same.
+
+![The LD2412 Gate Energy card in its Map view on an R PRO-1, with a Presence on pill. The fan is wider than the LD2410's, with gate numbers 2, 4, 6, 8, 10 and 12 inside its left edge and 3 m, 6 m and 9 m marked under that edge. Gate 0 at the sensor and the outer gates past gate 10 are hatched. The moving stripes of gates 4 and 5 and the still stripe of gate 5 are solid, and gate 5 has a blue outline. There are no zone arcs and no target arc. Under the fan: Held on by: moving at gates 4 and 5, still at gate 5., then Gate 5 (3 to 3.75 m): moving 64 of 30 (over threshold), still 44 of 25 (over threshold)., and a legend with Moving over threshold, Still over threshold and Gate off](/assets/apollo-mmwave-gate-map-ld2412.png)
+
+The stripes need Radar Engineering Mode, like the bars. While it's off, the map still draws the gates, the hatching, the zones, and the pill, but every stripe is blank and the line under the fan becomes a **Turn on Radar Engineering Mode** button followed by **to see gate energy values.** Press it and the stripes fill in within a few seconds. With the mode off, a gate you select shows its thresholds only, such as **moving threshold 30, still threshold 40.** While the radar is offline, the button is gone and the line reads **Radar unavailable. Waiting for the device to reconnect.** Like the chart, the map has no off button: turn the mode off on the **Radar setup** or **Controls** card.
+
+![The LD2410 Gate Energy card in its Map view while Radar Engineering Mode is off, with a Clear pill at the top right. The fan shows gates 1 to 8 with no colored stripes, the still stripes of gates 7 and 8 hatched, and dashed zone arcs with Zone 1, Zone 2 and Zone 3 beside the right edge. Under the fan is a Turn on Radar Engineering Mode button followed by to see gate energy values., then the line Select a gate to see its energy and thresholds. and the legend](/assets/apollo-mmwave-gate-map-engineering-off.png)
+
+### Find what keeps presence on
+
+When a room stays occupied with nobody in it, the map names the gate to change:
+
+1. Press **Map** at the top of the Gate Energy card, then **Turn on Radar Engineering Mode** under the fan if the button is there.
+2. Leave the room and watch from your phone, somewhere out of the radar's view. Give it as long as **Radar Timeout** first. If the pill still reads **Presence on**, read the line under the fan. If it reads **Nothing is over its threshold.**, presence is only waiting out the timeout and no gate needs changing. **Held on by: still at gate 3.** means the still energy at gate 3 is above its threshold, so that gate is the likely cause.
+
+    ![The LD2410 Gate Energy card in its Map view with a Presence on pill. Only the still stripe of gate 3 is solid green, and gate 3 has a blue outline. A dark arc across the fan is labeled 1.9 m still, and Zone 2 occupied is in bold beside the right edge. Under the fan: Held on by: still at gate 3., then Gate 3 (1.5 to 2.25 m): moving 9 of 30, still 63 of 40 (over threshold).](/assets/apollo-mmwave-gate-map-still.png)
+
+3. Click or tap that gate. The line under the map gives the numbers to work with, such as **still 63 of 40 (over threshold)**: the energy is 63 and the threshold is 40. The scale beside the fan tells you how far from the sensor to look for the cause, such as a fan, a curtain, or a vent.
+4. Raise that gate's threshold a few points above the energy you saw, on **Still Thresholds** for a still stripe or **Move Thresholds** for a moving one. Gate 3 on the map is the **G3** slider. Step 3 of [Fine-tune gates by hand](#fine-tune-gates-by-hand) shows how to unlock the sliders and how far to go.
+5. Check the map again. The stripe should be faint, and after **Radar Timeout** runs out the pill should read **Clear**.
+6. Turn off **Radar Engineering Mode** when you are done: press **Turn off Radar Engineering Mode** on the **Radar setup** card, or use the switch on the **Controls** card. The map has no off button.
+
+It works the other way too. Sit where the radar misses you: if no stripe at your distance is solid, lower that gate's threshold a few points at a time until its stripe turns solid while you're there, but not after you leave. If the stripe at your distance is hatched, that gate is outside the range the radar uses, so extend the range on the **Detection Range** card first.
+
+!!! tip "A solid stripe while the pill reads Clear"
+
+    On an MSR-1 or MSR-2, a still stripe can stay solid while the pill reads **Clear** (see [Radar Target turns off while someone sits still](#radar-target-turns-off-while-someone-sits-still)).
 
 ## Draw zones on the R PRO-1 and MTR-1
 
