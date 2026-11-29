@@ -276,10 +276,10 @@ To open it, press **Map** at the top of the Gate Energy card. **Chart** brings t
 The map is a fan that opens upward from a dot marked **sensor**. Here's how to read it:
 
 - **One band per gate.** The fan is cut into bands, one for each gate, each as deep as the gate really is. Gate 0 is the small wedge at the sensor. The numbers just inside the left edge are the gate numbers: every gate on an MSR-1 or MSR-2, every second gate on an R PRO-1 (every third on a narrow card).
-- **A distance scale.** The left edge is marked with distances from the sensor, in m, or in ft when Home Assistant uses US customary units.
+- **A distance scale.** Distances from the sensor are marked along the left edge (under it on an R PRO-1), in m, or in ft when Home Assistant uses US customary units.
 - **Two stripes in each band.** The inner stripe is the gate's moving energy, in purple, and the outer stripe is its still energy, in green.
 - **Faint or solid.** A stripe is faint while its energy is below the gate's threshold and gets stronger as the energy climbs. Once the energy is above the threshold, the stripe turns solid. A solid stripe is the map's version of an outlined bar on the chart. The legend calls them **Moving over threshold** and **Still over threshold**.
-- **Hatched gates are off.** A gate outside the range the radar uses is hatched and never turns solid, because the radar ignores its energy: past **Max Move Gate** for moving stripes and **Max Still Gate** for still stripes, or outside **Min Gate** to **Max Gate** on an R PRO-1. The legend calls it **Gate off**.
+- **Hatched gates are off.** A gate outside the range the radar uses is filled with gray diagonal lines (hatched) and never turns solid, because the radar ignores its energy: past **Max Move Gate** for moving stripes and **Max Still Gate** for still stripes, or outside **Min Gate** to **Max Gate** on an R PRO-1. The legend calls it **Gate off**.
 - **Zones** (MSR-1 and MSR-2). A dashed arc marks each edge of the three distance zones from the **Zone Config** card (**Zone edge** in the legend), with **Zone 1** to **Zone 3** beside the fan's right edge. While someone is in a zone, its name turns bold and reads, for example, **Zone 2 occupied**.
 - **The target arc** (MSR-1 and MSR-2). While the radar reports someone, a dark arc across the whole fan marks the distance it gives, labeled such as **2.6 m moving**, **1.9 m still**, or **2.6 m moving and still**.
 - **The presence pill.** Beside the buttons, a pill reads **Presence on** or **Clear**. It follows **Radar Target** (**LD2412 Presence** on an R PRO-1), the sensor your automations use for the whole room. It reads **Presence unknown** while that sensor has no reading.
@@ -303,19 +303,20 @@ The stripes need Radar Engineering Mode, like the bars. While it's off, the map 
 When a room stays occupied with nobody in it, the map names the gate to change:
 
 1. Press **Map** at the top of the Gate Energy card, then **Turn on Radar Engineering Mode** under the fan if the button is there.
-2. Leave the room and watch from your phone, somewhere out of the radar's view. If the pill still reads **Presence on**, read the line under the fan. **Held on by: still at gate 3.** means the still energy at gate 3 is above its threshold, and that's what keeps presence on.
+2. Leave the room and watch from your phone, somewhere out of the radar's view. Give it as long as **Radar Timeout** first. If the pill still reads **Presence on**, read the line under the fan. If it reads **Nothing is over its threshold.**, presence is only waiting out the timeout and no gate needs changing. **Held on by: still at gate 3.** means the still energy at gate 3 is above its threshold, and that's what keeps presence on.
 
     ![The LD2410 Gate Energy card in its Map view with a Presence on pill. Only the still stripe of gate 3 is solid green, and gate 3 has a blue outline. A dark arc across the fan is labeled 1.9 m still, and Zone 2 occupied is in bold beside the right edge. Under the fan: Held on by: still at gate 3., then Gate 3 (1.5 to 2.25 m): moving 9 of 30, still 63 of 40 (over threshold).](/assets/apollo-mmwave-gate-map-still.png)
 
-3. Click or tap that gate. The line under the map gives the numbers to work with, such as **still 63 of 40 (over threshold)**: the energy is 63 and the threshold is 40. The scale on the left edge tells you how far from the sensor to look for the cause, such as a fan, a curtain, or a vent.
-4. Raise that gate's threshold a few points above the energy you saw, on **Still Thresholds** for a still stripe or **Move Thresholds** for a moving one. Gate 3 on the map is the **G3** slider. Steps 3 to 5 of [Fine-tune gates by hand](#fine-tune-gates-by-hand) show how to unlock the sliders and how far to go.
+3. Click or tap that gate. The line under the map gives the numbers to work with, such as **still 63 of 40 (over threshold)**: the energy is 63 and the threshold is 40. The scale beside the fan tells you how far from the sensor to look for the cause, such as a fan, a curtain, or a vent.
+4. Raise that gate's threshold a few points above the energy you saw, on **Still Thresholds** for a still stripe or **Move Thresholds** for a moving one. Gate 3 on the map is the **G3** slider. Step 3 of [Fine-tune gates by hand](#fine-tune-gates-by-hand) shows how to unlock the sliders and how far to go.
 5. Check the map again. The stripe should be faint, and after **Radar Timeout** runs out the pill should read **Clear**.
+6. Turn off **Radar Engineering Mode** when you are done: press **Turn off Radar Engineering Mode** on the **Radar setup** card, or use the switch on the **Controls** card. The map has no off button.
 
 It works the other way too. Sit where the radar misses you: if no stripe at your distance is solid, lower that gate's threshold a few points at a time until its stripe turns solid while you're there, but not after you leave.
 
-!!! tip "Presence on with nothing over its threshold"
+!!! tip "A solid stripe while the pill reads Clear"
 
-    The pill can read **Presence on** while the line reads **Nothing is over its threshold.** That's **Radar Timeout** at work: presence stays on for that long after the radar last detected someone. On an MSR-1 or MSR-2, the opposite can happen too, a solid still stripe while the pill reads **Clear** (see [Radar Target turns off while someone sits still](#radar-target-turns-off-while-someone-sits-still)).
+    On an MSR-1 or MSR-2, a still stripe can stay solid while the pill reads **Clear** (see [Radar Target turns off while someone sits still](#radar-target-turns-off-while-someone-sits-still)).
 
 ## Draw zones on the R PRO-1 and MTR-1
 
