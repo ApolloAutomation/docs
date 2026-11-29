@@ -74,12 +74,12 @@ Up high, the sensor stays out of reach and looks over the couch instead of at th
 
         **Mount height** takes 1.2 to 4 m (3.9 to 13.1 ft). A number outside that range changes to the nearest limit, with a note that starts **Enter a mount height from**. Check that you typed it in the units shown beside the box. The **m** and **ft** buttons in the map's bottom-right corner switch the units.
 
-4. Scroll up to the map and press **Locked**, the button with a padlock in the map's bottom-right corner. You should see it change to **Unlocked**. The sliders in the next steps only move while the map is unlocked. Then scroll back down to **Map settings**.
+4. Scroll up to the map and find the button with a padlock in the map's bottom-right corner. If it reads **Locked**, press it so it reads **Unlocked**. A radar with no zones yet starts unlocked, so there may be nothing to press. You should see the button read **Unlocked**. The sliders in the next steps only move while the map is unlocked. Then scroll back down to **Map settings**.
 5. Drag the **Tilt down:** slider to roughly how far the sensor points down. A rough guess is fine. You should see the number after **Tilt down:** change, and the numbers in the **Covers from about** line change with it.
 
     !!! tip "If the slider is gray"
 
-        The map is still locked. Do step 4 again: press **Locked** on the map so it reads **Unlocked**.
+        The map is locked. Go back to step 4: if the button on the map reads **Locked**, press it so it reads **Unlocked**.
 
 6. Leave **Person height** at 3.3 ft (1 m). It's how high a standing adult's chest is, and the radar sees people best at the chest. You should see **3.3** (or **1** in meters). If people in this room mostly sit, as in a home theater, change it to 2.3 ft (0.7 m).
 7. Read the line **Covers from about 1.8 ft to 19.3 ft out from the wall.** (your numbers depend on your heights). You should see where the radar starts and stops seeing people. In this example, that's from about 0.6 m to 5.9 m out. Anyone closer to the wall than the first number is too close for the radar to see.
@@ -97,7 +97,7 @@ Up high, the sensor stays out of reach and looks over the couch instead of at th
 
     <video src="/assets/apollo-mmwave-mount-high.mp4" poster="/assets/apollo-mmwave-mount-high-poster.jpg" autoplay loop muted playsinline aria-label="An LD2450 zone map on a High mount, locked, in feet, with the radar's coverage drawn as a fan from a near edge a little out from the wall to a far edge, and a zone named Desk in the middle of it. Dot 1 starts at the near edge and walks straight out from the wall, leaving a short trail. While the dot is inside Desk, the zone fills in solid with a solid outline, and once the dot walks past it, Desk goes back to a pale fill with a dashed outline."></video>
 
-11. Press **Unlocked** on the map. You should see it read **Locked** again. This keeps a stray scroll or tap from moving the map.
+11. Press **Unlocked** on the map. You should see it read **Locked**. This keeps a stray scroll or tap from moving the map.
 
 Your sensor is now mapped from up high. Next, [check that it works](#test-the-edges).
 
@@ -158,11 +158,11 @@ An LD2460 tracks up to 5 people. Its tab works like an LD2450 tab, and its **Map
 
     !!! tip "If the radar reports the wrong mount"
 
-        The dashboard can't change **Installation Mode**. Change the installation setting on the radar itself, where your device's firmware offers one.
+        The dashboard can't change **Installation Mode**. It only shows it. The mode is stored in the radar module itself, and ESPHome's LD2460 support has no control to change it. To change it, follow your device's own firmware guide. Then restart the device, because the device only reads the mode when it starts.
 
     !!! tip "If the line reads Wall but you picked Ceiling"
 
-        You may have pressed **Ceiling** while **Installation Mode** was missing, and the radar now reports **side**. The radar's report wins, so the map uses Wall. From 2.5.2, a note under **Mounted on** says so. You should see **In use: Wall. The radar reports a wall mount.** and a note that starts **Ceiling is saved here, but the radar reports a side (wall) mount, so Wall is used.** To use Ceiling, set the radar to **top** and restart the device, as [Map settings says Ceiling is saved, but Wall is used](#ceiling-saved-but-wall-used) shows.
+        You may have pressed **Ceiling** while **Installation Mode** was missing, and the radar now reports **side**. The radar's report wins, so the map uses Wall. From 2.5.2, a note under **Mounted on** says so. You should see **In use: Wall. The radar reports a wall mount.** and a note that starts **Ceiling is saved here, but the radar reports a side (wall) mount, so Wall is used.** To use Ceiling, the radar has to report **top**, as [Map settings says Ceiling is saved, but Wall is used](#ceiling-saved-but-wall-used) shows.
 
 4. On a ceiling, type the floor-to-ceiling height in **Ceiling height**. You should see a line such as **The radar covers up to 13.1 ft out from the spot under it, its most.** (about 4 m). Above 3 m (9.8 ft), people far from the middle may be missed.
 
@@ -225,7 +225,7 @@ A check mark on both checks means the mount is set up. Press the test button aga
 
 On **High** and **Ceiling**, one press gives you a zone over everything the radar sees, so you have a presence sensor for the whole view right away.
 
-1. Press **Locked** on the map so it reads **Unlocked**.
+1. If the button in the map's bottom-right corner reads **Locked**, press it so it reads **Unlocked**. A radar with no zones yet starts unlocked. You should see the button read **Unlocked**.
 2. Under the **Zones** heading, press **Add coverage zone** (**Add whole-room zone** on an LD2460 ceiling). It shows only while the radar has no zones yet. You should see **Zone 1** appear with the shape of the radar's view.
 3. Walk into the room. You should see **Zone 1** fill in while you're inside it.
 
@@ -294,7 +294,7 @@ Check that **Mounted on** matches how the sensor hangs: on **Wall**, a sensor up
 
 ### The mount buttons are grayed out
 
-On an LD2460 that reports its **Installation Mode**, the radar decides, and the line under the buttons says which mount it reports. The buttons work only while **Installation Mode** is missing or unknown. To change the reported mode, change the installation setting on the radar itself, where your device's firmware offers one. If a note says **Ceiling is saved here, but the radar reports a side (wall) mount, so Wall is used.**, see [Map settings says Ceiling is saved, but Wall is used](#ceiling-saved-but-wall-used). Only administrators can change the mount, so check that you're signed in as one. If **Tilt down:**, **Cone rotation:**, or **Map rotation:** is grayed out, the map is locked: press **Locked** on the map.
+On an LD2460 that reports its **Installation Mode**, the radar decides, and the line under the buttons says which mount it reports. The buttons work only while **Installation Mode** is missing or unknown. The mode is stored in the radar module itself. The dashboard only shows it, and ESPHome's LD2460 support has no control to change it. To change it, follow your device's own firmware guide, then restart the device. If a note says **Ceiling is saved here, but the radar reports a side (wall) mount, so Wall is used.**, see [Map settings says Ceiling is saved, but Wall is used](#ceiling-saved-but-wall-used). Only administrators can change the mount, so check that you're signed in as one. If **Tilt down:**, **Cone rotation:**, or **Map rotation:** is grayed out, the map is locked: press **Locked** on the map.
 
 ### Map settings says Ceiling is saved, but Wall is used { #ceiling-saved-but-wall-used }
 
@@ -305,9 +305,9 @@ This note shows on an LD2460 when **Ceiling** was saved for the radar (for examp
 ![Map settings on an LD2460 zone map: Mounted on with Wall picked in blue and Ceiling in gray, both locked by the radar, the line In use: Wall. The radar reports a wall mount., and under it the note Ceiling is saved here, but the radar reports a side (wall) mount, so Wall is used. Its Installation Mode is set on the radar itself and only read here, under LD2460 Live. Ceiling is used when the radar reports top (ceiling), and again if it reports no mode at all, since Ceiling stays saved. While the radar is unavailable, its last report is kept.](/assets/apollo-mmwave-ld2460-mount-conflict.png)
 
 1. Check how the radar really hangs. If it's on a wall, the map is right and there's nothing to fix. You should see the note stay. That's fine: the map uses Wall, and the note only reminds you that Ceiling is saved.
-2. If it's on the ceiling, set the radar's own installation setting to top (ceiling). The dashboard can't change it. Open **Settings → Devices & services → ESPHome**, then your sensor, and look for an installation setting under **Configuration**. If there's none, your device's firmware sets the mode, so check its own guide. You should see the setting read top (ceiling).
-3. Restart the device, because the radar's mode is read when the device starts. On the **Device** card at the bottom of the sensor's tab, press **Restart** on the row that starts with **Restart device**, then confirm. You should see the sensor go offline for a short while and come back.
-4. On the sensor's tab, find **Installation Mode** on the **LD2460 Live** card. You should see **top**.
+2. If it's on the ceiling, the radar's own mode has to change to top (ceiling). The mode is stored in the radar module itself. The dashboard only shows it, under **LD2460 Live**, and ESPHome's LD2460 support has no control to change it, so you won't find a setting for it in Home Assistant. Follow your device's own firmware guide to change it.
+3. Restart the device, because the device only reads the radar's mode when it starts. On the **Device** card at the bottom of the sensor's tab, press **Restart** on the row that starts with **Restart device**, then confirm. You should see the sensor go offline for a short while and come back.
+4. On the sensor's tab, find **Installation Mode** on the **LD2460 Live** card. You should see **top**. If it still reads **side**, the mode didn't change on the radar, so go back to step 2.
 5. Open **Map settings**. You should see **In use: Ceiling. The radar reports a ceiling mount.**, and the note is gone.
 
 If the radar stops reporting a mode at all, the saved **Ceiling** is used again. While the radar is unavailable, the card keeps its last report, so the note can stay until the radar is back.
