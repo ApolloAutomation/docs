@@ -12,7 +12,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 
 **WLED, set up for the MLED-1:** The firmware already knows which pin drives your strip and names its own setup hotspot, **Apollo MLED-1 Hotspot**. Pick your strip's type and length, and you're lighting it up.
 
-**Control it your way:** Use the WLED web page in any browser, the WLED app for iPhone and Android, or Home Assistant. It all runs with local control: your home runs on your own network, and your devices keep working even if your internet goes down or Apollo goes away.
+**Control it your way:** Use the WLED web page in any browser, the WLED app for iPhone and Android, Home Assistant, or Homey through the Apollo Automation app (version 2.5.0 and later). It all runs with local control: your home runs on your own network, and your devices keep working even if your internet goes down or Apollo goes away.
 
 **Wi-Fi setup over USB:** Flash the firmware and put the MLED-1 on your Wi-Fi in one go from the Apollo installer in your browser. No hotspot needed.
 
@@ -27,12 +27,15 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 | **Microcontroller** | ESP32-PICO-MINI-02 with 8MB flash |
 | **Connectivity** | Wi-Fi |
 | **Setup** | Improv over USB serial from the Apollo installer, plus the open **Apollo MLED-1 Hotspot** at `4.3.2.1` |
+| **Status LED** | None. The board stays dark until your strip lights up. |
 | **Home Assistant** | WLED integration |
+| **Homey** | Apollo Automation app, version 2.5.0 and later |
 | **Firmware** | Apollo's build of WLED 16.0.1, open source under the EUPL-1.2. Source on [GitHub](https://github.com/ApolloAutomation/MLED-1). |
 
 !!! tip "Ask Apollo for help, not the WLED project"
 
     The MLED-1's firmware is a modified version of WLED and isn't an official WLED release. If something isn't working, reach out to us on [Discord](https://link.apolloautomation.com/discord) and we'll help you sort it out.
 
-[Get started with your MLED-1 :material-arrow-right:](setup/getting-started.md){ .md-button .md-button--primary }
+[Get started with your MLED-1 :material-arrow-right:](../setup/getting-started/){ .md-button .md-button--primary }
+[Read the MLED-1 FAQ](../faq/){ .md-button }
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

@@ -58,6 +58,12 @@ Select your product below to see the full walkthrough.
 
         Sleep must be disabled for the BTN-1 to work as a Bluetooth Proxy. See the [Prevent Sleep guide](https://wiki.apolloautomation.com/products/btn1/additional-info/prevent-sleep/).
 
+=== "NFC-1"
+
+    !!! info "The NFC-1 has a Bluetooth Proxy switch"
+
+        The Bluetooth proxy is already part of the NFC-1 firmware, so you don't need Method 1 or Method 2. Turn on **Bluetooth Proxy** under **Configuration** on the NFC-1's device page. See [NFC-1 Bluetooth proxy](../../../nfc1/additional-info/bluetooth-proxy/) for the steps.
+
 ---
 
 ## Method 2: Manually enter the BLE proxy YAML

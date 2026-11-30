@@ -100,7 +100,7 @@ spelling, flag it so the label can be fixed at the source.
 
 Product IDs are always uppercase with a hyphen: **AIR-1**, **MTR-1**,
 **MSR-2**, **BTN-1**, **PLT-1**, **TEMP-1**, **LED-1**, **M-1**,
-**PUMP-1**.
+**PUMP-1**, **NFC-1**, **MLED-1**.
 
 Never `Air-1`, `air1`, or `AIR1` in body copy. mkdocs.yml is the source
 of truth for the canonical form.
