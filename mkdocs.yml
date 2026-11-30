@@ -526,9 +526,11 @@ nav:
           - Reviews: products/m1/m1-reviews.md
       - MLED-1 (LED Controller):
           - Introduction: products/mled1/introduction.md
+          - FAQ: products/mled1/faq.md
           - Getting Started: products/mled1/setup/getting-started.md
           - Troubleshooting:
             - Update or Reflash: products/mled1/troubleshooting/reflash.md
+            - Find IP Address and Hostname: products/mled1/troubleshooting/find-ip-address-and-hostname.md
       - mmWave Sensors:
           - MSR-1:
               - Introduction: products/msr1/introduction.md
@@ -649,11 +651,18 @@ nav:
               - Reviews: products/rpro1/rpro1-reviews.md
       - NFC-1:
           - Introduction: products/nfc1/introduction.md
+          - FAQ: products/nfc1/faq.md
           - Getting Started: products/nfc1/setup/getting-started.md
           - Additional Info:
             - Sensor Definitions: products/nfc1/setup/sensor-definitions.md
+            - Bluetooth Proxy: products/nfc1/additional-info/bluetooth-proxy.md
+            - Updating Firmware: products/nfc1/setup/updating-firmware.md
           - Examples:
             - Read and Write Tags: products/nfc1/examples/read-and-write-tags.md
+          - Troubleshooting:
+            - NFC-1 Boot Mode: products/nfc1/troubleshooting/nfc1-boot-mode.md
+            - Factory Re-Flash NFC-1: products/nfc1/troubleshooting/nfc1-reflash.md
+            - Reset Wi-Fi Credentials: products/nfc1/troubleshooting/nfc1-reset-wi-fi-credentials.md
       - Plant Sensors:
           - PLT-1:
               - Introduction: products/plt1/introduction.md
@@ -864,6 +873,12 @@ nav:
             - M-1 Boot Mode: homey/products/m1/troubleshooting/m1-boot-mode.md
             - Panel Troubleshooting: homey/products/m1/troubleshooting/m1-panel-faults.md
           - Reviews: homey/products/m1/m1-reviews.md
+      - MLED-1 (LED Controller):
+          - Introduction: homey/products/mled1/introduction.md
+          - Getting Started: homey/products/mled1/setup/getting-started.md
+          - Troubleshooting:
+            - Update or Reflash: homey/products/mled1/troubleshooting/reflash.md
+            - Find IP Address and Hostname: homey/products/mled1/troubleshooting/find-ip-address-and-hostname.md
       - mmWave Sensors:
           - MSR-2:
               - Introduction: homey/products/msr2/introduction.md
@@ -936,6 +951,15 @@ nav:
                 - Reset Wi-Fi Credentials: homey/products/rpro1/troubleshooting/rpro1-reset-wi-fi-credentials.md
                 - Teardown and Reassembly Of R PRO-1: homey/products/rpro1/troubleshooting/rpro1-teardown.md
               - Reviews: homey/products/rpro1/rpro1-reviews.md
+      - NFC-1:
+          - Introduction: homey/products/nfc1/introduction.md
+          - Getting Started: homey/products/nfc1/setup/getting-started.md
+          - Examples:
+            - Read and Write Tags: homey/products/nfc1/examples/read-and-write-tags.md
+          - Troubleshooting:
+            - NFC-1 Boot Mode: homey/products/nfc1/troubleshooting/nfc1-boot-mode.md
+            - Factory Re-Flash NFC-1: homey/products/nfc1/troubleshooting/nfc1-reflash.md
+            - Reset Wi-Fi Credentials: homey/products/nfc1/troubleshooting/nfc1-reset-wi-fi-credentials.md
       - Plant Sensors:
           - PLT-1:
               - Introduction: homey/products/plt1/introduction.md

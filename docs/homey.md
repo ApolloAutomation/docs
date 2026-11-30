@@ -29,6 +29,8 @@ description: Guide to integrating Apollo Automation devices with the Homey smart
 * [How to re-calibrate your CO<sub>2</sub> sensor](https://wiki.apolloautomation.com/products/general/calibrating-and-updating/co2-calibration/)
 * [Put your Apollo devices to sleep!](https://wiki.apolloautomation.com/products/general/battery-sensors/prevent-sleep/)
 * [Set up your new M-1 LED Matrix with Multiple Panels](https://wiki.apolloautomation.com/products/m1/setup/m1-multiple-panels/)
+* [Start Homey flows from NFC tags with the NFC-1 NFC reader](homey/products/nfc1/setup/getting-started.md)
+* [Add the MLED-1 mini WLED controller to Homey as a light](homey/products/mled1/setup/getting-started.md)
 * [3D Print your own case in any color or material](https://wiki.apolloautomation.com/products/general/links/)
 
 <h3>Community</h3>
