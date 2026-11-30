@@ -83,7 +83,23 @@ Your NFC-1 now has its own device page with controls, sensors, and settings. [Se
 
 ## Check the status light
 
-Each time the NFC-1 starts up, its LED shows how it's connected for 5 seconds, then turns off:
+### First start
+
+The first time your NFC-1 starts, and again after a factory reset, its LED checks the NFC reader before anything else:
+
+1\. A few seconds after you plug it in, the LED lights solid green for 5 seconds if the NFC reader started, or solid red if it didn't.
+
+2\. If the NFC-1 isn't on your Wi-Fi yet, the LED then blinks light blue while it waits for you to set up Wi-Fi.
+
+3\. Once the NFC-1 is on your Wi-Fi, the LED lights solid green again and stays on until you scan your first tag.
+
+!!! warning "Red means the NFC reader didn't start"
+
+    If the LED lights red, or blinks between light blue and red, the NFC reader didn't start. The **NFC Reader** diagnostic entity on the device page shows the same thing. Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
+
+### Every start after that
+
+Once you've scanned a tag, the LED shows how the NFC-1 is connected for 5 seconds each time it starts up, then turns off:
 
 | Color | What it means |
 | --- | --- |
@@ -91,7 +107,9 @@ Each time the NFC-1 starts up, its LED shows how it's connected for 5 seconds, t
 | Green | Connected to Wi-Fi, but not to Home Assistant yet |
 | Yellow | Not connected to Wi-Fi |
 
-On its first start after a fresh install, the LED stays a soft green instead, until you scan your first tag. If it lights red, the NFC reader didn't start. Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
+!!! tip "Check it again any time"
+
+    Tap the NFC-1's button to show the connection color again. A few seconds later the LED lights green if the NFC reader is working, or red if it isn't, and stays on until you scan a tag.
 
 ## Scan your first tag
 

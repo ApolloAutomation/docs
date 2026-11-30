@@ -119,6 +119,8 @@ flowchart LR
 * [How to re-calibrate your CO<sub>2</sub> sensor](https://wiki.apolloautomation.com/products/general/calibrating-and-updating/co2-calibration/)
 * [Put your Apollo devices to sleep!](https://wiki.apolloautomation.com/products/general/battery-sensors/prevent-sleep/)
 * [Set up your new M-1 LED Matrix with Multiple Panels](https://wiki.apolloautomation.com/products/m1/setup/m1-multiple-panels/)
+* [Scan your first tag into Home Assistant with the NFC-1 NFC reader](products/nfc1/setup/getting-started.md)
+* [Wire up and set up an LED strip on the MLED-1 mini WLED controller](products/mled1/setup/getting-started.md)
 * [3D Print your own case in any color or material](https://wiki.apolloautomation.com/products/general/links/)
 
 ### Community

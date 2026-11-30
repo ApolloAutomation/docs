@@ -8,7 +8,7 @@ Beta firmware gets new features and fixes before they reach Stable. It's a great
 
 ## With the Firmware Channel setting
 
-This is the simpler way. Use it if your device has a **Firmware Channel** setting on its device page, like the CAST-1.
+This is the simpler way. Use it if your device has a **Firmware Channel** setting on its device page, like the CAST-1 or NFC-1.
 
 <video src="/assets/firmware-channel-walkthrough.mp4" poster="/assets/firmware-channel-walkthrough-poster.jpg" autoplay loop muted playsinline aria-label="Setting Firmware Channel to Beta, pressing Firmware Update, and the update installing until it shows Up-to-date" style="width: 100%; max-width: 100%; border-radius: 6px;"></video>
 
@@ -35,6 +35,10 @@ This is the simpler way. Use it if your device has a **Firmware Channel** settin
 !!! note "No Press button?"
 
     Some devices only have the **Firmware Update** entity. Select it and choose **Install** once the beta version shows up.
+
+!!! note "On the NFC-1, press Reinstall Firmware"
+
+    The NFC-1 names this button **Reinstall Firmware**. After you change **Firmware Channel**, press **Reinstall Firmware** instead of **Firmware Update**. See [Update the NFC-1 firmware](../../../nfc1/setup/updating-firmware/#switch-to-beta-firmware).
 
 ## With ESPHome Device Builder
 
@@ -105,6 +109,17 @@ Use this if your device doesn't have a **Firmware Channel** setting, or if you b
         url: https://github.com/ApolloAutomation/MTR-1
         ref: beta
         files: [Integrations/ESPHome/MTR-1.yaml]
+        refresh: 1min
+    ```
+
+=== "NFC-1"
+
+    ```yaml
+    packages:
+      ApolloAutomation.NFC-1:
+        url: https://github.com/ApolloAutomation/NFC-1
+        ref: beta
+        files: [Integrations/ESPHome/NFC-1.yaml]
         refresh: 1min
     ```
 

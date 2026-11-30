@@ -16,9 +16,11 @@ The Apollo NFC-1 is an NFC reader, writer, and emulator that runs ESPHome and co
 
 **Feedback you can see and hear:** An RGB LED and a buzzer confirm every scan, write, and error. Adjust the brightness and volume, or turn either one off.
 
-**Bluetooth proxy:** Place the NFC-1 where Bluetooth is weak and switch on its Bluetooth proxy to relay nearby BLE sensors and devices to Home Assistant.
+**Bluetooth proxy:** Place the NFC-1 where Bluetooth is weak and switch on its [Bluetooth proxy](additional-info/bluetooth-proxy.md) to relay nearby BLE sensors and devices to Home Assistant.
 
-**Updates over the air:** Update the firmware from Home Assistant, on the Stable or Beta channel.
+**Updates over the air:** [Update the firmware](setup/updating-firmware.md) from Home Assistant, on the Stable or Beta channel.
+
+**Local control:** Your home runs on your own network. Your devices keep working even if your internet goes down or Apollo goes away. The NFC-1 also keeps reading tags and doesn't restart while it waits for Wi-Fi or Home Assistant to come back.
 
 ## What's in the box
 
@@ -38,8 +40,9 @@ The Apollo NFC-1 is an NFC reader, writer, and emulator that runs ESPHome and co
 | **Card emulation** | Acts as a tag for phones to tap, with an optional Home Assistant app launch on Android |
 | **Supported tags** | NTAG / MIFARE Ultralight and MIFARE Classic |
 | **Feedback** | RGB LED and buzzer, with adjustable brightness and volume |
+| **Button** | Tap it to show the connection status and recheck the NFC reader. Hold it for 10 seconds to factory reset. |
 | **Setup** | Improv over Bluetooth or USB serial, plus a Wi-Fi fallback hotspot |
-| **Firmware** | Open source ESPHome. Custom builds need ESPHome 2026.8 or newer. Source on [GitHub](https://github.com/ApolloAutomation/NFC-1). |
+| **Firmware** | Open source ESPHome, with Stable and Beta channels and over-the-air updates. Custom builds need ESPHome 2026.10.1 or newer. Source on [GitHub](https://github.com/ApolloAutomation/NFC-1). |
 
 [Get started with your NFC-1 :material-arrow-right:](setup/getting-started.md){ .md-button .md-button--primary }
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

@@ -27,7 +27,7 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
 === "USB"
 
-    !!! note "Use Chrome or Edge on a computer"
+    !!! note "Use Chrome, Edge, or Firefox on a computer"
 
         The installer needs a browser that can talk to the USB serial port, and a USB cable that carries data, not only power.
 
@@ -46,6 +46,10 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     6\. Once you see **Device connected to the network!**, your MLED-1 is on your Wi-Fi. Carry on with [Set it up for your strip](#set-it-up-for-your-strip) below.
 
+    !!! tip "The MLED-1 has no status LED"
+
+        The board itself stays dark, so don't wait for a light to tell you it's ready. The installer's messages are your progress check.
+
 === "Hotspot"
 
     !!! tip "Set up one MLED-1 at a time"
@@ -60,7 +64,7 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     4\. Select **WIFI SETTINGS**, click **Scan**, pick your network, and type your Wi-Fi password. Passwords are case sensitive, so take your time here.
 
-    5\. Optionally, set the **mDNS address** to something like `apollo-mled-1`, so you can reach the MLED-1 at `http://apollo-mled-1.local` later instead of hunting for its IP address.
+    5\. Optionally, set the **mDNS address** to something like `apollo-mled-1`, so you can reach the MLED-1 at `http://apollo-mled-1.local` later instead of hunting for its IP address. If you leave it as is, the address is `wled-` followed by the last six characters of the MLED-1's MAC address.
 
     6\. Click **Save & Connect**.
 
@@ -68,13 +72,13 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     !!! warning "http://4.3.2.1/ stops working once the MLED-1 joins your network"
 
-        That address only exists while you're connected to the MLED-1's own hotspot. On your Wi-Fi, use the mDNS address you set, or find the MLED-1's IP address with the WLED app or your router.
+        That address only exists while you're connected to the MLED-1's own hotspot. On your Wi-Fi, use the mDNS address you set, or [find the MLED-1's IP address](../../troubleshooting/find-ip-address-and-hostname/).
 
 ## Set it up for your strip
 
 WLED starts out set for a 30-LED **WS281x RGB** strip. Match it to the strip you wired up so every LED lights in the right color.
 
-1\. Open the MLED-1's WLED page in a browser at its IP address or mDNS address, or open it in the WLED app.
+1\. Open the MLED-1's WLED page in a browser at its IP address or mDNS address, or open it in the WLED app. If you don't know the address, [find the IP address and hostname](../../troubleshooting/find-ip-address-and-hostname/).
 
 2\. Click **Config**, then **LED & Hardware**.
 
@@ -102,8 +106,12 @@ Once the MLED-1 is on your Wi-Fi, Home Assistant discovers it through the WLED i
 
 Your MLED-1 now has its own device page in Home Assistant. Switch it on and off, change the color and brightness, and pick effects and presets right from your dashboard.
 
+!!! tip "Using Homey instead?"
+
+    Version 2.5.0 and later of the Apollo Automation app for Homey add the MLED-1 as a light, with on and off, brightness, color, and flow cards to set an effect, set a palette, or activate a preset. Homey finds MLED-1s on your network, and you can add one by its address if it doesn't show up.
+
 !!! success "Next step: keep your firmware current"
 
     Your MLED-1 is lighting up your strip. When a new firmware release comes out, update it from the Apollo installer and keep your settings.
 
-    [Update or reflash the MLED-1](../troubleshooting/reflash.md){ .md-button .md-button--primary }
+    [Update or reflash the MLED-1](../../troubleshooting/reflash/){ .md-button .md-button--primary }
