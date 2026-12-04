@@ -41,8 +41,9 @@ Most problems with an Apollo MLED-1 come down to a setting that doesn't match yo
 
 | Problem | Fix |
 | --- | --- |
-| WLED's **Auto update** button doesn't work | It can't fetch MLED-1 builds yet. Use the Apollo installer or a manual upload. See [update or reflash the MLED-1](reflash.md). |
-| A manual upload is refused | The MLED-1 only accepts files built for it, named like `WLED_16.0.1_Apollo_MLED-1.bin`. Download the file from the [MLED-1 releases](https://github.com/ApolloAutomation/MLED-1/releases). |
+| WLED's **Auto update** button doesn't work | On firmware 16.0.1 it can't fetch MLED-1 builds. Update once with the Apollo installer, a manual upload, or Home Assistant; from 16.0.2 on, the button works. See [update or reflash the MLED-1](reflash.md). |
+| A manual upload is refused | The MLED-1 only accepts files built for it, named like `WLED_16.0.2_Apollo_MLED-1.bin`. Download the file from the [MLED-1 releases](https://github.com/ApolloAutomation/MLED-1/releases). |
+| An update says **Client is not on local subnet** | The MLED-1 only accepts updates from its own network by default, and Home Assistant or your computer is on a different subnet or VLAN. Untick **Only allow update from same network/WiFi** under **Config → Security & Updates**, click **Save**, and update again. See [update or reflash the MLED-1](reflash.md#know-when-an-update-is-out). |
 | The installer can't find a serial port | Use a USB cable that carries data, not only power, and close any other browser tab or app that's connected to the MLED-1. If it still can't connect, [start the MLED-1 in boot mode](reflash.md#if-the-installer-cant-connect). |
 
 Still stuck? Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.

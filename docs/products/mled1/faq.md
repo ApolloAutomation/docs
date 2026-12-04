@@ -66,7 +66,7 @@ Its hostname is `wled-` followed by the last six characters of its MAC address, 
 
 ## How do I update the firmware?
 
-Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings. The **Auto update** button on WLED's update page can't fetch MLED-1 builds yet. See [update or reflash the MLED-1](troubleshooting/reflash.md).
+Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings, and so does the **Firmware** update in Home Assistant. From firmware 16.0.2, the **Auto update** button on WLED's update page works too. See [update or reflash the MLED-1](troubleshooting/reflash.md).
 
 ## Can I put stock WLED on the MLED-1?
 

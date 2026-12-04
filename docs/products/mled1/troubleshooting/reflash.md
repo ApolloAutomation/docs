@@ -6,13 +6,17 @@ description: Update your Apollo MLED-1 to the latest firmware over USB with the 
 
 There are two ways to put new firmware on your Apollo MLED-1. The Apollo installer works over USB and can also start you fresh. WLED's manual upload works over Wi-Fi, so the MLED-1 can stay where it's mounted.
 
-!!! tip "WLED's Auto update button can't fetch MLED-1 builds yet"
+!!! tip "Auto update works from firmware 16.0.2"
 
-    The **Auto update** button on WLED's update page can't download Apollo's MLED-1 builds yet. Use one of the two ways below instead.
+    From firmware 16.0.2, the **Auto update** button on WLED's update page downloads Apollo's latest MLED-1 build for you. On 16.0.1 it can't, so update once with one of the ways below, or from Home Assistant.
 
 ## Know when an update is out
 
-New MLED-1 releases are listed on [GitHub](https://github.com/ApolloAutomation/MLED-1/releases). If you use Home Assistant, the MLED-1's **Firmware** entity tells you too: it shows the installed version and the latest MLED-1 release, and an update shows up under **Settings** when a new one is out.
+New MLED-1 releases are listed on [GitHub](https://github.com/ApolloAutomation/MLED-1/releases). If you use Home Assistant, the MLED-1's **Firmware** entity tells you too: it shows the installed version and the latest MLED-1 release, and an update shows up under **Settings** when a new one is out. Click **Install** to update over Wi-Fi; your settings stay put.
+
+!!! warning "If the update is refused with \"Client is not on local subnet\""
+
+    By default, the MLED-1 only accepts updates from the same network it's on. If Home Assistant, or the computer you upload from, is on a different subnet or VLAN, open the MLED-1's WLED page, click **Config → Security & Updates**, untick **Only allow update from same network/WiFi**, and click **Save**. Tick it again after updating if you like.
 
 ![The MLED-1's Firmware update dialog in Home Assistant, showing the installed version 16.0.1 and the latest version 16.0.1](/assets/mled-1-ha-firmware.png)
 
@@ -63,7 +67,7 @@ The MLED-1 stays in boot mode until it restarts, so unplug it and plug it back i
 
 ## Update over Wi-Fi
 
-Each MLED-1 release on GitHub carries an update file named like `WLED_16.0.1_Apollo_MLED-1.bin`. Upload it from the MLED-1's own WLED page and your settings and presets stay put.
+Each MLED-1 release on GitHub carries an update file named like `WLED_16.0.2_Apollo_MLED-1.bin`. Upload it from the MLED-1's own WLED page and your settings and presets stay put.
 
 1\. Download the `WLED_<version>_Apollo_MLED-1.bin` file from the latest [MLED-1 release on GitHub](https://github.com/ApolloAutomation/MLED-1/releases).
 

@@ -6,9 +6,9 @@ description: Update your Apollo MLED-1 to the latest firmware over USB with the 
 
 There are two ways to put new firmware on your Apollo MLED-1. The Apollo installer works over USB and can also start you fresh. WLED's manual upload works over Wi-Fi, so the MLED-1 can stay where it's mounted.
 
-!!! tip "WLED's Auto update button can't fetch MLED-1 builds yet"
+!!! tip "Auto update works from firmware 16.0.2"
 
-    The **Auto update** button on WLED's update page can't download Apollo's MLED-1 builds yet. Use one of the two ways below instead.
+    From firmware 16.0.2, the **Auto update** button on WLED's update page downloads Apollo's latest MLED-1 build for you. On 16.0.1 it can't, so update once with one of the ways below, or from Home Assistant.
 
 ## Update or reflash over USB
 
