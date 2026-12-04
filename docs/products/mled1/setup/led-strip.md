@@ -50,6 +50,8 @@ WLED starts out set for 30 **WS281x RGB** LEDs with **GRB** color order on GPIO 
 
 2\. Click **Config**, then **LED & Hardware**.
 
+![The MLED-1's Config menu, with WiFi & Network, LED & Hardware, Pin Info, 2D Configuration, User Interface, Sync Interfaces, Time & Macros, and Usermods buttons](/assets/mled-1-config-menu.png){ .phone-media }
+
 3\. Under **LED outputs**, set:
 
 - **LED type** (the drop-down next to **1:**): the LED chip on your strip. Pick **WS281x RGB** for WS2812B and 5V WS2811 strips, or **SK6812/WS2814 RGBW** for strips with a separate white LED.
@@ -58,6 +60,8 @@ WLED starts out set for 30 **WS281x RGB** LEDs with **GRB** color order on GPIO 
 - **Data GPIO**: leave it at **13**. That's the pin wired to the MLED-1's data terminal.
 
 ![LED & Hardware settings on the MLED-1 with one LED output set to WS281x RGB, Color Order GRB, Length 60, and Data GPIO 13](/assets/mled-1-led-settings.png)
+
+<video class="phone-media" src="/assets/mled-1-led-count.mp4" autoplay loop muted playsinline aria-label="Opening Config, then LED & Hardware on the MLED-1's WLED page, scrolling to LED outputs, and changing Length from 600 to 150. The Recommended power supply line updates to match"></video>
 
 4\. Click **Save**.
 
