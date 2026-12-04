@@ -27,15 +27,15 @@ Your strip starts with one segment that covers every LED. Shrink it, then add a 
 
 1\. Open the MLED-1's WLED page and tap **Segments**.
 
-2\. Tap the pencil icon on the first segment to edit it. Set its **Stop LED** to where you want it to end, such as `30`, and tap the checkmark to apply.
+2\. Tap the arrow on the right of the first segment to open it. Set its **Stop LED** to where you want it to end, such as `30`, and tap the checkmark to apply.
 
 3\. Tap **Add segment**. WLED fills in the next free LED as the start. Set its **Stop LED** to the end of your strip, such as `60`, give it a name if you like, and tap the checkmark.
 
-<video src="/assets/mled-1-add-segment.mp4" autoplay loop muted playsinline aria-label="The Segments tab on the MLED-1's WLED page, with the first segment shortened to Stop LED 30, then Add segment tapped and a second segment set from 30 to 60"></video>
+<video class="phone-media" src="/assets/mled-1-add-segment.mp4" autoplay loop muted playsinline aria-label="The Segments tab on the MLED-1's WLED page, with the first segment opened and its Stop LED set to 30, then Add segment tapped, the new segment's Stop LED changed from 600 to 60, and the checkmark tapped"></video>
 
 Both segments now show in the list, and the strip shows them side by side.
 
-![The Segments tab with two segments, Shelf top from 0 to 30 and Shelf bottom from 30 to 60, each with its own power button and brightness slider](/assets/mled-1-segments-tab.png)
+![The Segments tab with two segments, Shelf top from 0 to 30 and Shelf bottom from 30 to 60, each with its own power button and brightness slider](/assets/mled-1-segments-tab.png){ .phone-media }
 
 ## Give each segment its own look
 
@@ -51,7 +51,7 @@ Each segment also has its own power button and brightness slider in the list, so
 
 !!! tip "Handy segment options"
 
-    Tap the pencil icon on a segment for more options. **Reverse direction** runs an effect the other way, which helps when a strip folds back on itself. **Mirror effect** makes the effect run out from the center. **Grouping** lights LEDs in groups, and **Spacing** leaves dark LEDs between them.
+    Open a segment with its arrow for more options. **Reverse direction** runs an effect the other way, which helps when a strip folds back on itself. **Mirror effect** makes the effect run out from the center. **Grouping** lights LEDs in groups, and **Spacing** leaves dark LEDs between them.
 
 ## Keep your segments
 

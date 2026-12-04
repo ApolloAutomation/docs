@@ -31,6 +31,10 @@ Make the button start your favorite looks instead.
 
 3\. Under **Button Action Presets**, pick a preset for **Short press**, **Long press**, and **Double press**. Leave one empty to keep its default action.
 
+!!! warning "Don't set the same preset for all three"
+
+    If **Short press**, **Long press**, and **Double press** all use the same preset, the button can't open the hotspot or factory reset the MLED-1 anymore.
+
 4\. Click **Save**.
 
 Double press does nothing until you give it a preset.

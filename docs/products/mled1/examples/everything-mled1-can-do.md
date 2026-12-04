@@ -14,7 +14,7 @@ Your Apollo MLED-1 runs Apollo's build of WLED, so one small board gives your LE
 
 Most of what you'll do happens on the MLED-1's own WLED page. Open it in any browser at the MLED-1's address, or in the WLED app:
 
-![The MLED-1's WLED page with the color wheel, brightness slider, and the Colors, Effects, Segments, and Presets tabs along the bottom](/assets/mled-1-colors-tab.png)
+![The MLED-1's WLED page with the color wheel, brightness slider, and the Colors, Effects, Segments, and Presets tabs along the bottom](/assets/mled-1-colors-tab.png){ .phone-media }
 
 ## All MLED-1 guides
 

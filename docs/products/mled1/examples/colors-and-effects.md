@@ -22,7 +22,7 @@ Open the MLED-1's WLED page in a browser at its IP address or mDNS address, or o
 
 3\. Tap the **Power** button at the top if the strip is off, and drag the top slider to set the overall brightness.
 
-![The Colors tab on the MLED-1's WLED page, with the color wheel, the three numbered color slots, and quick color buttons](/assets/mled-1-colors-tab.png)
+![The Colors tab on the MLED-1's WLED page, with the color wheel, the three numbered color slots, and quick color buttons](/assets/mled-1-colors-tab.png){ .phone-media }
 
 The strip changes as you drag. The quick color buttons under the wheel set common colors in one tap.
 
@@ -38,13 +38,13 @@ The strip changes as you drag. The quick color buttons under the wheel set commo
 
 3\. Drag the sliders above the list to tune it. Most effects have a speed slider and an intensity slider. Some effects add more sliders or options, and each one is labeled.
 
-<video src="/assets/mled-1-pick-effect.mp4" autoplay loop muted playsinline aria-label="The Effects tab on the MLED-1's WLED page, with Rainbow picked from the list and the speed slider dragged to make it run faster"></video>
+<video class="phone-media" src="/assets/mled-1-pick-effect.mp4" autoplay loop muted playsinline aria-label="The Effects tab on the MLED-1's WLED page, with Rainbow picked from the list and the speed slider dragged to make it run faster"></video>
 
 **Solid** at the top of the list takes you back to a plain color.
 
 !!! tip "Effects that need sound or a matrix"
 
-    Effects marked with a music note react to sound, and need a sound source the MLED-1 doesn't have built in. Effects marked as 2D are made for LED panels, not strips. Use the filter buttons at the top of the list to hide them.
+    Effects marked with a music note react to sound, and need a sound source the MLED-1 doesn't have built in. Effects marked as 2D are made for LED panels, not strips. Tick the **1D** filter (three dots) at the top of the list to list only strip effects. Effects with a music note still show, but they stay still without sound.
 
 ## Color an effect with a palette
 

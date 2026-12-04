@@ -20,11 +20,11 @@ A preset saves a whole look: colors, effect, palette, brightness, and segments. 
 
 3\. Type a name, such as `Movie night`.
 
-4\. Leave **Use current state** ticked, so the preset saves what the strip shows right now. Leave **Include brightness** and **Save segment bounds** ticked to save the brightness and the segments too.
+4\. Leave **Use current state** ticked, so the preset saves what the strip shows right now. Leave **Include brightness** and **Save segment bounds** ticked to save the brightness and the segments too. **Apply at boot** is ticked when no power-up preset is set yet, as on your first preset. Untick it unless you want this look every time the MLED-1 powers up.
 
 5\. Tap **Save**.
 
-![The new preset form on the MLED-1's WLED page, named Movie night, with Use current state, Include brightness, and Save segment bounds ticked, and Save to ID set to 1](/assets/mled-1-preset-editor.png)
+![The new preset form on the MLED-1's WLED page, named Movie night, with Use current state, Include brightness, Save segment bounds, and Apply at boot ticked, and Save to ID set to 1](/assets/mled-1-preset-editor.png){ .phone-media }
 
 Your preset now shows in the **Presets** list. Tap it any time to bring the look back.
 
@@ -32,7 +32,7 @@ Your preset now shows in the **Presets** list. Tap it any time to bring the look
 
     Type one or two characters, or an emoji, in **Quick load label** and the preset gets its own button at the top of the **Presets** tab.
 
-To change a preset, set up the new look, tap the pencil icon on the preset, tick **Overwrite with state**, and tap **Save**.
+To change a preset, set up the new look, tap the arrow on the preset, tick **Overwrite with state**, and tap **Save**.
 
 ## Build a playlist
 
@@ -81,7 +81,7 @@ If you use Home Assistant, an automation is usually the easier place to schedule
 
 ## Put a preset on the button
 
-Under **Config → Time & Macros → Button Action Presets**, pick a preset for **Short press**, **Long press**, or **Double press** of the MLED-1's button, and click **Save**. See [the button and factory reset](button-and-factory-reset.md).
+Under **Config → Time & Macros → Button Action Presets**, pick a preset for **Short press**, **Long press**, or **Double press** of the MLED-1's button, and click **Save**. Don't give all three the same preset, or the button can't open the hotspot or factory reset anymore. See [the button and factory reset](button-and-factory-reset.md).
 
 ## Back up your presets
 
