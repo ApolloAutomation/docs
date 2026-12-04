@@ -41,7 +41,25 @@ To check which version your MLED-1 runs, open its WLED page and click **Config â
 
 6\. Click **Next**, then **Install**, and keep the page visible until you see **Installation complete!**.
 
-If you kept your settings, the MLED-1 rejoins your Wi-Fi and Home Assistant on its own. If you erased it, set it up again from [getting started](../../setup/getting-started/#connect-to-your-network).
+<!-- TODO(video): mled-1-installer-steps.mp4, the Apollo installer with an MLED-1 plugged in over USB: Connect & Install, the serial port picked in the browser popup, Install Apollo MLED-1, the Erase device prompt, and Installation complete!. Needs an MLED-1 on USB; blank the serial port name if it includes a serial number. -->
+
+If you kept your settings, the MLED-1 rejoins your Wi-Fi and Home Assistant on its own. If you erased it, set it up again from [getting started](../../setup/getting-started/#connect-to-your-network). If the MLED-1 doesn't start up after **Installation complete!**, unplug it and plug it back in.
+
+### If the installer can't connect
+
+If no serial port shows up, or the installer stops with an error while connecting, first try a different USB cable, since many only carry power. If that doesn't help, start the MLED-1 in boot mode, which makes it wait for new firmware:
+
+1\. Unplug the MLED-1 from USB.
+
+2\. Press and hold the MLED-1's button.
+
+3\. While still holding the button, plug the USB cable back in, then let go.
+
+4\. Click **Connect & Install** again and pick the serial port.
+
+<!-- TODO(video): mled-1-boot-mode.mp4, a hand holding the MLED-1's button while plugging in the USB-C cable, then letting go. Needs hardware; confirm on a real MLED-1 that this starts download mode before publishing. -->
+
+The MLED-1 stays in boot mode until it restarts, so unplug it and plug it back in once the installer shows **Installation complete!**.
 
 ## Update over Wi-Fi
 

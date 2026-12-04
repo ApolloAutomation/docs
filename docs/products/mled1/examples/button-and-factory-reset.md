@@ -21,6 +21,8 @@ The small button on your Apollo MLED-1 turns your strip on and off without a pho
 
 The hotspot and factory reset only happen when you let go, so count while you hold. The strip also changes to a random color after the first second, which is normal.
 
+The button is also the MLED-1's boot button. Holding it while you plug in USB starts the MLED-1 in boot mode for the installer, which you only need if the installer can't connect. See [update or reflash the MLED-1](../troubleshooting/reflash.md#if-the-installer-cant-connect).
+
 ## Give the button your own presets
 
 Make the button start your favorite looks instead.

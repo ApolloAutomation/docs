@@ -34,6 +34,8 @@ Your MLED-1 now has its own device page. Find it under **Settings → Devices & 
 
     [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=wled)
 
+    <video src="/assets/mled-1-ha-add-wled-host.mp4" autoplay loop muted playsinline aria-label="Clicking Add integration in Home Assistant, searching for WLED, selecting it, and typing apollo-mled-1.local in the Host box"></video>
+
 ## The entities
 
 The device page groups the MLED-1's entities into **Controls**, **Configuration**, and **Diagnostic**.
@@ -62,6 +64,10 @@ In the entity IDs below, `apollo_mled_1` is the device name Home Assistant gives
 | **Max current** | The brightness limiter's setting, in mA. See [set the brightness limiter](../setup/led-strip.md#set-the-brightness-limiter). |
 | **LED count** | The number of LEDs WLED is set for. |
 | **IP** | The MLED-1's IP address. |
+
+The **Configuration** controls change the strip right away. Pick a **Color palette**, drag **Speed** or **Intensity**, and watch the effect change:
+
+<video src="/assets/mled-1-ha-device-controls.mp4" autoplay loop muted playsinline aria-label="The MLED-1's device page in Home Assistant, with a new Color palette picked and the Speed and Intensity sliders dragged"></video>
 
 A few more diagnostic sensors (uptime, free memory, and Wi-Fi signal) are disabled by default. To turn one on, click the **entities not shown** line under **Diagnostic**, select the sensor, click the gear icon, and turn on **Enabled**.
 
@@ -120,6 +126,8 @@ To check it now, open the automation's three-dot menu and choose **Run actions**
     - **Run an effect:** change `Solid` to an effect name from the light's **Effect** list, such as `Candle` or `Rainbow`.
     - **Use a preset instead:** replace the `light.turn_on` action with the one below, using the name of a preset saved on the MLED-1.
     - **Turn it off at bedtime:** add a second automation with a **Time** trigger and the `light.turn_off` action.
+    - **Show alerts:** blink the strip red when a door opens, or color it by a sensor reading. See [show Home Assistant alerts on your strip](home-assistant-alerts.md).
+    - **Celebrate when your team scores:** with an Apollo M-1 running Game Day Scoreboard, your strip can blink in your team's color. See [celebrate when your team scores](home-assistant-alerts.md#celebrate-when-your-team-scores).
 
 ```yaml title="Start a saved preset"
 actions:
@@ -130,10 +138,11 @@ actions:
       option: Movie night
 ```
 
-!!! success "Next step: control it from your phone"
+!!! success "Next step: show alerts on your strip"
 
-    Your MLED-1 is part of your smart home. For quick changes away from Home Assistant, the WLED app puts the full WLED page on your phone.
+    Your MLED-1 is part of your smart home. Now make it tell you things: blink red when a door opens, or shade from green to red as the air gets stuffy.
 
-    [WLED app](wled-app.md){ .md-button .md-button--primary }
+    [Show Home Assistant alerts on your strip](home-assistant-alerts.md){ .md-button .md-button--primary }
+    [WLED app](wled-app.md){ .md-button }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

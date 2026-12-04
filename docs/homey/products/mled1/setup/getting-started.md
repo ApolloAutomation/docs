@@ -62,11 +62,18 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     1\. Plug in your MLED-1.
 
-    2\. On your phone or computer, open the Wi-Fi settings and join **Apollo MLED-1 Hotspot**. It's an open network, so there's no password to type.
+    2\. On your phone or computer, open the Wi-Fi settings and join **Apollo MLED-1 Hotspot**. It's an open network, so there's no password to type. If your phone warns that the network has no internet, choose to stay connected. (1)
+    { .annotate }
+
+    1.  Your phone or computer may open the WLED page in a small window by itself. That's a captive portal, a cut-down browser your device uses for sign-in pages. Most of WLED works in it, but if a control is missing or does nothing, open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> in your regular browser instead.
 
     3\. Wait for the **Welcome to WLED** page to open. If it doesn't, open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> in a browser.
 
+    ![The Welcome to WLED page on the MLED-1, with the WIFI SETTINGS and TO THE CONTROLS! buttons](/assets/mled-1-welcome.png){ .phone-media }
+
     4\. Select **WIFI SETTINGS**, click **Scan**, pick your network, and type your Wi-Fi password. Passwords are case sensitive, so take your time here.
+
+    <video class="phone-media" src="/assets/mled-1-join-home-wifi.mp4" autoplay loop muted playsinline aria-label="The WiFi & Network page on the MLED-1, with a home network name typed in the network name box, the password typed in the password box, and the Save & Connect button at the bottom"></video>
 
     5\. Optionally, set the **mDNS address** to something like `apollo-mled-1`, so you can reach the MLED-1 at `http://apollo-mled-1.local` later instead of hunting for its IP address. If you leave it as is, the address is `wled-` followed by the last six characters of the MLED-1's MAC address.
 

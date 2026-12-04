@@ -538,6 +538,12 @@ nav:
             - WLED App: products/mled1/examples/wled-app.md
             - Button and Factory Reset: products/mled1/examples/button-and-factory-reset.md
             - Sync WLED Devices: products/mled1/examples/sync-wled-devices.md
+          - Additional Info:
+            - Use Without Wi-Fi: products/mled1/setup/use-without-wifi.md
+          - Addons:
+            - WizMote Remote: products/mled1/addons/wizmote-remote.md
+          - Examples:
+            - Show Home Assistant Alerts: products/mled1/examples/home-assistant-alerts.md
           - Troubleshooting:
             - Common Problems: products/mled1/troubleshooting/common-problems.md
             - Update or Reflash: products/mled1/troubleshooting/reflash.md

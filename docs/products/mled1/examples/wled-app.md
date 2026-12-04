@@ -38,7 +38,17 @@ Everything on the WLED page works in the app: colors, effects, segments, presets
 
 ## Change the name the app shows
 
-The app shows the MLED-1's **Device Name**. To change it, open the MLED-1 in the app, tap **Config → User Interface**, edit **Device Name**, and tap **Save**. Home Assistant keeps its own name for the device, so rename it there separately if you like.
+The app shows the MLED-1's **Device Name**. Give each strip a name that says where it lives, like `Kitchen shelf`, so you can tell your lights apart at a glance.
+
+1\. Open the MLED-1 in the app, or its WLED page in a browser.
+
+2\. Tap **Config**, then **User Interface**.
+
+3\. Edit **Device Name** and tap **Save**.
+
+<video class="phone-media" src="/assets/mled-1-device-name.mp4" autoplay loop muted playsinline aria-label="Opening Config, then User Interface on the MLED-1's WLED page, and changing Device Name from Apollo MLED-1 to Kitchen shelf"></video>
+
+The new name shows in the app's device list and runs up the right edge of the WLED page. Home Assistant keeps its own name for the device, so rename it there separately if you like. To change the address you type in a browser instead, see [give it a name you'll remember](../troubleshooting/find-ip-address-and-hostname.md#give-it-a-name-youll-remember).
 
 ## Update from Apollo, not the app
 

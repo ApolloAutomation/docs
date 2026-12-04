@@ -31,7 +31,23 @@ There are two ways to put new firmware on your Apollo MLED-1. The Apollo install
 
 6\. Click **Next**, then **Install**, and keep the page visible until you see **Installation complete!**.
 
-If you kept your settings, the MLED-1 rejoins your Wi-Fi on its own, and Homey picks it up again. If you erased it, set it up again from [getting started](../../setup/getting-started/#connect-to-your-network).
+If you kept your settings, the MLED-1 rejoins your Wi-Fi on its own, and Homey picks it up again. If you erased it, set it up again from [getting started](../../setup/getting-started/#connect-to-your-network). If the MLED-1 doesn't start up after **Installation complete!**, unplug it and plug it back in.
+
+### If the installer can't connect
+
+If no serial port shows up, or the installer stops with an error while connecting, first try a different USB cable, since many only carry power. If that doesn't help, start the MLED-1 in boot mode, which makes it wait for new firmware:
+
+1\. Unplug the MLED-1 from USB.
+
+2\. Press and hold the MLED-1's button.
+
+3\. While still holding the button, plug the USB cable back in, then let go.
+
+4\. Click **Connect & Install** again and pick the serial port.
+
+<!-- TODO(video): mled-1-boot-mode.mp4, a hand holding the MLED-1's button while plugging in the USB-C cable, then letting go. Needs hardware; confirm on a real MLED-1 that this starts download mode before publishing. -->
+
+The MLED-1 stays in boot mode until it restarts, so unplug it and plug it back in once the installer shows **Installation complete!**.
 
 ## Update over Wi-Fi
 

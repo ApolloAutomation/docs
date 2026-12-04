@@ -36,6 +36,12 @@ The WLED Native app finds WLED devices on your network and shows each one's addr
 
 4\. Scroll to **DNS & mDNS**. The box before `.local` is the hostname, and **Client IP** below it is the IP address.
 
+<!-- TODO(video): mled-1-wled-app-find-ip.mp4, the WLED Native app on a phone, selecting the Apollo MLED-1 in the device list, then Config, WiFi & Network, and scrolling to DNS & mDNS. Needs a phone; blank the Client IP and any network names. -->
+
+![The DNS & mDNS section of the MLED-1's WiFi & Network settings, with the hostname in the mDNS address box before .local and the IP address next to Client IP](/assets/mled-1-dns-mdns.png)
+
+The same page opens in any browser at the MLED-1's address, under **Config → WiFi & Network**.
+
 !!! tip "Update from the Apollo installer, not the app"
 
     If the WLED app offers a firmware update, skip it. Update the MLED-1 with Apollo's own files from the [update guide](../reflash/).
@@ -56,13 +62,19 @@ A hostname you choose is easier to remember than an IP address, and it doesn't c
 
 2\. Under **DNS & mDNS**, type a new **mDNS address** using letters, numbers, and dashes, like `kitchen-shelf`.
 
+![WiFi & Network settings on the MLED-1, with the DNS & mDNS section and its mDNS address box at the bottom](/assets/mled-1-wifi-settings.png)
+
 3\. Click **Save & Connect**.
 
 From now on, open `http://kitchen-shelf.local` (with your own name) in a browser to reach your MLED-1.
 
+!!! tip "Pick a name that works as an address"
+
+    Use lowercase letters `a` to `z`, numbers, and dashes, up to 32 characters, and start and end with a letter or number. Skip spaces, underscores, and dots, which don't belong in a network address: use `kitchen-shelf`, not `Kitchen Shelf` or `kitchen_shelf`. Give each WLED light its own name, so two never answer to the same address.
+
 !!! tip "Change the name the apps show"
 
-    The hostname is the network address. To change the name the WLED page and app show for the MLED-1, open **Config → User Interface** and edit **Device Name**.
+    The hostname is the network address. To change the name the WLED page and app show for the MLED-1, open **Config → User Interface**, edit **Device Name**, and click **Save**.
 
 !!! success "Next step: set it up for your strip"
 
