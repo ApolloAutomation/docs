@@ -64,7 +64,7 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     3\. Wait for the **Welcome to WLED** page to open. If it doesn't, open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> in a browser.
 
-    <video class="phone-media" src="/assets/mled-1-hotspot-join.mp4" autoplay loop muted playsinline aria-label="A phone's Wi-Fi list with Apollo MLED-1 Hotspot selected, then the Welcome to WLED page opening and WIFI SETTINGS tapped"></video>
+    <!-- TODO(video): mled-1-hotspot-join.mp4, a phone's Wi-Fi list with Apollo MLED-1 Hotspot selected, then the Welcome to WLED page opening and WIFI SETTINGS tapped. -->
 
     4\. Select **WIFI SETTINGS**, click **Scan**, pick your network, and type your Wi-Fi password. Passwords are case sensitive, so take your time here. The MLED-1 joins 2.4 GHz networks.
 

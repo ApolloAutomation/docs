@@ -8,7 +8,7 @@ description: Learn what each press of the Apollo MLED-1's button does, bring bac
 
 The small button on your Apollo MLED-1 turns your strip on and off without a phone, and it's also your way back in if the MLED-1 ever loses its Wi-Fi. This guide covers what each press does, how to give it your own presets, and how to start over with a factory reset.
 
-![The MLED-1 next to its USB-C port, with the button circled](/assets/mled-1-button.png)
+<!-- TODO(image): mled-1-button.png, the MLED-1 next to its USB-C port, with the button circled. -->
 
 ## What each press does
 

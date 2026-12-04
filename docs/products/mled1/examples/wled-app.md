@@ -28,7 +28,7 @@ The WLED Native app finds every WLED light on your network and opens each one's 
 
 3\. Tap the MLED-1 to open its controls.
 
-![The WLED Native app's device list on a phone, with the Apollo MLED-1 listed and switched on](/assets/mled-1-wled-app.png)
+<!-- TODO(image): mled-1-wled-app.png, the WLED Native app's device list on a phone, with the Apollo MLED-1 listed and switched on. -->
 
 Everything on the WLED page works in the app: colors, effects, segments, presets, and **Config**. The guides for [colors and effects](colors-and-effects.md), [segments](segments.md), and [presets and playlists](presets-and-playlists.md) work the same way here.
 

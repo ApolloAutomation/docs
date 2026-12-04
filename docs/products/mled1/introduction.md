@@ -8,7 +8,7 @@ description: Meet the Apollo MLED-1, a mini WLED controller for addressable LED 
 
 The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs Apollo's build of WLED, so you get WLED's effects, palettes, and presets from the moment it's on your Wi-Fi, and Home Assistant picks it up through the WLED integration.
 
-<video src="/assets/mled-1-strip-effects.mp4" autoplay loop muted playsinline aria-label="An LED strip on a shelf driven by the MLED-1, changing from warm white to a slow rainbow and then a twinkle effect"></video>
+<!-- TODO(video): mled-1-strip-effects.mp4, an LED strip on a shelf driven by the MLED-1, changing from warm white to a slow rainbow and then a twinkle effect. -->
 
 **Small enough to hide:** The MLED-1 fits in the palm of your hand, with one WAGO output for your LED strip. Tuck it behind a TV, under a shelf, or inside a project box.
 

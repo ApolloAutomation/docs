@@ -53,7 +53,7 @@ A playlist plays your presets one after another, each for as long as you choose.
 
 6\. Tap **Save**. Tap **Test** first if you want to watch it before saving.
 
-![The new playlist form with two entries, each with a preset, a Duration, and a Transition, and Repeat indefinitely ticked](/assets/mled-1-playlist-editor.png)
+<!-- TODO(image): mled-1-playlist-editor.png, the new playlist form with two entries, each with a preset, a Duration, and a Transition, and Repeat indefinitely ticked. -->
 
 Tap the playlist in the **Presets** list to start it. Pick any other preset or effect to stop it.
 

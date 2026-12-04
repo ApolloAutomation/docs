@@ -32,7 +32,7 @@ Common strips that fit: WS2812B, WS2811 (5V), SK6812 RGB, and SK6812 RGBW.
 
 2\. Push each wire into its matching terminal on the MLED-1's WAGO connector. The terminals are labeled on the board.
 
-![The MLED-1's WAGO connector with the 5V, data, and ground terminals labeled, and a strip's three wires going into them](/assets/mled-1-wiring.png)
+<!-- TODO(image): mled-1-wiring.png, the MLED-1's WAGO connector with the 5V, data, and ground terminals labeled, and a strip's three wires going into them. -->
 
 3\. Plug the MLED-1 back into power.
 

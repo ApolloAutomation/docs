@@ -24,7 +24,7 @@ Home Assistant discovers the MLED-1 on its own once it's on your Wi-Fi.
 
 3\. Choose an **Area** if you like, then click **Finish**.
 
-![The Discovered section of Devices & services in Home Assistant, with a WLED card for the Apollo MLED-1 and its Add button](/assets/mled-1-ha-discovered.png)
+<!-- TODO(image): mled-1-ha-discovered.png, the Discovered section of Devices & services in Home Assistant, with a WLED card for the Apollo MLED-1 and its Add button. -->
 
 Your MLED-1 now has its own device page. Find it under **Settings → Devices & services → WLED**.
 
