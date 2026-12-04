@@ -528,7 +528,18 @@ nav:
           - Introduction: products/mled1/introduction.md
           - FAQ: products/mled1/faq.md
           - Getting Started: products/mled1/setup/getting-started.md
+          - Set Up Your LED Strip: products/mled1/setup/led-strip.md
+          - Guides:
+            - Everything Your MLED-1 Can Do: products/mled1/examples/everything-mled1-can-do.md
+            - Colors, Effects, and Palettes: products/mled1/examples/colors-and-effects.md
+            - Segments: products/mled1/examples/segments.md
+            - Presets and Playlists: products/mled1/examples/presets-and-playlists.md
+            - Home Assistant: products/mled1/examples/home-assistant.md
+            - WLED App: products/mled1/examples/wled-app.md
+            - Button and Factory Reset: products/mled1/examples/button-and-factory-reset.md
+            - Sync WLED Devices: products/mled1/examples/sync-wled-devices.md
           - Troubleshooting:
+            - Common Problems: products/mled1/troubleshooting/common-problems.md
             - Update or Reflash: products/mled1/troubleshooting/reflash.md
             - Find IP Address and Hostname: products/mled1/troubleshooting/find-ip-address-and-hostname.md
       - mmWave Sensors:

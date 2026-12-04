@@ -8,6 +8,8 @@ description: Meet the Apollo MLED-1, a mini WLED controller for addressable LED 
 
 The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs Apollo's build of WLED, so you get WLED's effects, palettes, and presets from the moment it's on your Wi-Fi, and Home Assistant picks it up through the WLED integration.
 
+<video src="/assets/mled-1-strip-effects.mp4" autoplay loop muted playsinline aria-label="An LED strip on a shelf driven by the MLED-1, changing from warm white to a slow rainbow and then a twinkle effect"></video>
+
 **Small enough to hide:** The MLED-1 fits in the palm of your hand, with one WAGO output for your LED strip. Tuck it behind a TV, under a shelf, or inside a project box.
 
 **WLED, set up for the MLED-1:** The firmware already knows which pin drives your strip and names its own setup hotspot, **Apollo MLED-1 Hotspot**. Pick your strip's type and length, and you're lighting it up.
@@ -16,19 +18,23 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 
 **Wi-Fi setup over USB:** Flash the firmware and put the MLED-1 on your Wi-Fi in one go from the Apollo installer in your browser. No hotspot needed.
 
+**Everything WLED does:** Effects and palettes, segments that split one strip into parts, presets and playlists, a fade-out timer, and sync between WLED lights. [Everything your MLED-1 can do](examples/everything-mled1-can-do.md) has a short guide for each.
+
 ![The Apollo MLED-1 in the palm of a hand, showing its WAGO LED output connector and USB-C port](/assets/mled-1-connector.jpg)
 
 ## Product details
 
 | Spec | Detail |
 | --- | --- |
-| **Rating** | 5V, 3A |
+| **Rating** | 5V, 3A, with WLED's brightness limiter set to 850 mA out of the box |
 | **LED output** | One WAGO connector for an addressable LED strip, with data on GPIO 13 |
 | **Microcontroller** | ESP32-PICO-MINI-02 with 8MB flash |
 | **Connectivity** | Wi-Fi |
 | **Setup** | Improv over USB serial from the Apollo installer, plus the open **Apollo MLED-1 Hotspot** at `4.3.2.1` |
 | **Status LED** | None. The board stays dark until your strip lights up. |
-| **Home Assistant** | WLED integration |
+| **Button** | On and off, random color, setup hotspot, and factory reset. See [the button](examples/button-and-factory-reset.md). |
+| **Default strip setup** | 30 **WS281x RGB** LEDs, **GRB** color order. Change it to match your strip in [set up your LED strip](setup/led-strip.md). |
+| **Home Assistant** | WLED integration. See [Home Assistant](examples/home-assistant.md). |
 | **Homey** | Apollo Automation app, version 2.5.0 and later |
 | **Firmware** | Apollo's build of WLED 16.0.1, open source under the EUPL-1.2. Source on [GitHub](https://github.com/ApolloAutomation/MLED-1). |
 
@@ -36,6 +42,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 
     The MLED-1's firmware is a modified version of WLED and isn't an official WLED release. If something isn't working, reach out to us on [Discord](https://link.apolloautomation.com/discord) and we'll help you sort it out.
 
-[Get started with your MLED-1 :material-arrow-right:](../setup/getting-started/){ .md-button .md-button--primary }
-[Read the MLED-1 FAQ](../faq/){ .md-button }
+[Get started with your MLED-1 :material-arrow-right:](setup/getting-started.md){ .md-button .md-button--primary }
+[Everything your MLED-1 can do](examples/everything-mled1-can-do.md){ .md-button }
+[Read the MLED-1 FAQ](faq.md){ .md-button }
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

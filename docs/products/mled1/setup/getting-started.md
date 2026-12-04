@@ -16,7 +16,7 @@ This guide takes your Apollo MLED-1 from the box to a working light in Home Assi
 
 2\. Insert each wire into its matching terminal on the MLED-1's WAGO connector.
 
-The MLED-1 drives the strip's data line from GPIO 13, and the firmware already has that set, so there's no pin to choose later.
+The MLED-1 drives the strip's data line from GPIO 13, and the firmware already has that set, so there's no pin to choose later. For which strips work and how to tell the wires apart, see [set up your LED strip](led-strip.md#pick-a-strip-that-works).
 
 ## Connect to your network
 
@@ -34,6 +34,8 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
     1\. Plug the MLED-1 into your computer with a USB data cable.
 
     2\. Open the [Apollo installer for the MLED-1](https://install.apolloautomation.com/#/mled-1) and click **Connect & Install**.
+
+    ![The MLED-1 page on the Apollo installer with the Connect & Install button](/assets/mled-1-installer.png)
 
     3\. Pick the MLED-1's serial port in the browser popup and click **Connect**. (1)
     { .annotate }
@@ -62,7 +64,11 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     3\. Wait for the **Welcome to WLED** page to open. If it doesn't, open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> in a browser.
 
-    4\. Select **WIFI SETTINGS**, click **Scan**, pick your network, and type your Wi-Fi password. Passwords are case sensitive, so take your time here.
+    <video class="phone-media" src="/assets/mled-1-hotspot-join.mp4" autoplay loop muted playsinline aria-label="A phone's Wi-Fi list with Apollo MLED-1 Hotspot selected, then the Welcome to WLED page opening and WIFI SETTINGS tapped"></video>
+
+    4\. Select **WIFI SETTINGS**, click **Scan**, pick your network, and type your Wi-Fi password. Passwords are case sensitive, so take your time here. The MLED-1 joins 2.4 GHz networks.
+
+    ![WiFi & Network settings on the MLED-1, with the Scan button, the network name and password boxes, and the mDNS address box](/assets/mled-1-wifi-settings.png)
 
     5\. Optionally, set the **mDNS address** to something like `apollo-mled-1`, so you can reach the MLED-1 at `http://apollo-mled-1.local` later instead of hunting for its IP address. If you leave it as is, the address is `wled-` followed by the last six characters of the MLED-1's MAC address.
 
@@ -72,25 +78,25 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     !!! warning "http://4.3.2.1/ stops working once the MLED-1 joins your network"
 
-        That address only exists while you're connected to the MLED-1's own hotspot. On your Wi-Fi, use the mDNS address you set, or [find the MLED-1's IP address](../../troubleshooting/find-ip-address-and-hostname/).
+        That address only exists while you're connected to the MLED-1's own hotspot. On your Wi-Fi, use the mDNS address you set, or [find the MLED-1's IP address](../troubleshooting/find-ip-address-and-hostname.md).
 
 ## Set it up for your strip
 
-WLED starts out set for a 30-LED **WS281x RGB** strip. Match it to the strip you wired up so every LED lights in the right color.
+WLED starts out set for 30 **WS281x RGB** LEDs with **GRB** color order, so the first 30 LEDs of most strips light up warm orange. Match it to the strip you wired up so every LED lights in the right color.
 
-1\. Open the MLED-1's WLED page in a browser at its IP address or mDNS address, or open it in the WLED app. If you don't know the address, [find the IP address and hostname](../../troubleshooting/find-ip-address-and-hostname/).
+1\. Open the MLED-1's WLED page in a browser at its IP address or mDNS address, or open it in the WLED app. If you don't know the address, [find the IP address and hostname](../troubleshooting/find-ip-address-and-hostname.md).
 
 2\. Click **Config**, then **LED & Hardware**.
 
-3\. Set the LED type, **Color Order**, and **Length** to match your strip. Leave **GPIO** at 13.
+3\. Set the LED type, **Color Order**, and **Length** to match your strip. Leave **Data GPIO** at 13.
 
 4\. Click **Save**.
 
-Your whole strip now lights up. Head back to the main controls and try a few effects.
+Your whole strip now lights up. The [LED strip guide](led-strip.md) covers each setting in detail, including how to fix swapped colors.
 
 !!! tip "Match the brightness limiter to your power supply"
 
-    WLED's automatic brightness limiter starts at 850 mA, so a long strip may look dimmer than you expect. Under **LED & Hardware**, set **Maximum PSU Current** to what your power supply delivers, up to the MLED-1's 3A rating.
+    WLED's automatic brightness limiter starts at 850 mA, so a long strip may look dimmer than you expect. Under **LED & Hardware**, set **Maximum PSU Current** to what your power supply delivers, up to the MLED-1's 3A rating (3000 mA). See [set the brightness limiter](led-strip.md#set-the-brightness-limiter).
 
 ## Add to Home Assistant
 
@@ -104,14 +110,15 @@ Once the MLED-1 is on your Wi-Fi, Home Assistant discovers it through the WLED i
 
 3\. Edit the name if you like, choose an **Area**, then click **Finish**.
 
-Your MLED-1 now has its own device page in Home Assistant. Switch it on and off, change the color and brightness, and pick effects and presets right from your dashboard.
+Your MLED-1 now has its own device page in Home Assistant. Switch it on and off, change the color and brightness, and pick effects and presets right from your dashboard. The [Home Assistant guide](../examples/home-assistant.md) explains every entity and walks you through your first automation.
 
 !!! tip "Using Homey instead?"
 
     Version 2.5.0 and later of the Apollo Automation app for Homey add the MLED-1 as a light, with on and off, brightness, color, and flow cards to set an effect, set a palette, or activate a preset. Homey finds MLED-1s on your network, and you can add one by its address if it doesn't show up.
 
-!!! success "Next step: keep your firmware current"
+!!! success "Next step: set up your LED strip"
 
-    Your MLED-1 is lighting up your strip. When a new firmware release comes out, update it from the Apollo installer and keep your settings.
+    Your MLED-1 is on your network. Now tell WLED about your strip, set the brightness limiter, and see everything else it can do.
 
-    [Update or reflash the MLED-1](../../troubleshooting/reflash/){ .md-button .md-button--primary }
+    [Set up your LED strip](led-strip.md){ .md-button .md-button--primary }
+    [Everything your MLED-1 can do](../examples/everything-mled1-can-do.md){ .md-button }

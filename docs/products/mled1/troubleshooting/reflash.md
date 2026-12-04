@@ -10,6 +10,14 @@ There are two ways to put new firmware on your Apollo MLED-1. The Apollo install
 
     The **Auto update** button on WLED's update page can't download Apollo's MLED-1 builds yet. Use one of the two ways below instead.
 
+## Know when an update is out
+
+New MLED-1 releases are listed on [GitHub](https://github.com/ApolloAutomation/MLED-1/releases). If you use Home Assistant, the MLED-1's **Firmware** entity tells you too: it shows the installed version and the latest MLED-1 release, and an update shows up under **Settings** when a new one is out.
+
+![The MLED-1's Firmware update dialog in Home Assistant, showing the installed version 16.0.1 and the latest version 16.0.1](/assets/mled-1-ha-firmware.png)
+
+To check which version your MLED-1 runs, open its WLED page and click **Config → Security & Updates → Update WLED**. **Installed version** shows the version, and **Release** shows **Apollo_MLED-1** on Apollo's firmware.
+
 ## Update or reflash over USB
 
 !!! note "Before you start"
@@ -19,6 +27,8 @@ There are two ways to put new firmware on your Apollo MLED-1. The Apollo install
 1\. Plug the MLED-1 into your computer with a USB data cable.
 
 2\. Open the [Apollo installer for the MLED-1](https://install.apolloautomation.com/#/mled-1) and click **Connect & Install**.
+
+![The MLED-1 page on the Apollo installer with the Connect & Install button](/assets/mled-1-installer.png)
 
 3\. Pick the MLED-1's serial port in the browser popup and click **Connect**.
 
@@ -45,6 +55,8 @@ Each MLED-1 release on GitHub carries an update file named like `WLED_16.0.1_Apo
 
 4\. Under **Manual upload**, choose the file you downloaded and click **Upload**.
 
+![WLED's update page on the MLED-1, with Installed version 16.0.1, Release Apollo_MLED-1, and the Manual upload section with Ignore firmware validation unticked](/assets/mled-1-update-page.png)
+
 The MLED-1 restarts on the new firmware when the upload finishes.
 
 !!! warning "Leave Ignore firmware validation unticked"
@@ -55,4 +67,4 @@ The MLED-1 restarts on the new firmware when the upload finishes.
 
     Each release also carries `MLED-1_full_install.bin`, a full image you flash at offset 0x0, plus `SHA256SUMS.txt` to check your download.
 
-Still stuck? Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
+Still stuck? See [common problems](common-problems.md), or reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
