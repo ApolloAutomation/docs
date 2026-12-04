@@ -655,10 +655,18 @@ nav:
           - Getting Started: products/nfc1/setup/getting-started.md
           - Additional Info:
             - Sensor Definitions: products/nfc1/setup/sensor-definitions.md
+            - Supported Tags: products/nfc1/additional-info/supported-tags.md
             - Bluetooth Proxy: products/nfc1/additional-info/bluetooth-proxy.md
             - Updating Firmware: products/nfc1/setup/updating-firmware.md
           - Examples:
-            - Read and Write Tags: products/nfc1/examples/read-and-write-tags.md
+            - Everything Your NFC-1 Can Do: products/nfc1/examples/read-and-write-tags.md
+            - Scan Tags: products/nfc1/examples/scan-tags.md
+            - Write Tags: products/nfc1/examples/write-tags.md
+            - Clean and Format Tags: products/nfc1/examples/clean-and-format-tags.md
+            - Card Emulation: products/nfc1/examples/card-emulation.md
+            - Phones: products/nfc1/examples/phones.md
+            - Automations and Actions: products/nfc1/examples/automations-and-actions.md
+            - LED and Buzzer: products/nfc1/examples/led-and-buzzer.md
           - Troubleshooting:
             - NFC-1 Boot Mode: products/nfc1/troubleshooting/nfc1-boot-mode.md
             - Factory Re-Flash NFC-1: products/nfc1/troubleshooting/nfc1-reflash.md
