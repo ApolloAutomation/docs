@@ -62,7 +62,7 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 
 The WLED page has four tabs along the bottom (on a wide screen, they sit side by side):
 
-![The MLED-1's WLED page on a computer, with Power, Timer, Sync, Peek, Info, Nodes, Config, and PC Mode along the top, the brightness slider under them, and the Colors, Effects, Segments, and Presets tabs side by side](/assets/mled-1-wled-ui-desktop.png)
+![The MLED-1's WLED page on a computer, with Power, Timer, Sync, Peek, Info, Config, and PC Mode along the top, the brightness slider on the right, and the color wheel, Effect mode, Segments, and Presets columns side by side](/assets/mled-1-wled-ui-desktop.png)
 
 | Tab | What it does |
 | --- | --- |

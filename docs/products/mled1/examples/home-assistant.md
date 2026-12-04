@@ -34,7 +34,7 @@ Your MLED-1 now has its own device page. Find it under **Settings → Devices & 
 
     [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=wled)
 
-    <video src="/assets/mled-1-ha-add-wled-host.mp4" autoplay loop muted playsinline aria-label="Clicking Add integration in Home Assistant, searching for WLED, selecting it, and typing apollo-mled-1.local in the Host box"></video>
+    <video class="phone-media" src="/assets/mled-1-ha-add-wled-host.mp4" autoplay loop muted playsinline aria-label="Clicking Add integration in Home Assistant, searching for WLED, selecting it, and typing apollo-mled-1.local in the Host box"></video>
 
 ## The entities
 
@@ -67,7 +67,7 @@ In the entity IDs below, `apollo_mled_1` is the device name Home Assistant gives
 
 The **Configuration** controls change the strip right away. Pick a **Color palette**, drag **Speed** or **Intensity**, and watch the effect change:
 
-<video src="/assets/mled-1-ha-device-controls.mp4" autoplay loop muted playsinline aria-label="The MLED-1's device page in Home Assistant, with a new Color palette picked and the Speed and Intensity sliders dragged"></video>
+<video class="phone-media" src="/assets/mled-1-ha-device-controls.mp4" autoplay loop muted playsinline aria-label="The MLED-1's device page in Home Assistant, with a new Color palette picked and the Speed and Intensity sliders dragged"></video>
 
 A few more diagnostic sensors (uptime, free memory, and Wi-Fi signal) are disabled by default. To turn one on, click the **entities not shown** line under **Diagnostic**, select the sensor, click the gear icon, and turn on **Enabled**.
 

@@ -54,7 +54,7 @@ Sync groups let you run separate sets of lights on the same network, such as the
 
 ## See your other WLED lights
 
-Tap **Nodes** at the top of the WLED page to list every WLED light the MLED-1 can see on your network. Tap one to open its WLED page.
+Once the MLED-1 finds another WLED light on your network, a **Nodes** button shows at the top of the WLED page. Tap it to list every WLED light the MLED-1 can see, then tap one to open its WLED page.
 
 !!! tip "Segments don't sync by default"
 
