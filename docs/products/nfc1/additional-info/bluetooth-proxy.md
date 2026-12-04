@@ -10,7 +10,7 @@ The Bluetooth proxy is already part of the NFC-1 firmware, so there's nothing to
 
 !!! note "Before you start"
 
-    Add your NFC-1 to Home Assistant first. The [getting started guide](../setup/getting-started.md) walks you through it.
+    Add your NFC-1 to Home Assistant first. The [getting started guide](../../setup/getting-started/) walks you through it.
 
 ## Turn on the Bluetooth proxy
 

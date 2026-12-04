@@ -8,7 +8,7 @@ Boot mode makes your Apollo NFC-1 wait for new firmware instead of starting up. 
 
 !!! note "Before you start"
 
-    You need a computer and a USB cable that carries data, not only power. Try a [factory re-flash](nfc1-reflash.md) without boot mode first. Most of the time the installer connects without it.
+    You need a computer and a USB cable that carries data, not only power. Try a [factory re-flash](../nfc1-reflash/) without boot mode first. Most of the time the installer connects without it.
 
 ## Hold the boot button while you plug in
 
@@ -28,6 +28,6 @@ Your NFC-1 is now in boot mode and waiting for firmware.
 
     Your NFC-1 is ready for new firmware. Flash it from your browser with the Apollo installer.
 
-    [Factory re-flash the NFC-1](nfc1-reflash.md){ .md-button .md-button--primary }
+    [Factory re-flash the NFC-1](../nfc1-reflash/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

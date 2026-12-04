@@ -36,18 +36,18 @@ Use this while the NFC-1 is still connected to Home Assistant.
 
 ## Join the hotspot again
 
-After the reset, the NFC-1 starts up as if it were new. Its LED runs the [first start check](../setup/getting-started.md#first-start) again, and it broadcasts the **Apollo NFC1 Hotspot** network.
+After the reset, the NFC-1 starts up as if it were new. Its LED runs the [first start check](../../setup/getting-started/#first-start) again, and it broadcasts the **Apollo NFC1 Hotspot** network.
 
 1\. On your phone or computer, connect to **Apollo NFC1 Hotspot**.
 
 2\. Select the Wi-Fi network you want your NFC-1 to join, type in your Wi-Fi password, then click **Save**.
 
-You can also set it up over Bluetooth or USB instead. The [getting started guide](../setup/getting-started.md#connect-to-your-network) covers every way.
+You can also set it up over Bluetooth or USB instead. The [getting started guide](../../setup/getting-started/#connect-to-your-network) covers every way.
 
 !!! success "Next step: check it's back in Home Assistant"
 
     Once your NFC-1 is on your Wi-Fi, make sure it shows up in Home Assistant, adding it again if it's listed as discovered, then scan a tag to finish the first start check.
 
-    [Add to Home Assistant](../setup/getting-started.md#add-to-home-assistant){ .md-button .md-button--primary }
+    [Add to Home Assistant](../../setup/getting-started/#add-to-home-assistant){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

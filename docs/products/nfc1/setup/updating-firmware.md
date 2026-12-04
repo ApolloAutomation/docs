@@ -8,7 +8,7 @@ Your Apollo NFC-1 updates itself over the air, with no computer and no cable. Ne
 
 !!! note "Before you start"
 
-    Your NFC-1 needs to be on your Wi-Fi and added to Home Assistant. The [getting started guide](getting-started.md) walks you through it.
+    Your NFC-1 needs to be on your Wi-Fi and added to Home Assistant. The [getting started guide](../getting-started/) walks you through it.
 
 ## Install an update
 
@@ -48,12 +48,12 @@ From now on, **Firmware Update** offers new beta releases as they come out.
 
 The NFC-1 fetches its update details over HTTPS (port 443). Stable releases come from `apolloautomation.github.io`. Beta releases come from `github.com`, which hands the download on to `release-assets.githubusercontent.com`. If your NFC-1 is on a network that blocks outbound traffic from smart home devices, the check fails and **Firmware Update** never offers the new version. Allow the NFC-1 to reach those hosts on port 443.
 
-[Firmware updates not appearing](../../general/troubleshooting/firmware-updates-not-appearing.md) covers more checks, including what changes once you take control of the NFC-1 in ESPHome Device Builder.
+[Firmware updates not appearing](../../../general/troubleshooting/firmware-updates-not-appearing/) covers more checks, including what changes once you take control of the NFC-1 in ESPHome Device Builder.
 
 !!! success "Next step: start fresh over USB"
 
     If your NFC-1 stops responding and can't update over the air, flash it again from your browser with the Apollo installer.
 
-    [Factory re-flash the NFC-1](../troubleshooting/nfc1-reflash.md){ .md-button .md-button--primary }
+    [Factory re-flash the NFC-1](../../troubleshooting/nfc1-reflash/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }
