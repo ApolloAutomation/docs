@@ -8,7 +8,7 @@ Quick answers to the questions that come up most about the Apollo MLED-1. If you
 
 ## What power and strips does the MLED-1 support?
 
-The MLED-1 is rated for 5V and 3A, with one WAGO output for an addressable LED strip. Use a 5V strip, and see [wire up your LED strip](../setup/getting-started/#wire-up-your-led-strip) for the connections.
+The MLED-1 is rated for 5V and 3A, with one WAGO output for a 5V addressable LED strip with a single data line, such as WS2812B, 5V WS2811, or SK6812. 12V and 24V strips, and strips with a separate clock wire, need a different controller. See [set up your LED strip](setup/led-strip.md) for the connections and settings.
 
 ## Which pin drives my strip?
 
@@ -16,11 +16,15 @@ GPIO 13. The firmware already has it set, so leave **GPIO** at 13 under **Config
 
 ## My LEDs are the wrong color or only part of the strip lights up. How do I fix it?
 
-WLED starts out set for a 30-LED **WS281x RGB** strip. Open **Config → LED & Hardware** and set the LED type, **Color Order**, and **Length** to match your strip. The full steps are in [set it up for your strip](../setup/getting-started/#set-it-up-for-your-strip).
+WLED starts out set for a 30-LED **WS281x RGB** strip. Open **Config → LED & Hardware** and set the LED type, **Color Order**, and **Length** to match your strip. The full steps, including a table for swapped colors, are in [set up your LED strip](setup/led-strip.md#set-the-led-count-type-and-color-order).
 
 ## My strip looks dimmer than I expected. Why?
 
-WLED's automatic brightness limiter starts at 850 mA. Under **Config → LED & Hardware**, set **Maximum PSU Current** to what your power supply delivers, up to the MLED-1's 3A rating.
+WLED's automatic brightness limiter starts at 850 mA. Under **Config → LED & Hardware**, set **Maximum PSU Current** to what your power supply delivers, up to the MLED-1's 3A rating (3000 mA). See [set the brightness limiter](setup/led-strip.md#set-the-brightness-limiter).
+
+## How many LEDs can I connect?
+
+As many as your strip has, up to WLED's recommended 800 per output. The 3A rating is about current, not LED count: at full white, a WS2812B LED draws up to about 55 mA, so 3A covers about 50 LEDs at full white brightness. The brightness limiter dims a longer strip only as much as it needs to stay within the rating, and most colors and effects draw far less than full white. See [what 5V 3A means for your strip](setup/led-strip.md#what-5v-3a-means-for-your-strip).
 
 ## Why doesn't the MLED-1 light up when I plug it in?
 
@@ -40,13 +44,21 @@ Yes. Control it from the WLED page in any browser or the WLED app, with or witho
 
 Yes, with version 2.5.0 and later of the Apollo Automation app for Homey. The MLED-1 shows up as a light with on and off, brightness, and color, plus flow cards to set an effect, set a palette, or activate a preset saved on the MLED-1. Earlier versions of the app don't list the MLED-1, so update the app on your Homey first.
 
+## Why do Preset and Playlist show Unavailable in Home Assistant?
+
+They stay **Unavailable** until you save a preset (or playlist) on the MLED-1. Save one from the **Presets** tab on the WLED page and they come alive. See [presets and playlists](examples/presets-and-playlists.md).
+
+## What does the button do?
+
+A short press turns the strip on or off. Holding it for 5 to 10 seconds and letting go opens the setup hotspot, and holding it for more than 10 seconds factory resets the MLED-1. See [the button and factory reset](examples/button-and-factory-reset.md).
+
 ## How do I find the MLED-1 on my network?
 
-Its hostname is `wled-` followed by the last six characters of its MAC address, unless you set your own during setup. See [find the IP address and hostname](../troubleshooting/find-ip-address-and-hostname/) for every way to find it.
+Its hostname is `wled-` followed by the last six characters of its MAC address, unless you set your own during setup. See [find the IP address and hostname](troubleshooting/find-ip-address-and-hostname.md) for every way to find it.
 
 ## How do I update the firmware?
 
-Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings. The **Auto update** button on WLED's update page can't fetch MLED-1 builds yet. See [update or reflash the MLED-1](../troubleshooting/reflash/).
+Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings. The **Auto update** button on WLED's update page can't fetch MLED-1 builds yet. See [update or reflash the MLED-1](troubleshooting/reflash.md).
 
 ## Can I put stock WLED on the MLED-1?
 
@@ -54,10 +66,13 @@ The MLED-1 runs Apollo's build of WLED 16.0.1, with the data pin and setup hotsp
 
 ## How do I factory reset the MLED-1?
 
-You have two options:
+You have three options:
 
-- **From the WLED page:** open **Config → Security & Updates**, tick **Factory reset**, and save. This erases all settings and presets, and the MLED-1 brings back **Apollo MLED-1 Hotspot** so you can set it up again.
-- **Over USB:** reflash it with **Erase device** ticked, following [update or reflash the MLED-1](../troubleshooting/reflash/).
+- **With the button:** hold it for more than 10 seconds, then let go.
+- **From the WLED page:** open **Config → Security & Updates**, tick **Factory reset**, and save.
+- **Over USB:** reflash it with **Erase device** ticked, following [update or reflash the MLED-1](troubleshooting/reflash.md).
+
+Each one erases all settings and presets, and the MLED-1 brings back **Apollo MLED-1 Hotspot** so you can set it up again. See [the button and factory reset](examples/button-and-factory-reset.md#factory-reset).
 
 !!! tip "Back up your presets first"
 
@@ -71,4 +86,5 @@ The MLED-1 firmware is a modified version of WLED, open source under the EUPL-1.
 
 Ask Apollo, not the WLED project. The MLED-1's firmware isn't an official WLED release, so reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com.
 
-[Get started with your MLED-1 :material-arrow-right:](../setup/getting-started/){ .md-button .md-button--primary }
+[Get started with your MLED-1 :material-arrow-right:](setup/getting-started.md){ .md-button .md-button--primary }
+[Everything your MLED-1 can do](examples/everything-mled1-can-do.md){ .md-button }
