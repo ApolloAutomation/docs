@@ -18,8 +18,8 @@ Your Apollo NFC-1 tells Home Assistant about everything it does, from a tag scan
 
 !!! note "Before you start"
 
-    - Your NFC-1 is added to Home Assistant. See the [getting started guide](../setup/getting-started.md).
-    - You've scanned a tag and built a tag automation. See [Run automations from tag scans](scan-tags.md).
+    - Your NFC-1 is added to Home Assistant. See the [getting started guide](../../setup/getting-started/).
+    - You've scanned a tag and built a tag automation. See [Run automations from tag scans](../scan-tags/).
     - You're comfortable pasting YAML into the Home Assistant automation editor.
 
 ## How events and actions work
@@ -29,7 +29,7 @@ The NFC-1 talks to Home Assistant in two directions:
 - **Events** come from the NFC-1. The **NFC Event** entity fires each time something happens, such as a tag scan, a phone tap, or a finished write. Use them as triggers.
 - **Actions** go to the NFC-1. They arm a write, clean, or format, set the card emulation link, or play a tune. Use them in the actions of an automation or script.
 
-Most automations also read the NFC-1's other entities, such as **Last Tag**, **Last Operation**, **Phone Present**, and **Tag Present**. See [sensor definitions](../setup/sensor-definitions.md) for the full list.
+Most automations also read the NFC-1's other entities, such as **Last Tag**, **Last Operation**, **Phone Present**, and **Tag Present**. See [sensor definitions](../../setup/sensor-definitions/) for the full list.
 
 ## NFC Event types
 
@@ -47,7 +47,7 @@ The **NFC Event** entity fires one of these event types. Type them exactly as sh
 | `formatted` | The NFC-1 formatted the tag and is about to read it back to check it. |
 | `write_verified` | The NFC-1 read the tag back and it holds exactly what was written. |
 | `write_mismatch` | The NFC-1 read the tag back and it doesn't hold what was written, for example because the message didn't fit on the tag. |
-| `write_failed` | The write didn't happen, for example because there was nothing to write, the text was over 800 characters, or a phone or unsupported tag was on the reader. **Last Operation** says which. |
+| `write_failed` | The write didn't happen, for example because there was nothing to write, the text was over 800 bytes, or a phone or unsupported tag was on the reader. **Last Operation** says which. |
 | `clean_verified` | The NFC-1 read the tag back and it's empty. |
 | `format_verified` | The NFC-1 read the tag back and it's empty. |
 | `clean_failed` | Data was still on the tag, or the clean was refused (a phone or an unsupported tag on the reader), or the tag read back was a phone or an unsupported tag. |
@@ -56,7 +56,7 @@ The **NFC Event** entity fires one of these event types. Type them exactly as sh
 | `timed_out` | No tag was presented before **Mode Timeout** ran out. |
 | `cancelled` | An armed task was canceled with **Cancel Tag Operation**, by setting **Mode** to **Read**, or with the `cancel_tag_operation` action. It doesn't fire if nothing was armed. |
 
-A successful write fires `armed`, then `written`, then `write_verified`. A clean fires `armed`, `cleaned`, then `clean_verified`, `clean_failed`, or `unverified` if the tag was lifted too soon. **Last Operation** shows the same result in words. See the [write tags guide](write-tags.md) for every message.
+A successful write fires `armed`, then `written`, then `write_verified`. A clean fires `armed`, `cleaned`, then `clean_verified`, `clean_failed`, or `unverified` if the tag was lifted too soon. **Last Operation** shows the same result in words. See the [write tags guide](../write-tags/) for every message.
 
 ### Trigger on an event type
 
@@ -82,8 +82,8 @@ The NFC-1 adds these actions to Home Assistant. A write, clean, or format action
 
 | Action | Field | What it does |
 | --- | --- | --- |
-| `write_url` | `url` | Arms a write of a link to the next tag. Up to 800 characters. If you leave off `https://`, the NFC-1 adds it. Doesn't change the **Write URL** entity. |
-| `write_text` | `text_str` | Arms a write of plain text to the next tag. Up to 800 characters. Empty text is refused. |
+| `write_url` | `url` | Arms a write of a link to the next tag. Up to 800 bytes (accented letters and emoji count as 2 to 4). If you leave off `https://`, the NFC-1 adds it. Doesn't change the **Write URL** entity. |
+| `write_text` | `text_str` | Arms a write of plain text to the next tag. Up to 800 bytes (accented letters and emoji count as 2 to 4). Empty text is refused. |
 | `write_ha_tag` | `tag_id` | Arms a write of a Home Assistant tag. Leave `tag_id` empty for a new random tag. Give an existing tag ID to make a second tag that runs the same automations. The ID is used as typed, apart from trimming spaces. Unlike the **New Tag ID** box, it isn't turned into lowercase words with dashes, so `Front Door` stays `Front Door`. |
 | `clean_tag` | none | Arms a clean of the next tag, the same as **Clean Tag**. |
 | `format_tag` | none | Arms a format of the next tag, the same as **Format Tag**. |
@@ -226,7 +226,7 @@ actions:
 mode: single
 ```
 
-Scan the tag. The NFC-1 gives its usual green flash and beep, then plays the tune and glows yellow. To hear only your tune, turn off **Buzzer** under **Configuration**. `play_buzzer` still plays. See [What the LED and buzzer mean](led-and-buzzer.md) for more on tunes and colors.
+Scan the tag. The NFC-1 gives its usual green flash and beep, then plays the tune and glows yellow. To hear only your tune, turn off **Buzzer** under **Configuration**. `play_buzzer` still plays. See [What the LED and buzzer mean](../led-and-buzzer/) for more on tunes and colors.
 
 ### Set the card emulation link from a text helper
 
@@ -266,7 +266,7 @@ The action doesn't turn **Card Emulation** on. To do that too, add these lines a
       entity_id: switch.apollo_nfc_1_xxxxxx_card_emulation
 ```
 
-See [Let phones tap the NFC-1](card-emulation.md).
+See [Let phones tap the NFC-1](../card-emulation/).
 
 ### Turn on a light while a phone is on the reader
 
@@ -305,7 +305,7 @@ actions:
 mode: queued
 ```
 
-Hold a phone on the NFC-1 and the light turns on. Take it away and the light turns off about 5 seconds later, once the NFC-1 decides the phone has left. With **Card Emulation** on, it can take a little longer, because the NFC-1 waits for the phone to finish reading the link. See [Use phones with the NFC-1](phones.md).
+Hold a phone on the NFC-1 and the light turns on. Take it away and the light turns off about 5 seconds later, once the NFC-1 decides the phone has left. With **Card Emulation** on, it can take a little longer, because the NFC-1 waits for the phone to finish reading the link. See [Use phones with the NFC-1](../phones/).
 
 ### Pause music when a tag is lifted
 
@@ -343,7 +343,7 @@ Replace `your-tag-id` with the tag's ID from **Settings → Tags**, which is the
 | The automation runs when the NFC-1 restarts | Add `not_from: unavailable` to the NFC Event trigger. |
 | Home Assistant says the action isn't found | Look up the exact action name under **Settings → Tools → Actions**, as in [Find your entity IDs and action names](#find-your-entity-ids-and-action-names). |
 | **Last Operation** shows **Write refused: URL is empty (set Write URL; Emulation URL is only for Card Emulation)** | **Write URL Tag** writes **Write URL**, not **Emulation URL**. Fill in **Write URL**, or use the `write_url` action with a `url`. |
-| **Last Operation** shows **Write refused: longer than 800 characters** | Shorten the text or link. Smaller tags such as NTAG213 hold about 130 characters, so a long message can also end in **Write mismatch**. |
+| **Last Operation** shows **Write refused: longer than 800 characters** | The limit is 800 bytes, not letters: plain letters and numbers count as 1, but accented letters and emoji count as 2 to 4. Shorten the text or link. Smaller tags such as NTAG213 hold about 130 characters, so a long message can also end in **Write mismatch**. |
 | **Last Operation** shows **Write refused: remove the phone and present an NFC tag** | A phone was on the reader when the task was armed. Take the phone away and run the action again. |
 | `set_emulation_url` runs, but phones don't get the link | Turn on **Card Emulation** under **Configuration**. The action sets the link but doesn't turn emulation on. |
 | **Phone Present** never turns on | Check that **Tag Polling** under **Configuration** is on. **Tag Polling** is disabled by default, so select it on the device page and turn on **Enabled** in its settings to see it. With it off, the NFC-1 doesn't look for tags or phones. If **Card Emulation** is on, it only acts as a tag. |
@@ -353,6 +353,6 @@ Replace `your-tag-id` with the tag's ID from **Settings → Tags**, which is the
 
     Your automations now react to everything the NFC-1 does. Next, learn what each LED color and sound means, and change the feedback to suit your room.
 
-    [What the LED and buzzer mean](led-and-buzzer.md){ .md-button .md-button--primary }
+    [What the LED and buzzer mean](../led-and-buzzer/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

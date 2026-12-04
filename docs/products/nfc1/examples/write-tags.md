@@ -10,9 +10,9 @@ Your Apollo NFC-1 can write tags as well as read them. This guide shows how to w
 
 !!! note "Before you start"
 
-    - Add your NFC-1 to Home Assistant. The [getting started guide](../setup/getting-started.md) walks you through it.
-    - Have a supported tag ready, such as an NTAG213, NTAG215, NTAG216, MIFARE Ultralight, or MIFARE Classic tag. See [supported tags](../additional-info/supported-tags.md) for the full list.
-    - Read [scan tags](scan-tags.md) first if you haven't scanned a tag with your NFC-1 yet.
+    - Add your NFC-1 to Home Assistant. The [getting started guide](../../setup/getting-started/) walks you through it.
+    - Have a supported tag ready, such as an NTAG213, NTAG215, NTAG216, MIFARE Ultralight, or MIFARE Classic tag. See [supported tags](../../additional-info/supported-tags/) for the full list.
+    - Read [scan tags](../scan-tags/) first if you haven't scanned a tag with your NFC-1 yet.
 
 ## How a write works
 
@@ -74,7 +74,7 @@ Random tag IDs are hard to tell apart in Home Assistant. Type a name into **New 
 
 <video class="phone-media" src="/assets/nfc-1-new-tag-id.mp4" autoplay loop muted playsinline></video>
 
-2\. Check that **New Tag ID** now shows the tag ID. The NFC-1 turns what you typed into a tag ID: lowercase letters and numbers, with a single dash in place of spaces and other characters. **Front Door** becomes `front-door`, and **Garage_2** becomes `garage-2`. Accented and non-Latin letters are dropped. If nothing usable is left, the NFC-1 keeps your text in the box and refuses the write with **Write refused: New Tag ID needs letters a-z or numbers**.
+2\. Check that **New Tag ID** now shows the tag ID. The NFC-1 turns what you typed into a tag ID: lowercase letters and numbers, with a single dash in place of spaces and other characters. **Front Door** becomes `front-door`, and **Garage_2** becomes `garage-2`. Accented and non-Latin letters are dropped. If nothing usable is left, the NFC-1 keeps your text in the box and refuses the write with **Write refused: New Tag ID needs letters a-z or numbers**. Use letters a-z or numbers, or clear the box to get a random ID. This refusal is also listed in [write results](#write-results).
 
 3\. Click **Write New HA Tag**.
 
@@ -115,7 +115,7 @@ The clip shows `apolloautomation.com/nfc` becoming `https://apolloautomation.com
 
 !!! tip "Write URL and Emulation URL are separate"
 
-    **Write URL** is only for writing tags. You set the link a phone sees when it taps the NFC-1 itself in **Emulation URL**. See [card emulation](card-emulation.md).
+    **Write URL** is only for writing tags. You set the link a phone sees when it taps the NFC-1 itself in **Emulation URL**. See [card emulation](../card-emulation/).
 
 ### How the NFC-1 tidies up URLs
 
@@ -130,7 +130,7 @@ When you save **Write URL**, the NFC-1 cleans up what you typed so phones know h
 | `tel:5551234` | `tel:5551234` (kept as is) |
 | `sip:frontdesk@example.com` | `sip:frontdesk@example.com` (kept as is) |
 
-A host with a port number, like `192.168.1.50:8123`, gets `https://` added. The NFC-1 keeps links that already start with a scheme such as `mailto:`, `tel:`, or `sip:`, and only changes that prefix to lowercase. The `write_url` action (see [automations and actions](automations-and-actions.md)) tidies up URLs the same way.
+A host with a port number, like `192.168.1.50:8123`, gets `https://` added. The NFC-1 keeps links that already start with a scheme such as `mailto:`, `tel:`, or `sip:`, and only changes that prefix to lowercase. The `write_url` action (see [automations and actions](../automations-and-actions/)) tidies up URLs the same way.
 
 ## Write text
 
@@ -154,9 +154,9 @@ data:
 
 5\. Hold a tag flat against the NFC-1 until **Last Operation** reads **Write verified**.
 
-Text can be up to 800 characters (bytes; emoji and accented letters count as more than one). The NFC-1 writes it exactly as you typed it, without adding `https://`. If `text_str` is empty, the NFC-1 refuses the write with **Write refused: text is empty**.
+Text can be up to 800 bytes. Plain letters, numbers, and spaces take 1 byte each, but accented letters take 2 bytes and emoji take up to 4. The NFC-1 writes it exactly as you typed it, without adding `https://`. If `text_str` is empty, the NFC-1 refuses the write with **Write refused: text is empty**.
 
-You can also write URLs with the `write_url` action (field `url`) and Home Assistant tags with `write_ha_tag` (field `tag_id`). Actions accept up to 800 characters (bytes), more than the 120 that fit in **Write URL**. See [automations and actions](automations-and-actions.md) for every action.
+You can also write URLs with the `write_url` action (field `url`) and Home Assistant tags with `write_ha_tag` (field `tag_id`). Actions accept up to 800 bytes, more than the 120 characters that fit in **Write URL**. See [automations and actions](../automations-and-actions/) for every action.
 
 ![The write_url action for an NFC-1 in Settings, Tools, Actions, with https://wiki.apolloautomation.com in the url field and the Perform action button](/assets/nfc-1-write-url-action.png)
 
@@ -190,15 +190,19 @@ You can enter the tag ID on its own or the full `https://www.home-assistant.io/t
 
 Bigger tags hold longer messages. If a message is bigger than the tag, the write won't verify, so pick a tag with room to spare.
 
+!!! warning "A message that doesn't fit can leave the tag blank"
+
+    On NTAG and MIFARE Ultralight tags, the NFC-1 erases the tag before it writes. If the message is too big for the tag, the old data is already gone, so the tag ends up erased. Write it again with a shorter message or use a bigger tag.
+
 | What you write | Tag to use |
 | --- | --- |
 | A URL from **Write URL** (up to 120 characters) | NTAG213 (144 bytes) or larger |
 | A Home Assistant tag, with or without **HA App Record** | NTAG213 or larger |
-| Long URLs or text from an action (up to 800 characters) | NTAG216 |
+| Long URLs or text from an action (up to 800 bytes) | NTAG216 |
 
 An original MIFARE Ultralight tag holds only about 46 bytes, which is too small for most URLs and for a Home Assistant tag. Use an NTAG213 or larger for these.
 
-The NFC-1 refuses anything longer than 800 characters with **Write refused: longer than 800 characters**.
+The NFC-1 refuses anything longer than 800 bytes with **Write refused: longer than 800 characters**. The message says characters, but the limit counts bytes, so text with accented letters or emoji hits it sooner.
 
 ## Write a tag that's already on the reader
 
@@ -216,7 +220,7 @@ To stop an armed write, click **Cancel Tag Operation** or set **Mode** back to *
 
 ## Write results
 
-**Last Operation** tells you how the write went. These are the results you'll see most often when writing. The [full results table](read-and-write-tags.md#check-the-result) covers cleaning and formatting too.
+**Last Operation** tells you how the write went. These are the results you'll see most often when writing. The [full results table](../read-and-write-tags/#check-the-result) covers cleaning and formatting too.
 
 | Last Operation | What it means |
 | --- | --- |
@@ -224,12 +228,13 @@ To stop an armed write, click **Cancel Tag Operation** or set **Mode** back to *
 | **Write done, verifying** | The write ran. Keep the tag on the reader while the NFC-1 checks it. |
 | **Write verified** | The NFC-1 read the tag back and the data matches. |
 | **Write mismatch** | The tag was read back, but the data doesn't match. The message may be too big for the tag. |
-| **Write failed (tag not formatted or unsupported)** | The NFC-1 couldn't prepare the tag, so nothing was written. For a MIFARE Classic tag, [format it](clean-and-format-tags.md) first. Otherwise, try another tag. |
+| **Write failed (tag not formatted or unsupported)** | The NFC-1 couldn't prepare the tag, so nothing was written. For a MIFARE Classic tag, [format it](../clean-and-format-tags/) first. Otherwise, try another tag. |
 | **Write unverified (tag removed)** | The tag was lifted before it was checked. Scan it to see what's on it, or write it again. |
 | **Write unverified (cancelled)** | The write was cancelled before the tag was checked. |
 | **Write refused: URL is empty (set Write URL; Emulation URL is only for Card Emulation)** | **Write URL** is empty. Fill it in and try again. |
 | **Write refused: text is empty** | The `write_text` action had no text. |
-| **Write refused: longer than 800 characters** | The message is too long. Shorten it. |
+| **Write refused: longer than 800 characters** | The message is longer than 800 bytes. Accented letters and emoji count as 2 to 4 bytes each. Shorten it. |
+| **Write refused: New Tag ID needs letters a-z or numbers** | **New Tag ID** has nothing usable after cleanup. Use letters a-z or numbers, or clear the box for a random ID. |
 | **Write refused: remove the phone and present an NFC tag** | A phone was on the reader. Take it away and try again. |
 | **Write refused: tag on reader is not NTAG/Ultralight or Mifare Classic** | The tag resting on the reader can't be written. Swap it for a supported tag. |
 | **Write failed: a phone is not a writable tag** | A phone was tapped instead of a tag. |
@@ -247,13 +252,13 @@ To stop an armed write, click **Cancel Tag Operation** or set **Mode** back to *
 | **Write mismatch** | The message didn't fit or the write didn't stick. Use a bigger tag, such as an NTAG215 or NTAG216 instead of an original MIFARE Ultralight, or try a different tag. |
 | **Write URL** shows something different from what you typed | The NFC-1 added `https://` or lowercased the scheme. See [how the NFC-1 tidies up URLs](#how-the-nfc-1-tidies-up-urls). |
 | Android phones open a web page instead of the Home Assistant app | Turn on **HA App Record** and write the Home Assistant tag again. |
-| The URL you need is longer than 120 characters | Use the `write_url` action, which accepts up to 800 characters, and a bigger tag. |
-| Writes fail on the same tag every time | The tag may be locked or not supported. Try a different tag, and check [supported tags](../additional-info/supported-tags.md). |
+| The URL you need is longer than 120 characters | Use the `write_url` action, which accepts up to 800 bytes, and a bigger tag. |
+| Writes fail on the same tag every time | The tag may be locked or not supported. Try a different tag, and check [supported tags](../../additional-info/supported-tags/). |
 
 !!! success "Next step: clean and format tags"
 
     You can write tags now. Next, learn how to wipe a tag so you can reuse it, and when to format instead of clean.
 
-    [Clean and format tags](clean-and-format-tags.md){ .md-button .md-button--primary }
+    [Clean and format tags](../clean-and-format-tags/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

@@ -10,19 +10,19 @@ Your Apollo NFC-1 can tell a phone apart from an NFC tag. This guide shows you w
 
 !!! note "Before you start"
 
-    Add your NFC-1 to Home Assistant first. The [getting started guide](../setup/getting-started.md) walks you through it.
+    Add your NFC-1 to Home Assistant first. The [getting started guide](../../setup/getting-started/) walks you through it.
 
 ## How the NFC-1 spots a phone
 
 A phone held to the NFC-1 shows a new random UID (the ID number the reader sees) that starts with `08-` every time it's read. Because that UID never repeats, it can't work as a tag for automations. The NFC-1 treats it as a phone instead:
 
 - **Phone Present** turns on.
-- **NFC Event** fires `phone_detected` once each time a phone arrives, not once per read.
+- **NFC Event** fires `phone_detected` once per visit, not once per read. A tap within about 5 seconds of taking the phone away is the same visit.
 - With **Card Emulation** off (the default; see [Have phones open a link](#have-phones-open-a-link)), the LED flashes purple once and the buzzer plays one low beep.
 - Nothing is added to **Settings → Tags**. **Last Tag**, **Last Tag UID**, **Last Tag Content**, and **Tag Present** don't change, and no `tag_scanned` event fires.
 - About 5 seconds after you take the phone away, **Phone Present** turns off. With **Card Emulation** on, it can stay on a little longer while the phone finishes reading.
 
-Tags with fixed UIDs, like NTAG stickers and key fobs, show a green flash and a higher beep instead. See [Supported tags](../additional-info/supported-tags.md) for which tags the NFC-1 reads.
+Tags with fixed UIDs, like NTAG stickers and key fobs, show a green flash and a higher beep instead. See [Supported tags](../../additional-info/supported-tags/) for which tags the NFC-1 reads.
 
 !!! tip "Some cards act like phones"
 
@@ -50,9 +50,9 @@ If you see the purple flash and **Phone Present** turns on, your NFC-1 is detect
 
 ## Run an automation when a phone is tapped
 
-Use **Phone Present** or the `phone_detected` event as a trigger. Both happen once per tap, so the automation doesn't repeat while the phone stays on the reader.
+Use **Phone Present** or the `phone_detected` event as a trigger. Both happen once per visit, so the automation doesn't repeat while the phone stays on the reader. A visit ends about 5 seconds after you take the phone away. If you tap again before then, it counts as the same visit and the automation doesn't run again.
 
-Because every phone shows a different random UID, the NFC-1 can't tell which phone was tapped. Use a phone tap for things anyone may trigger, like a doorbell chime or a welcome light. For actions tied to one person, give them an NFC tag instead. See [Scan tags](scan-tags.md).
+Because every phone shows a different random UID, the NFC-1 can't tell which phone was tapped. Use a phone tap for things anyone may trigger, like a doorbell chime or a welcome light. For actions tied to one person, give them an NFC tag instead. See [Scan tags](../scan-tags/).
 
 1\. Go to **Settings → Automations & scenes** and click **Create automation**, then **Create new automation**.
 
@@ -62,7 +62,7 @@ Because every phone shows a different random UID, the NFC-1 can't tell which pho
 
 3\. Paste one of the examples below. **Phone Present** is the simplest. Use **phone_detected event** if you already trigger other automations from **NFC Event**.
 
-4\. Replace `xxxxxx` with the six characters at the end of your NFC-1's entity IDs. To find them, select **Phone Present** or **NFC Event** on the device page, open its settings (the cog icon), and copy the **Entity ID**.
+4\. Replace `xxxxxx` with the end of your device's name. In your NFC-1's entity IDs, the device name is the `apollo_nfc_1_xxxxxx` part. To find it, select **Phone Present** or **NFC Event** on the device page, open its settings (the cog icon), and copy the **Entity ID**.
 
 5\. Change the action to what you want to happen, then click **Save**.
 
@@ -112,11 +112,11 @@ A phone isn't a tag, so the NFC-1 won't write, clean, or format it.
 - If a phone is on the reader when you press **Write URL Tag**, **Write New HA Tag**, **Clean Tag**, or **Format Tag**, the task is refused. **Last Operation** reads **Write refused: remove the phone and present an NFC tag**, **Clean refused: remove the phone and present an NFC tag**, or **Format refused: remove the phone and present an NFC tag**, the LED flashes red three times, and **Mode** goes back to **Read**.
 - If you arm a write (press **Write URL Tag** or another task button so the NFC-1 waits for a tag) and then tap a phone, **Last Operation** ends on **Write failed: a phone is not a writable tag**. A clean or format ends on **Clean failed: a phone is not a writable tag** or **Format failed: a phone is not a writable tag**.
 
-Take the phone away, arm the task again, and hold an NFC tag on the reader. See [Write tags](write-tags.md) and [Clean and format tags](clean-and-format-tags.md).
+Take the phone away, arm the task again, and hold an NFC tag on the reader. See [Write tags](../write-tags/) and [Clean and format tags](../clean-and-format-tags/).
 
 ## Have phones open a link
 
-To have a phone open a web page or the Home Assistant app when it taps the NFC-1, turn on card emulation. The NFC-1 then acts as a tag that phones can read, and a phone read shows a light-blue flash and two beeps in place of the purple flash. The [card emulation guide](card-emulation.md) walks you through it.
+To have a phone open a web page or the Home Assistant app when it taps the NFC-1, turn on card emulation. The NFC-1 then acts as a tag that phones can read, and a phone read shows a light-blue flash and two beeps in place of the purple flash. The [card emulation guide](../card-emulation/) walks you through it.
 
 ## Troubleshooting
 
@@ -135,6 +135,6 @@ To have a phone open a web page or the Home Assistant app when it taps the NFC-1
 
     Your NFC-1 now recognizes phones. Next, turn on card emulation so a phone tap opens a web page or the Home Assistant app.
 
-    [Card emulation](card-emulation.md){ .md-button .md-button--primary }
+    [Card emulation](../card-emulation/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

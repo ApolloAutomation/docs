@@ -10,7 +10,7 @@ Every tag has a UID, a fixed serial number the NFC-1 reads even when it can't re
 
 !!! note "Before you start"
 
-    Add your NFC-1 to Home Assistant first. The [getting started guide](../setup/getting-started.md) walks you through it.
+    Add your NFC-1 to Home Assistant first. The [getting started guide](../../setup/getting-started/) walks you through it.
 
 ## Tag support at a glance
 
@@ -21,7 +21,7 @@ Every tag has a UID, a fixed serial number the NFC-1 reads even when it can't re
 | Secure cards (DESFire, NTAG 424), most bank and transit cards, and other NFC-A cards | Yes | No | No | No | **Unknown** |
 | Phones | No (see below) | No | No | No | Not reported |
 
-Every tag in the first three rows works for automations (except tags treated as phones, see [Phones and random UIDs](#phones-and-random-uids)). When you tap one, the NFC-1 fires `tag_scanned` and Home Assistant gets the scan, so it shows up under **Settings → Tags**. Tags in the third row are reported by their UID only, which is still enough to trigger an automation. The [scan tags guide](../examples/scan-tags.md) shows you how.
+Every tag in the first three rows works for automations (except tags treated as phones, see [Phones and random UIDs](#phones-and-random-uids)). When you tap one, the NFC-1 fires `tag_scanned` and Home Assistant gets the scan, so it shows up under **Settings → Tags**. Tags in the third row are reported by their UID only, which is still enough to trigger an automation. The [scan tags guide](../../examples/scan-tags/) shows you how.
 
 The NFC-1 does not read NFC-V (ISO 15693) tags, like some library and ski-pass tags, or cards that use NFC-B or NFC-F, like Japanese FeliCa transit cards. Nothing happens when you tap one.
 
@@ -37,7 +37,7 @@ These are the most common stickers, cards, and key fobs sold as "NFC tags". The 
 | NTAG215 | 504 bytes |
 | NTAG216 | 888 bytes |
 
-The **Write URL** field holds up to 120 characters, which fits on any NTAG213. Actions such as `esphome.apollo_nfc_1_xxxxxx_write_url` and `esphome.apollo_nfc_1_xxxxxx_write_text` take up to 800 characters. Long messages from these actions need a bigger tag, such as an NTAG216. The [automations and actions guide](../examples/automations-and-actions.md#use-actions-in-automations) covers every action.
+The **Write URL** field holds up to 120 characters, which fits on any NTAG213. Actions such as `esphome.apollo_nfc_1_xxxxxx_write_url` and `esphome.apollo_nfc_1_xxxxxx_write_text` take up to 800 characters. Long messages from these actions need a bigger tag, such as an NTAG216. The [automations and actions guide](../../examples/automations-and-actions/#use-actions-in-automations) covers every action.
 
 If a message is bigger than the tag, **Last Operation** shows **Write mismatch** after the re-read, and the tag's old content is erased. Use a bigger tag or a shorter message.
 
@@ -47,14 +47,14 @@ On these tags, **Clean** and **Format** do the same thing: both erase anything w
 
 NDEF is the standard format phones use for links and text. MIFARE Classic cards are split into sectors, and each sector is locked with a key. New blank cards use factory keys, which the NFC-1 knows. Cards from hotels or offices usually use other keys.
 
-The NFC-1 reads NDEF messages from MIFARE Classic cards that use the standard NDEF key, and writes to cards whose key B is still the factory default (FFFFFFFFFFFF) on every sector. Cards with other keys can't be written, cleaned, or formatted.
+The NFC-1 reads NDEF messages from MIFARE Classic cards that use the standard NDEF key, and writes to cards whose key B is still the factory default (FFFFFFFFFFFF) on every sector. Cards with other keys can't be written or formatted, and **Clean** only erases the sectors it can unlock.
 
 Clean and format do different things on MIFARE Classic:
 
-- **Clean** puts the card back to its factory layout and erases the data. Sectors locked with other keys are skipped.
+- **Clean** puts the card back to its factory layout and erases the data. Sectors locked with other keys are skipped and keep their data, and **Clean** still reports done.
 - **Format** sets the card up to hold NDEF messages, ready for writing. It fails if any sector can't be unlocked.
 
-Both are built for the MIFARE Classic 1K layout. The [clean and format guide](../examples/clean-and-format-tags.md#which-should-i-use) helps you pick one.
+Both are built for the MIFARE Classic 1K layout. The [clean and format guide](../../examples/clean-and-format-tags/#which-should-i-use) helps you pick one.
 
 ## Cards the NFC-1 reads by UID only
 
@@ -66,13 +66,13 @@ You can't write, clean, or format these cards:
 - If you tap one while a write is waiting, **Last Operation** shows **Write failed (tag not formatted or unsupported)**.
 - If you tap one while a clean or format is waiting, **Last Operation** shows **Clean done, verifying** or **Format done, verifying**, then **Clean failed: only NTAG/Ultralight and Mifare Classic are supported** or **Format failed: only NTAG/Ultralight and Mifare Classic are supported** once the NFC-1 re-reads the card. Keep the card on the reader until then.
 
-The [full list of results](../examples/read-and-write-tags.md#check-the-result) shows every message.
+The [full list of results](../../examples/read-and-write-tags/#check-the-result) shows every message.
 
 ## Phones and random UIDs
 
 A phone shows a new random UID starting with `08-` every time it's read, so it can't work as a tag. The NFC-1 treats any card with a short (4-byte) UID that starts with `08-` and has no stored content as a phone, for example `08-1A-2B-3C`. It turns on **Phone Present** and fires `phone_detected` instead of `tag_scanned`, and it never sends that UID to Home Assistant.
 
-A blank tag that happens to have a short UID starting with `08-` gets treated as a phone too. Use a different tag if that happens. The [phones guide](../examples/phones.md) covers what you can do with phones.
+A blank tag that happens to have a short UID starting with `08-` gets treated as a phone too. Use a different tag if that happens. The [phones guide](../../examples/phones/) covers what you can do with phones.
 
 ## Check what kind of tag you have
 
@@ -88,7 +88,7 @@ The **Last Tag Type** sensor tells you which family a tag belongs to. It's disab
 
 4\. Wait about 30 seconds for Home Assistant to add the sensor, then tap your tag on the NFC-1.
 
-**Last Tag Type** now shows **NFC Forum Type 2**, **Mifare Classic**, or **Unknown**. A blank supported tag still reports its UID in **Last Tag UID**, with **Last Tag Content** left empty. The [sensor definitions](../setup/sensor-definitions.md) list every other sensor.
+**Last Tag Type** now shows **NFC Forum Type 2**, **Mifare Classic**, or **Unknown**. A blank supported tag still reports its UID in **Last Tag UID**, with **Last Tag Content** left empty. The [sensor definitions](../../setup/sensor-definitions/) list every other sensor.
 
 ## Which tags to buy
 
@@ -114,6 +114,6 @@ Avoid DESFire, NTAG 424, and other Type 4 tags if you want to write to them. The
 
     You know which tags work with your NFC-1. Next, write a Home Assistant tag link or your own URL to one.
 
-    [Write tags](../examples/write-tags.md){ .md-button .md-button--primary }
+    [Write tags](../../examples/write-tags/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

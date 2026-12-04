@@ -10,8 +10,8 @@ Your Apollo NFC-1 can wipe a tag so you can reuse it, reset a Mifare Classic car
 
 !!! note "Before you start"
 
-    - Add your NFC-1 to Home Assistant first. The [getting started guide](../setup/getting-started.md) walks you through it.
-    - Use a supported tag: NTAG213, NTAG215, NTAG216, Mifare Ultralight, or Mifare Classic 1K. See [supported tags](../additional-info/supported-tags.md) if you're not sure what you have.
+    - Add your NFC-1 to Home Assistant first. The [getting started guide](../../setup/getting-started/) walks you through it.
+    - Use a supported tag: NTAG213, NTAG215, NTAG216, Mifare Ultralight, or Mifare Classic 1K. See [supported tags](../../additional-info/supported-tags/) if you're not sure what you have.
 
 ## Clean and format at a glance
 
@@ -20,9 +20,9 @@ What each option does depends on the type of tag.
 | Tag | **Clean** | **Format** |
 | --- | --- | --- |
 | NTAG and Mifare Ultralight | Erases all the data on the tag. | Same as **Clean**. Both erase all the data on the tag. |
-| Mifare Classic | Erases the data and puts the card back to its factory layout with the default keys. | Erases the data and sets the card up as an NFC tag with an empty message, ready to write. |
+| Mifare Classic | Erases the data and puts each sector back to its factory layout with the default keys. Sectors it can't unlock with the default key are skipped and keep their data and keys. | Erases the data and sets the card up as an NFC tag with an empty message, ready to write. Fails if any sector can't be unlocked with the default key. |
 
-Mifare Classic cards use passwords called keys to protect their data. **Clean** sets them back to the factory passwords that other systems expect.
+Mifare Classic cards use passwords called keys to protect their data. On each sector it can unlock, **Clean** sets them back to the factory passwords that other systems expect. Cards formatted by the NFC-1 keep the default key, so **Clean** fully erases them. See [supported tags](../../additional-info/supported-tags/#mifare-classic) for which keys the NFC-1 can unlock.
 
 On NTAG and Ultralight tags, the two buttons do exactly the same thing, so pick either one.
 
@@ -31,6 +31,8 @@ On Mifare Classic cards, they are different. **Clean** returns the card to the s
 !!! warning "Cleaning and formatting erase the tag"
 
     Everything stored on the tag is removed and can't be recovered. Check that you have the right tag before you hold it on the reader. If a tag is already resting on the NFC-1, it's erased as soon as you press the button. Remove any tag you want to keep first.
+
+    On a Mifare Classic card, **Clean** only erases sectors it can unlock with the default key. It skips the rest and still reports done, so a card with custom keys, such as a hotel or office card, can still hold protected data and keys afterward. **Format** doesn't skip: it fails if any sector can't be unlocked.
 
 ## Which should I use?
 
@@ -43,7 +45,7 @@ On Mifare Classic cards, they are different. **Clean** returns the card to the s
 
 !!! tip "You don't need to clean a tag before writing it"
 
-    Before the NFC-1 writes a tag, it erases it for you. It also formats a Mifare Classic card automatically. To replace what's on a tag, go straight to [writing tags](write-tags.md).
+    Before the NFC-1 writes a tag, it erases it for you. It also formats a Mifare Classic card automatically. To replace what's on a tag, go straight to [writing tags](../write-tags/).
 
 ## Clean a tag
 
@@ -119,8 +121,8 @@ Move the phone away, wait about 5 seconds, and start again with a tag.
 | Problem | What to try |
 | --- | --- |
 | **Last Operation** reads **Clean refused: remove the phone and present an NFC tag** | Move your phone away from the NFC-1, wait about 5 seconds, then press **Clean Tag** again. |
-| **Last Operation** reads **Clean refused: tag on reader is not NTAG/Ultralight or Mifare Classic** | A tag the NFC-1 can't clean, such as a bank or transit card, is resting on the reader. Remove it, then press **Clean Tag** again and hold a [supported tag](../additional-info/supported-tags.md). |
-| **Last Operation** reads **Clean failed: only NTAG/Ultralight and Mifare Classic are supported** | The tag you held isn't one the NFC-1 can clean or format. Use a [supported tag](../additional-info/supported-tags.md). |
+| **Last Operation** reads **Clean refused: tag on reader is not NTAG/Ultralight or Mifare Classic** | A tag the NFC-1 can't clean, such as a bank or transit card, is resting on the reader. Remove it, then press **Clean Tag** again and hold a [supported tag](../../additional-info/supported-tags/). |
+| **Last Operation** reads **Clean failed: only NTAG/Ultralight and Mifare Classic are supported** | The tag you held isn't one the NFC-1 can clean or format. Use a [supported tag](../../additional-info/supported-tags/). |
 | **Last Operation** reads **Clean failed: a phone is not a writable tag** | A phone was tapped while the clean was waiting. Start again and hold a tag instead. |
 | **Last Operation** reads **Clean failed (data remains)** or **Format failed (data remains)** | Run it again and hold the tag still and flat until the chime. A Mifare Classic card protected with custom keys by another system can't be fully reset by the NFC-1. |
 | **Last Operation** reads **Clean unverified (tag removed)** | You lifted the tag too soon. Run it again and wait for the chime. |
@@ -131,12 +133,12 @@ The same messages appear with **Format** in place of **Clean** when you format a
 
 ## Use clean and format in automations
 
-You can also start a clean or format from a script or automation with the `clean_tag` and `format_tag` actions, and stop it with `cancel_tag_operation`. See [automations and actions](automations-and-actions.md) for how to use them.
+You can also start a clean or format from a script or automation with the `clean_tag` and `format_tag` actions, and stop it with `cancel_tag_operation`. See [automations and actions](../automations-and-actions/) for how to use them.
 
 !!! success "Next step: write tags"
 
     Your tag is empty and ready for new data. Next, write a URL, some text, or a Home Assistant tag onto it.
 
-    [Write tags](write-tags.md){ .md-button .md-button--primary }
+    [Write tags](../write-tags/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

@@ -10,7 +10,7 @@ Your Apollo NFC-1 tells you what it's doing with a colored flash and a short sou
 
 !!! note "Before you start"
 
-    Add your NFC-1 to Home Assistant first. The [getting started guide](../setup/getting-started.md) walks you through it.
+    Add your NFC-1 to Home Assistant first. The [getting started guide](../../setup/getting-started/) walks you through it.
 
 ## Tag and phone cues
 
@@ -20,9 +20,9 @@ These cues play while the NFC-1 reads tags and talks to phones.
 | --- | --- | --- | --- |
 | Tag scanned | One green flash | One short high beep | The NFC-1 read a tag or card. |
 | Phone detected | One purple flash | One short lower beep | You held a phone to the reader. Plays once per tap; a re-tap within about 5 seconds gives no new cue. Only plays when **Card Emulation** is off. |
-| Emulated tag read | One light blue (cyan) flash | Two quick high beeps | A phone read the link from [card emulation](card-emulation.md). |
+| Emulated tag read | One light blue (cyan) flash | Two quick high beeps | A phone read the link from [card emulation](../card-emulation/). |
 
-A phone never counts as a tag. It doesn't change **Last Tag** or **Tag Present**, and it doesn't show up under **Settings → Tags**. Instead, **Phone Present** turns on while the phone is at the reader. See [Phones](phones.md) for more.
+A phone never counts as a tag. It doesn't change **Last Tag** or **Tag Present**, and it doesn't show up under **Settings → Tags**. Instead, **Phone Present** turns on while the phone is at the reader. See [Phones](../phones/) for more.
 
 ## Write, clean, and format cues
 
@@ -44,9 +44,11 @@ After every write, clean, or format, the NFC-1 reads the tag again to check the 
 
 - **Write:** The green "done" cue plays as soon as the write runs, while **Last Operation** shows **Write done, verifying**. A passing check (**Write verified**) adds no extra cue. A failed check (**Write mismatch**) adds the red cue.
 - **Clean and format:** The cue waits for the check. Green means the tag is empty, and **Last Operation** shows **Clean done (no readable data)** or **Format done (no readable data)**. Red means data is still on the tag or the wrong thing was on the reader, such as a phone. Check **Last Operation** for the reason.
-- **Tag lifted too soon:** If you lift the tag before the check finishes, you usually get no cue, and **Last Operation** shows **Clean unverified (tag removed)** or **Format unverified (tag removed)**. The one exception: if the tag was already on the reader when you started the task, you still get the green cue. To be sure, keep the tag on the reader until you hear the cue.
+- **Tag lifted too soon:** If you lift the tag before a clean or format check finishes, you usually get no cue, and **Last Operation** shows **Clean unverified (tag removed)** or **Format unverified (tag removed)**. A write already played its green cue, and **Last Operation** shows **Write unverified (tag removed)**. The one exception: if the tag was already on the reader when you started the task, you still get the green cue.
 
-See [Write tags](write-tags.md) and [Clean and format tags](clean-and-format-tags.md) for the full steps.
+Don't use the cue to tell whether a task worked, because the Write cue plays before the check and a lifted tag can still get the green cue. Use **Last Operation** instead: **Write verified**, **Clean done (no readable data)**, or **Format done (no readable data)** means it worked.
+
+See [Write tags](../write-tags/) and [Clean and format tags](../clean-and-format-tags/) for the full steps.
 
 ## Status colors
 
@@ -64,7 +66,7 @@ After startup or a button tap, the LED first shows the connection color for 5 se
 | Solid green until you scan a tag (or start a write, clean, or format) | First start, or a few seconds after a button tap | The NFC reader is working |
 | Solid red | First start, or a few seconds after a button tap | The NFC reader didn't start. Stays on; contact support. |
 
-[Check the status light](../setup/getting-started.md#check-the-status-light) in the getting started guide walks through the first start in more detail.
+[Check the status light](../../setup/getting-started/#check-the-status-light) in the getting started guide walks through the first start in more detail.
 
 !!! warning "Hold the button only if you mean to reset"
 
@@ -127,7 +129,7 @@ data:
 
 The NFC-1 plays the tune at the current **Volume**. It plays even when the **Buzzer** switch is off, because that switch only controls the built-in cues. A new tune stops any tune that's already playing.
 
-See [Piezo buzzer](../../general/piezo.md) for more tunes to try.
+See [Piezo buzzer](../../../general/piezo/) for more tunes to try.
 
 ## Troubleshooting
 
@@ -146,6 +148,6 @@ See [Piezo buzzer](../../general/piezo.md) for more tunes to try.
 
     You know what every light and sound means. Next, use scans, phones, and these cues to run your own Home Assistant automations.
 
-    [Automations and actions](automations-and-actions.md){ .md-button .md-button--primary }
+    [Automations and actions](../automations-and-actions/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

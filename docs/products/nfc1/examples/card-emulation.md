@@ -10,7 +10,7 @@ With card emulation on, your Apollo NFC-1 acts like an NFC tag. Tap a phone on i
 
 !!! note "Before you start"
 
-    - Add your NFC-1 to Home Assistant first. The [getting started guide](../setup/getting-started.md) walks you through it.
+    - Add your NFC-1 to Home Assistant first. The [getting started guide](../../setup/getting-started/) walks you through it.
     - Have the link you want to share ready. It can be up to 120 characters.
 
 ## What you can do with it
@@ -53,7 +53,7 @@ If the phone is locked, the NFC-1 tries again about 10 seconds later, up to two 
 
 !!! tip "Phones are never treated as tags"
 
-    Phones send a new, random ID number each time they tap, so the NFC-1 never counts a phone as a tag scan. **Phone Present** (under **Sensors**) turns on while a phone is on the reader. Learn more in [How the NFC-1 handles phones](phones.md).
+    Phones send a new, random ID number each time they tap, so the NFC-1 never counts a phone as a tag scan. **Phone Present** (under **Sensors**) turns on while a phone is on the reader. Learn more in [How the NFC-1 handles phones](../phones/).
 
 ## Reading and emulating at the same time
 
@@ -105,13 +105,13 @@ Each time a phone reads the whole link, the NFC-1 gives you feedback:
 | **Last Operation** | **Emulated tag read by phone** |
 | **NFC Event** | Shows the event type `emulated_tag_scanned` |
 
-Use the `emulated_tag_scanned` event to start an automation, for example to log each guest tap. See [Automations and actions](automations-and-actions.md). To change or silence the cues, see [LED and buzzer](led-and-buzzer.md).
+Use the `emulated_tag_scanned` event to start an automation, for example to log each guest tap. See [Automations and actions](../automations-and-actions/). To change or silence the cues, see [LED and buzzer](../led-and-buzzer/).
 
 ## Change the link
 
 Type a new link into **Emulation URL**. While **Card Emulation** is on, the NFC-1 switches to the new link right away. You don't need to turn emulation off and on.
 
-Automations can change the link too with the `esphome.apollo_nfc_1_xxxxxx_set_emulation_url` action. See [Automations and actions](automations-and-actions.md) for what replaces `xxxxxx`. It sets the link but doesn't turn **Card Emulation** on.
+Automations can change the link too with the `esphome.apollo_nfc_1_xxxxxx_set_emulation_url` action. See [Automations and actions](../automations-and-actions/) for what replaces `xxxxxx`. It sets the link but doesn't turn **Card Emulation** on.
 
 ## Turn off card emulation
 
@@ -131,6 +131,6 @@ Under **Configuration**, turn off **Card Emulation**. **Last Operation** shows *
 
     Your NFC-1 now shares a link with phones that tap it. Next, start automations from tag scans and phone taps, and change the link from an automation.
 
-    [Automations and actions](automations-and-actions.md){ .md-button .md-button--primary }
+    [Automations and actions](../automations-and-actions/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

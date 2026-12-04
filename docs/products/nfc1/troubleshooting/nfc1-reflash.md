@@ -10,7 +10,7 @@ If your Apollo NFC-1 stops responding and over-the-air updates can't help, flash
 
     You need a computer with Chrome, Edge, another Chromium-based browser, or a recent version of Firefox, and a USB cable that carries data, not only power.
 
-If your NFC-1 is already in Home Assistant and you plan to set it up from scratch, [remove it from the ESPHome integration](../../general/troubleshooting/removing-device-from-home-assistant.md) first.
+If your NFC-1 is already in Home Assistant and you plan to set it up from scratch, [remove it from the ESPHome integration](../../../general/troubleshooting/removing-device-from-home-assistant/) first.
 
 ## Flash the firmware
 
@@ -21,7 +21,7 @@ If your NFC-1 is already in Home Assistant and you plan to set it up from scratc
 3\. Pick the NFC-1's serial port in the browser popup and click **Connect**. (1)
 { .annotate }
 
-1.  If no port appears, try a different USB cable. Many cables only carry power. If it still doesn't show up, put the NFC-1 in [boot mode](nfc1-boot-mode.md) and try again.
+1.  If no port appears, try a different USB cable. Many cables only carry power. If it still doesn't show up, put the NFC-1 in [boot mode](../nfc1-boot-mode/) and try again.
 
 4\. Click **Install ApolloAutomation.NFC-1** (it reads **Update ApolloAutomation.NFC-1** if the NFC-1 already runs Apollo's firmware), then click **Install** to confirm.
 
@@ -31,12 +31,12 @@ If your NFC-1 is already in Home Assistant and you plan to set it up from scratc
 
     An NFC-1 in boot mode stays there after the flash. Unplug it and plug it back in so it starts the new firmware.
 
-6\. If the installer offers **Connect to Wi-Fi**, pick your **Network**, type the **Password**, and click **Connect**. Otherwise, set up Wi-Fi with the [getting started guide](../setup/getting-started.md#connect-to-your-network).
+6\. If the installer offers **Connect to Wi-Fi**, pick your **Network**, type the **Password**, and click **Connect**. Otherwise, set up Wi-Fi with the [getting started guide](../../setup/getting-started/#connect-to-your-network).
 
 !!! success "Next step: set up your NFC-1"
 
     Your NFC-1 is running fresh firmware. Get it on your Wi-Fi and back into Home Assistant.
 
-    [Set up your NFC-1](../setup/getting-started.md){ .md-button .md-button--primary }
+    [Set up your NFC-1](../../setup/getting-started/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

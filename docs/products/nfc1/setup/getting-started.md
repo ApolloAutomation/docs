@@ -18,7 +18,7 @@ There are three ways to get your NFC-1 on Wi-Fi. Pick whichever suits you, you o
 
     !!! note "Pre-requirement: Bluetooth proxy or Bluetooth Home Assistant hardware required"
 
-        Bluetooth built in, such as on a Raspberry Pi, or at least one [ESP32 Bluetooth proxy](../../general/setup/bluetooth-proxy.md) is required to set up your NFC-1 this way.
+        Bluetooth built in, such as on a Raspberry Pi, or at least one [ESP32 Bluetooth proxy](../../../general/setup/bluetooth-proxy/) is required to set up your NFC-1 this way.
 
     1\. Plug in your NFC-1 and keep it within Bluetooth range of your Home Assistant host or proxy.
 
@@ -79,7 +79,7 @@ Once the NFC-1 is on your Wi-Fi, Home Assistant discovers it through the ESPHome
 
 3\. Edit the name if you like, choose an **Area**, then click **Finish**.
 
-Your NFC-1 now has its own device page with controls, sensors, and settings. [Sensor definitions](sensor-definitions.md) explains each one.
+Your NFC-1 now has its own device page with controls, sensors, and settings. [Sensor definitions](../sensor-definitions/) explains each one.
 
 ## Check the status light
 
@@ -127,4 +127,4 @@ Home Assistant also lists the tag under **Settings → Tags**, so you can name i
 
     Your NFC-1 is reading tags. Next, run an automation from a tap, write your own tags, and turn on card emulation.
 
-    [Read and write tags](../examples/read-and-write-tags.md){ .md-button .md-button--primary }
+    [Read and write tags](../../examples/read-and-write-tags/){ .md-button .md-button--primary }

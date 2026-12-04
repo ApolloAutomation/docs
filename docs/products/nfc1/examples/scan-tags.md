@@ -10,12 +10,12 @@ Tap a tag on your Apollo NFC-1 and Home Assistant can arm the alarm, start a sce
 
 !!! note "Before you start"
 
-    - Add your NFC-1 to Home Assistant. The [getting started guide](../setup/getting-started.md) walks you through it.
-    - Have an NFC tag or card on hand. See [supported tags](../additional-info/supported-tags.md) for the types the NFC-1 reads.
+    - Add your NFC-1 to Home Assistant. The [getting started guide](../../setup/getting-started/) walks you through it.
+    - Have an NFC tag or card on hand. See [supported tags](../../additional-info/supported-tags/) for the types the NFC-1 reads.
 
 ## Scan and name a tag
 
-Every tag you scan is sent to Home Assistant and listed under **Settings → Tags**. Give it a name first so you can find it later.
+Almost every tag you scan is sent to Home Assistant and listed under **Settings → Tags** (phones and a few cards aren't; see [what gets reported for each tag](#what-gets-reported-for-each-tag)). Give it a name first so you can find it later.
 
 1\. Hold the tag flat against the NFC-1. The LED flashes green once and the buzzer beeps once.
 
@@ -33,7 +33,7 @@ The tag now shows up under its new name, with the time it was last scanned.
 
 !!! tip "Tags that are easy to find"
 
-    A tag written by the NFC-1 normally gets a long random ID. On firmware 26.12.4.1 or newer, you can give it a short ID you recognize, such as `front-door`. See [give a tag a readable ID](write-tags.md#give-a-tag-a-readable-id).
+    A tag written by the NFC-1 normally gets a long random ID. On firmware 26.12.4.1 or newer, you can give it a short ID you recognize, such as `front-door`. See [give a tag a readable ID](../write-tags/#give-a-tag-a-readable-id).
 
 ## Create an automation from the tag
 
@@ -107,7 +107,7 @@ Besides the tag trigger, the NFC-1 has entities on its device page that you can 
 
 | Entity | What it shows |
 | --- | --- |
-| **NFC Event** | Fires `tag_scanned` when a tag is scanned and `tag_removed` when that tag leaves the reader. It also fires `phone_detected`, `emulated_tag_scanned`, and write, clean, and format events. See [sensor definitions](../setup/sensor-definitions.md) for the full list. |
+| **NFC Event** | Fires `tag_scanned` when a tag is scanned and `tag_removed` when that tag leaves the reader. It also fires `phone_detected`, `emulated_tag_scanned`, and write, clean, and format events. See [sensor definitions](../../setup/sensor-definitions/) for the full list. |
 | **Last Tag** | The Home Assistant tag ID if the tag holds one, otherwise the tag's UID (the serial number built into every tag). This is the same ID listed under **Settings → Tags**. |
 | **Last Tag UID** | The tag's UID, written as pairs of letters and numbers separated by dashes, such as `04-A1-...`. |
 | **Last Tag Content** | The text or URL in the tag's first record (up to 250 characters). Empty if the tag holds no data. |
@@ -115,7 +115,7 @@ Besides the tag trigger, the NFC-1 has entities on its device page that you can 
 
 ![NFC-1 Sensors card showing Last Operation, Last Tag, Last Tag Content, Last Tag UID, Phone Present, and Tag Present, above the Events card with NFC Event](/assets/nfc-1-sensors-card.png)
 
-The NFC-1 updates **Last Tag**, **Last Tag UID**, and **Last Tag Content** before it fires `tag_scanned`, so an automation triggered by the event can read them right away. See [sensor definitions](../setup/sensor-definitions.md) for every entity.
+The NFC-1 updates **Last Tag**, **Last Tag UID**, and **Last Tag Content** before it fires `tag_scanned`, so an automation triggered by the event can read them right away. See [sensor definitions](../../setup/sensor-definitions/) for every entity.
 
 ### Trigger on an NFC Event
 
@@ -173,24 +173,26 @@ What the NFC-1 reports depends on what's on the tag:
 | Home Assistant tag (written by the NFC-1 or the Home Assistant app) | Its Home Assistant tag ID | The tag ID | The full `https://www.home-assistant.io/tag/...` URL |
 | Tag with a URL or text | Its UID | The UID | The URL or text |
 | Blank tag | Its UID | The UID | Empty |
+| Blank tag with a 4-byte UID starting with `08-` (rare, mostly clone or "magic" MIFARE Classic fobs) | Not listed. It's handled like a phone, so **Phone Present** turns on | Not updated | Not updated |
 | Other NFC-A cards the NFC-1 can't read data from (for example ISO-DEP/DESFire) | Its UID | The UID | Empty |
 
-Because a Home Assistant tag is listed by its tag ID, you can [write the same ID to a second tag](write-tags.md#make-a-second-tag-with-the-same-id) and both run the same automations. Tags with no content still work as triggers, since they're listed by their UID. See [supported tags](../additional-info/supported-tags.md) for which tags the NFC-1 reads data from.
+Because a Home Assistant tag is listed by its tag ID, you can [write the same ID to a second tag](../write-tags/#make-a-second-tag-with-the-same-id) and both run the same automations. Tags with no content still work as triggers, since they're listed by their UID. See [supported tags](../../additional-info/supported-tags/) for which tags the NFC-1 reads data from.
 
 Cards that show a new random ID each tap, which includes many bank cards, are handled like phones and aren't listed in **Settings → Tags**. NFC-B and FeliCa cards aren't reported.
 
 !!! tip "Phones aren't reported as tags"
 
-    A phone tapped on the NFC-1 shows a new random ID every time, so the NFC-1 never sends it to **Settings → Tags** and never fires `tag_scanned`. Instead, **Phone Present** turns on and **NFC Event** fires `phone_detected`. With **Card Emulation** off, the LED also flashes purple and the buzzer gives one low beep. See [use phones with the NFC-1](phones.md).
+    A phone tapped on the NFC-1 shows a new random ID every time, so the NFC-1 never sends it to **Settings → Tags** and never fires `tag_scanned`. Instead, **Phone Present** turns on and **NFC Event** fires `phone_detected`. With **Card Emulation** off, the LED also flashes purple and the buzzer gives one low beep. See [use phones with the NFC-1](../phones/).
 
 ## Troubleshooting
 
 | Problem | Fix |
 | --- | --- |
-| The tag doesn't show up in **Settings → Tags** and the LED doesn't flash | Hold the tag flat against the center of the NFC-1 for a second. Check the tag type in [supported tags](../additional-info/supported-tags.md). ISO 15693 (NFC-V) tags aren't read. |
+| The tag doesn't show up in **Settings → Tags** and the LED doesn't flash | Hold the tag flat against the center of the NFC-1 for a second. Check the tag type in [supported tags](../../additional-info/supported-tags/). ISO 15693 (NFC-V) tags aren't read. |
 | The LED is pulsing (blue, orange, or magenta) | A write, clean, or format is armed, and it will run on the next tag you tap, changing that tag. Don't tap a tag you want to keep. Press **Cancel Tag Operation** or set **Mode** to **Read** first. An armed task also ends after **Mode Timeout** (30 s by default). |
-| The LED flashes purple | The NFC-1 sees a phone, or a card that shows a new random ID each tap (many bank cards). These aren't reported as tags. The purple flash only plays while **Card Emulation** is off. See [use phones with the NFC-1](phones.md). |
+| The LED flashes purple | The NFC-1 sees a phone, or a card that shows a new random ID each tap (many bank cards). These aren't reported as tags. The purple flash only plays while **Card Emulation** is off. See [use phones with the NFC-1](../phones/). |
 | Nothing happens with any tag | Check that **Tag Polling** under **Configuration** is on. It's disabled by default: on the device page, click **+1 entity not shown**, select **Tag Polling**, open its settings, and turn on **Enabled**. Also check that **NFC Reader** under **Diagnostic** shows **Connected**. If it doesn't, press **Restart**. |
+| A blank tag turns on **Phone Present** and never shows up in **Settings → Tags** | Phones use random UIDs that start with `08-`, so a blank tag whose 4-byte UID starts with `08-` is treated as a phone. This mostly happens with clone or "magic" MIFARE Classic fobs. [Write data to the tag](../write-tags/) so it's no longer blank, or use a different tag. |
 | The tag scans once, then not again | The NFC-1 reports a tag once while it rests on the reader. Lift it off and tap it again. |
 | The tag shows up, but the automation doesn't run | Open the tag's dialog and check that its ID matches `tag_id` in your automation, and that the automation is turned on. |
 
@@ -198,6 +200,6 @@ Cards that show a new random ID each tap, which includes many bank cards, are ha
 
     Your tags now run automations. Next, write Home Assistant tags, URLs, and text to your own tags straight from the NFC-1.
 
-    [Write tags](write-tags.md){ .md-button .md-button--primary }
+    [Write tags](../write-tags/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }
