@@ -26,9 +26,12 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 | [Segments](segments.md) | Split one strip into parts that each run their own color or effect. |
 | [Presets and playlists](presets-and-playlists.md) | Save a look you like, then cycle through several on a timer. |
 | [Home Assistant](home-assistant.md) | Add the MLED-1 through the WLED integration, learn each entity, and build an automation. |
+| [Home Assistant alerts](home-assistant-alerts.md) | Blink the strip when a door opens, or color it by a sensor reading. |
 | [WLED app](wled-app.md) | Control the MLED-1 from your phone. |
 | [Button and factory reset](button-and-factory-reset.md) | Learn what the button does and how to start over. |
 | [Sync WLED devices](sync-wled-devices.md) | Make several MLED-1s, or any WLED lights, change together. |
+| [Use without Wi-Fi](../setup/use-without-wifi.md) | Control the strip from the MLED-1's own hotspot, and put a password on it. |
+| [WizMote remote](../addons/wizmote-remote.md) | Pair a WizMote for on and off, brightness, and four presets. |
 | [Update or reflash](../troubleshooting/reflash.md) | Install the latest firmware over Wi-Fi or USB. |
 | [Common problems](../troubleshooting/common-problems.md) | Fix wrong colors, a dim strip, or a missing hotspot. |
 | [Find the IP address and hostname](../troubleshooting/find-ip-address-and-hostname.md) | Find the MLED-1 on your network. |
@@ -46,9 +49,11 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 | Save a look and bring it back with one tap | [Presets and playlists](presets-and-playlists.md) |
 | Cycle through several looks on a timer | [Presets and playlists](presets-and-playlists.md#build-a-playlist) |
 | Turn the strip on at sunset from Home Assistant | [Home Assistant](home-assistant.md#example-turn-the-strip-on-at-sunset) |
+| Blink the strip when a door opens | [Home Assistant alerts](home-assistant-alerts.md) |
 | Know why **Preset** and **Playlist** show **Unavailable** in Home Assistant | [Home Assistant](home-assistant.md#the-entities) |
 | Control the strip from my phone without Home Assistant | [WLED app](wled-app.md) |
-| Turn the strip on or off without a phone | [Button and factory reset](button-and-factory-reset.md) |
+| Turn the strip on or off without a phone | [Button and factory reset](button-and-factory-reset.md) or a [WizMote remote](../addons/wizmote-remote.md) |
+| Use the strip somewhere with no Wi-Fi | [Use without Wi-Fi](../setup/use-without-wifi.md) |
 | Erase everything and start over | [Button and factory reset](button-and-factory-reset.md#factory-reset) |
 | Make two strips match | [Sync WLED devices](sync-wled-devices.md) |
 | Update the firmware | [Update or reflash](../troubleshooting/reflash.md) |
@@ -57,6 +62,8 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 
 The WLED page has four tabs along the bottom (on a wide screen, they sit side by side):
 
+![The MLED-1's WLED page on a computer, with Power, Timer, Sync, Peek, Info, Config, and PC Mode along the top, the brightness slider on the right, and the color wheel, Effect mode, Segments, and Presets columns side by side](/assets/mled-1-wled-ui-desktop.png)
+
 | Tab | What it does |
 | --- | --- |
 | **Colors** | The color wheel, color slots, and palettes. |
@@ -64,7 +71,20 @@ The WLED page has four tabs along the bottom (on a wide screen, they sit side by
 | **Segments** | Parts of the strip that run their own color or effect. |
 | **Presets** | Saved looks and playlists. |
 
-Along the top, **Power** turns the strip on and off, the slider sets brightness, **Timer** fades the light out, **Sync** shares changes with other WLED lights, and **Config** opens the settings.
+Along the top, **Power** turns the strip on and off, the slider sets brightness, **Timer** fades the light out, **Sync** shares changes with other WLED lights, **Info** shows the firmware version and **Reboot WLED**, and **Config** opens the settings.
+
+## Going further
+
+The MLED-1 runs WLED 16.0.1 with Apollo's changes for this board, so the official WLED documentation applies to it too. A few places to dig deeper:
+
+- **The <a href="https://kno.wled.ge/" target="_blank" rel="noreferrer nofollow noopener">WLED documentation</a>** explains every setting, effect, and palette in depth.
+- **The <a href="https://kno.wled.ge/interfaces/json-api/" target="_blank" rel="noreferrer nofollow noopener">JSON API</a>** lets scripts and other apps control the MLED-1 over your network, with the same options as the WLED page. Open `http://<your-mled1-address>/json/state` in a browser to see the strip's state right now.
+- **[Segments](segments.md)** split one strip into parts. Each segment gets its own light in Home Assistant, which makes a few LEDs at one end a handy [status light](home-assistant-alerts.md#color-the-strip-by-a-sensor-reading).
+- **Power** is the limit on long strips, not LED count. [What 5V 3A means for your strip](../setup/led-strip.md#what-5v-3a-means-for-your-strip) explains how the brightness limiter keeps the MLED-1 within its rating.
+
+!!! tip "Ask Apollo for help, not the WLED project"
+
+    The MLED-1's firmware isn't an official WLED release. If something isn't working, reach out to us on [Discord](https://link.apolloautomation.com/discord) and we'll help you sort it out.
 
 !!! success "Next step: set up your LED strip"
 

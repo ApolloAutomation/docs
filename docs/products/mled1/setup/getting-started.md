@@ -60,15 +60,20 @@ There are two ways to get your MLED-1 on Wi-Fi. Pick whichever suits you; you on
 
     1\. Plug in your MLED-1.
 
-    2\. On your phone or computer, open the Wi-Fi settings and join **Apollo MLED-1 Hotspot**. It's an open network, so there's no password to type.
+    2\. On your phone or computer, open the Wi-Fi settings and join **Apollo MLED-1 Hotspot**. It's an open network, so there's no password to type. If your phone warns that the network has no internet, choose to stay connected. (1)
+    { .annotate }
+
+    1.  Your phone or computer may open the WLED page in a small window by itself. That's a captive portal, a cut-down browser your device uses for sign-in pages. Most of WLED works in it, but if a control is missing or does nothing, open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> in your regular browser instead.
+
+    <!-- TODO(video): mled-1-hotspot-join.mp4, a phone's Wi-Fi list with Apollo MLED-1 Hotspot selected, then the Welcome to WLED page opening and WIFI SETTINGS tapped. Needs a phone and an MLED-1 with no Wi-Fi set; blank every other network name in the list. -->
 
     3\. Wait for the **Welcome to WLED** page to open. If it doesn't, open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> in a browser.
 
-    <!-- TODO(video): mled-1-hotspot-join.mp4, a phone's Wi-Fi list with Apollo MLED-1 Hotspot selected, then the Welcome to WLED page opening and WIFI SETTINGS tapped. -->
+    ![The Welcome to WLED page on the MLED-1, with the WIFI SETTINGS and TO THE CONTROLS! buttons](/assets/mled-1-welcome.png){ .phone-media }
 
     4\. Select **WIFI SETTINGS**, click **Scan**, pick your network, and type your Wi-Fi password. Passwords are case sensitive, so take your time here. The MLED-1 joins 2.4 GHz networks.
 
-    ![WiFi & Network settings on the MLED-1, with the Scan button, the network name and password boxes, and the mDNS address box](/assets/mled-1-wifi-settings.png)
+    <video class="phone-media" src="/assets/mled-1-join-home-wifi.mp4" autoplay loop muted playsinline aria-label="The WiFi & Network page on the MLED-1, with a home network name typed in the network name box, the password typed in the password box, and the Save & Connect button at the bottom"></video>
 
     5\. Optionally, set the **mDNS address** to something like `apollo-mled-1`, so you can reach the MLED-1 at `http://apollo-mled-1.local` later instead of hunting for its IP address. If you leave it as is, the address is `wled-` followed by the last six characters of the MLED-1's MAC address.
 
@@ -110,11 +115,19 @@ Once the MLED-1 is on your Wi-Fi, Home Assistant discovers it through the WLED i
 
 3\. Edit the name if you like, choose an **Area**, then click **Finish**.
 
+<!-- TODO(video): mled-1-ha-add-discovered.mp4, the Discovered WLED card for the Apollo MLED-1 under Settings → Devices & services, then Add, Submit, an Area picked, and Finish. Needs an MLED-1 that isn't in Home Assistant yet. -->
+
+If the MLED-1 isn't under **Discovered**, add it by its address instead. See [add the MLED-1](../examples/home-assistant.md#add-the-mled-1).
+
 Your MLED-1 now has its own device page in Home Assistant. Switch it on and off, change the color and brightness, and pick effects and presets right from your dashboard. The [Home Assistant guide](../examples/home-assistant.md) explains every entity and walks you through your first automation.
 
 !!! tip "Using Homey instead?"
 
     Version 2.5.0 and later of the Apollo Automation app for Homey add the MLED-1 as a light, with on and off, brightness, color, and flow cards to set an effect, set a palette, or activate a preset. Homey finds MLED-1s on your network, and you can add one by its address if it doesn't show up.
+
+!!! tip "No Wi-Fi where your strip lives?"
+
+    The MLED-1 works on its own hotspot too, with no network at all. See [use the MLED-1 without Wi-Fi](use-without-wifi.md).
 
 !!! success "Next step: set up your LED strip"
 

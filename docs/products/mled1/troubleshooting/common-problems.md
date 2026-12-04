@@ -27,6 +27,7 @@ Most problems with an Apollo MLED-1 come down to a setting that doesn't match yo
 | The MLED-1 doesn't join my Wi-Fi | Check the network name and password; passwords are case sensitive. The MLED-1 needs a 2.4 GHz network. When it can't connect, the hotspot comes back, so you can try again. |
 | `http://4.3.2.1/` stopped working | That address only works while you're connected to the MLED-1's hotspot. On your Wi-Fi, use its IP address or hostname. See [find the IP address and hostname](find-ip-address-and-hostname.md). |
 | I changed my Wi-Fi and now it's gone | Unplug the MLED-1 and plug it back in. It can't reach the old network, so the hotspot opens. Join it and enter your new Wi-Fi details. |
+| I forgot the hotspot password I set | Hold the button for 5 to 10 seconds and let go. Until the MLED-1 restarts, the hotspot opens as **Apollo MLED-1 Hotspot** with no password, even if you renamed it. Set a new password, and type your own **AP SSID** back in if you changed it, before you click **Save & Connect**. See [use the MLED-1 without Wi-Fi](../setup/use-without-wifi.md#put-a-password-on-the-hotspot). |
 
 ## Home Assistant
 
@@ -40,8 +41,9 @@ Most problems with an Apollo MLED-1 come down to a setting that doesn't match yo
 
 | Problem | Fix |
 | --- | --- |
-| WLED's **Auto update** button doesn't work | It can't fetch MLED-1 builds yet. Use the Apollo installer or a manual upload. See [update or reflash the MLED-1](reflash.md). |
-| A manual upload is refused | The MLED-1 only accepts files built for it, named like `WLED_16.0.1_Apollo_MLED-1.bin`. Download the file from the [MLED-1 releases](https://github.com/ApolloAutomation/MLED-1/releases). |
-| The installer can't find a serial port | Use a USB cable that carries data, not only power, and close any other browser tab or app that's connected to the MLED-1. |
+| WLED's **Auto update** button doesn't work | On firmware 16.0.1 it can't fetch MLED-1 builds. Update once with the Apollo installer, a manual upload, or Home Assistant; from 16.0.2 on, the button works. See [update or reflash the MLED-1](reflash.md). |
+| A manual upload is refused | The MLED-1 only accepts files built for it, named like `WLED_16.0.2_Apollo_MLED-1.bin`. Download the file from the [MLED-1 releases](https://github.com/ApolloAutomation/MLED-1/releases). |
+| An update says **Client is not on local subnet** | The MLED-1 only accepts updates from its own network by default, and Home Assistant or your computer is on a different subnet or VLAN. Untick **Only allow update from same network/WiFi** under **Config → Security & Updates**, click **Save**, and update again. See [update or reflash the MLED-1](reflash.md#know-when-an-update-is-out). |
+| The installer can't find a serial port | Use a USB cable that carries data, not only power, and close any other browser tab or app that's connected to the MLED-1. If it still can't connect, [start the MLED-1 in boot mode](reflash.md#if-the-installer-cant-connect). |
 
 Still stuck? Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
