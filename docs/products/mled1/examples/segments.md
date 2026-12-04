@@ -47,6 +47,8 @@ The **Colors** and **Effects** tabs change every segment that's ticked in the **
 
 3\. Go back to **Segments**, tick only the other segment, and pick its look.
 
+<video class="phone-media" src="/assets/mled-1-segment-own-effect.mp4" autoplay loop muted playsinline aria-label="The Segments tab on the MLED-1's WLED page with only the second segment ticked, then the Effects tab with Rainbow picked, leaving the first segment's color as it was"></video>
+
 Each segment also has its own power button and brightness slider in the list, so you can dim or turn off one part of the strip.
 
 !!! tip "Handy segment options"

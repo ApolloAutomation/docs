@@ -63,6 +63,8 @@ Tap the playlist in the **Presets** list to start it. Pick any other preset or e
 
 2\. Under **Power up**, enter the preset's number in **Apply preset** (0 means none). The number is the **Save to ID** you saw when you saved it.
 
+![The Power up section of the MLED-1's LED & Hardware settings, with Turn LEDs on after power up/reset ticked and Apply preset 0 at boot](/assets/mled-1-power-up-preset.png)
+
 3\. Click **Save**.
 
 You can also tick **Apply at boot** when you save or edit a preset.

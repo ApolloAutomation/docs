@@ -38,7 +38,15 @@ Every MLED-1 that isn't on Wi-Fi yet uses the same hotspot name, so set up one a
 
 ## Can I use the MLED-1 without Home Assistant or Wi-Fi?
 
-Yes. Control it from the WLED page in any browser or the WLED app, with or without Home Assistant. Until it joins a Wi-Fi network, connect to **Apollo MLED-1 Hotspot** and open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> to control it directly.
+Yes. Control it from the WLED page in any browser or the WLED app, with or without Home Assistant. Until it joins a Wi-Fi network, connect to **Apollo MLED-1 Hotspot** and open <a href="http://4.3.2.1/" target="_blank" rel="noopener">http://4.3.2.1/</a> to control it directly. See [use the MLED-1 without Wi-Fi](setup/use-without-wifi.md), which also covers putting a password on the hotspot.
+
+## Can I use a remote?
+
+Yes, a <a href="https://www.amazon.com/dp/B091TGDS6F" target="_blank" rel="noreferrer nofollow noopener">WizMote</a>. It talks to the MLED-1 over ESP-NOW, so it works without Home Assistant or a phone: on and off, brightness, night mode, and four buttons that run presets 1 to 4. See [add a WizMote remote](addons/wizmote-remote.md).
+
+## Can the MLED-1 react to music?
+
+Not on its own. WLED's sound-reactive effects, marked with ♪ or ♫ in the effect list, need sound data, and the MLED-1 has no microphone built in. Those effects sit still or barely move, so pick one without the music notes instead. In Home Assistant, leave the **Audio reactive** switch off.
 
 ## Does the MLED-1 work with Homey?
 
@@ -58,7 +66,7 @@ Its hostname is `wled-` followed by the last six characters of its MAC address, 
 
 ## How do I update the firmware?
 
-Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings. The **Auto update** button on WLED's update page can't fetch MLED-1 builds yet. See [update or reflash the MLED-1](troubleshooting/reflash.md).
+Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings, and so does the **Firmware** update in Home Assistant. From firmware 16.0.2, the **Auto update** button on WLED's update page works too. See [update or reflash the MLED-1](troubleshooting/reflash.md).
 
 ## Can I put stock WLED on the MLED-1?
 
