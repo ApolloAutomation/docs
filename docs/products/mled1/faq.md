@@ -46,7 +46,7 @@ Yes, a <a href="https://www.amazon.com/dp/B091TGDS6F" target="_blank" rel="noref
 
 ## Can the MLED-1 react to music?
 
-Not on its own. WLED's sound-reactive effects, marked with ♪ or ♫ in the effect list, need sound data, and the MLED-1 has no microphone and no microphone connector. Those effects sit still or barely move, so pick one without the music notes instead. In Home Assistant, leave the **Audio reactive** switch off.
+Not on its own. WLED's sound-reactive effects, marked with ♪ or ♫ in the effect list, need sound data, and the MLED-1 has no microphone built in. Those effects sit still or barely move, so pick one without the music notes instead. In Home Assistant, leave the **Audio reactive** switch off.
 
 ## Does the MLED-1 work with Homey?
 

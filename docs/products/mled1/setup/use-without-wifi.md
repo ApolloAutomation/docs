@@ -48,7 +48,7 @@ The hotspot ships open so first setup is quick, which also means anyone in range
 
 !!! warning "Write the password down"
 
-    You need it every time you join the hotspot. If you forget it, hold the MLED-1's button for 5 to 10 seconds and let go: the hotspot opens with no password until the MLED-1 next restarts, so you can join and set a new one. See [the button](../examples/button-and-factory-reset.md#get-back-in-with-the-hotspot).
+    You need it every time you join the hotspot. If you forget it, hold the MLED-1's button for 5 to 10 seconds and let go. Until the MLED-1 restarts, the hotspot opens as **Apollo MLED-1 Hotspot** with no password, even if you renamed it. Join it and set a new password. If you changed **AP SSID**, type your own name back in at the same time, before you click **Save & Connect**. See [the button](../examples/button-and-factory-reset.md#get-back-in-with-the-hotspot).
 
 The button trick works for anyone holding the MLED-1, so a password keeps out people in range of the hotspot, not people who can reach the board.
 

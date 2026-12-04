@@ -27,7 +27,7 @@ Most problems with an Apollo MLED-1 come down to a setting that doesn't match yo
 | The MLED-1 doesn't join my Wi-Fi | Check the network name and password; passwords are case sensitive. The MLED-1 needs a 2.4 GHz network. When it can't connect, the hotspot comes back, so you can try again. |
 | `http://4.3.2.1/` stopped working | That address only works while you're connected to the MLED-1's hotspot. On your Wi-Fi, use its IP address or hostname. See [find the IP address and hostname](find-ip-address-and-hostname.md). |
 | I changed my Wi-Fi and now it's gone | Unplug the MLED-1 and plug it back in. It can't reach the old network, so the hotspot opens. Join it and enter your new Wi-Fi details. |
-| I forgot the hotspot password I set | Hold the button for 5 to 10 seconds and let go. The hotspot opens with no password until the MLED-1 next restarts. See [use the MLED-1 without Wi-Fi](../setup/use-without-wifi.md#put-a-password-on-the-hotspot). |
+| I forgot the hotspot password I set | Hold the button for 5 to 10 seconds and let go. Until the MLED-1 restarts, the hotspot opens as **Apollo MLED-1 Hotspot** with no password, even if you renamed it. Set a new password, and type your own **AP SSID** back in if you changed it, before you click **Save & Connect**. See [use the MLED-1 without Wi-Fi](../setup/use-without-wifi.md#put-a-password-on-the-hotspot). |
 
 ## Home Assistant
 
