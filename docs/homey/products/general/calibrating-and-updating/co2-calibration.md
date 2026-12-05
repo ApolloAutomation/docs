@@ -18,7 +18,7 @@ You'll take your sensor outside into fresh air and calibrate it from its setting
 
 ![AIR-1 Shown Outdoors for CO2 Calibration Portrait Image](/assets/air-1-co2-calibration-portrait-image-1.jpg "AIR-1 Shown Outdoors for CO2 Calibration")
 
-1\. Bring your sensor outside and plug it in. You might need a USB battery bank if you live in an apartment or otherwise cannot get power outside of your building.
+1\. Bring your sensor outside and plug it in. You might need a USB battery bank if you live in an apartment or otherwise cannot get power outside of your building. Leave it for at least 5 minutes so the readings settle.
 
 2\. Open your Homey app or desktop browser and navigate to the Homey Dashboard.
 
@@ -26,11 +26,15 @@ You'll take your sensor outside into fresh air and calibrate it from its setting
 
 ![Homey Favorite Devices menu for the Apollo AIR-1 with Settings highlighted](/assets/co2-calibration-homey-pic-1.png)
 
+!!! warning "AIR-1 firmware 26.11.11.1 and newer"
+
+    This firmware replaced **Calibrate SCD40 to 420ppm** with **Calibrate CO2**. The old action may still be listed under **Maintenance**, but it no longer works. Follow [Calibrate CO2 on newer AIR-1 firmware](#calibrate-co2-on-newer-air-1-firmware) instead of steps 4 and 5.
+
 4\. Scroll down until you see "Maintenance" and select it on mobile, then click on "Calibrate SCD40 to 420ppm" and you should see the CO<sub>2</sub> readings at 420 ppm or near it.
 
 ![Homey AIR-1 settings with Calibrate SCD40 to 420ppm under Maintenance highlighted](/assets/co2-calibration-homey-pic-2.png)
 
-It might take several attempts clicking the "Press" button for it to equalize correctly. If you don't see the SCD40 reporting 400-500 ppm then click the button again.
+It might take several attempts selecting **Calibrate SCD40 to 420ppm** for it to equalize correctly. If you don't see the SCD40 reporting 400 to 500 ppm, click the button again.
 
 5\. Now your CO<sub>2</sub> sensor should be calibrated! Be sure to set up some nice flows and check out the insights so you can monitor the CO<sub>2</sub> levels.
 
@@ -53,3 +57,14 @@ Note the steep decline in CO<sub>2</sub> ppm detected due to the door and window
     This could be improved by increasing air exchange to get below 1000 ppm for a safer environment.
 
 ![Bedroom CO2 graph rising and falling with the HVAC fan schedule, peaking near 1,500 ppm](/assets/plotly-co2-graph.png)
+
+## Calibrate CO2 on newer AIR-1 firmware
+
+AIR-1 firmware 26.11.11.1 and newer calibrates with **Calibrate CO2**. It only calibrates once the readings are steady, and it reports what happened in **CO2 Calibration Result**. Homey doesn't show that result, so you'll read it on the sensor's own web page.
+
+1. Bring your AIR-1 outside, plug it in, and leave it for at least 5 minutes. Keep **Prevent Sleep** on (the default), or the AIR-1 can't collect the readings it needs.
+2. Open the sensor's web page at `http://apollo-air-1-xxxxxx.local`, where `xxxxxx` is the last 6 characters of its MAC address. With the Apollo Automation app 2.4.5 or newer, the device's settings in Homey show the full address under **Device information**.
+3. Press **Calibrate CO2** on the web page. Recent versions of the Apollo Automation app also show it as a button on the device in Homey.
+4. Wait about 30 seconds, then check **CO2 Calibration Result** on the web page.
+
+It reads *Calibrated to 420 ppm (was 455 ppm)* when the calibration worked. Anything else says why it didn't: see [what each result means](../../../../../products/general/calibrating-and-updating/co2-calibration/#what-the-co2-calibration-result-means). If it says the reading is too far from 420 ppm, [ask on Discord](https://link.apolloautomation.com/discord) for help.

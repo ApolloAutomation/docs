@@ -20,15 +20,15 @@ This article will guide you through a simple calibration of your CO<sub>2</sub> 
 
 *Shown with an AIR-1; set your MSR-2 outdoors the same way.*
 
-2\. Go to your Home Assistant dashboard and hit the letter "e". It will pop up with an entity filter then type in "Calibrate CO<sub>2</sub>" and select the correct device.
+2\. Go to your Home Assistant dashboard and hit the `e` key. In the entity search that pops up, type `Calibrate SCD40` and select **Calibrate SCD40 To 420ppm** under your MSR-2. If you have several Apollo devices, add your MSR-2's name to the search to narrow the list.
 
 !!! tip "Hint"
 
-    If you cannot get this menu to pop-up, click somewhere on the <a href="https://www.home-assistant.io/" target="_blank" rel="noreferrer nofollow noopener">Home Assistant</a> dashboard then press your "e" key.
+    If you cannot get this menu to pop-up, click somewhere on the <a href="https://www.home-assistant.io/" target="_blank" rel="noreferrer nofollow noopener">Home Assistant</a> dashboard then press your `e` key.
 
 ![Home Assistant entity search with the Calibrate SCD40 To 420ppm button circled in red](/assets/co2-calibration-quick-pic-1.png)
 
-*Shown for an AIR-1; your MSR-2 lists the same Calibrate SCD40 To 420ppm button.*
+*Shown for an AIR-1 with an older search term; your MSR-2 lists the same Calibrate SCD40 To 420ppm button.*
 
 3\. Click on the button that says "PRESS" and then you are done.
 
