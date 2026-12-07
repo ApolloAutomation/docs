@@ -34,11 +34,11 @@ No **Setup required** on your CAST PRO-1? It's already set up, so go on to the n
 
 ## Play it in Music Assistant
 
-!!! warning "Your CAST PRO-1 plays through Optical while its Analog In streams"
+!!! note "Firmware 26.12.5.4 or newer plays Analog In on either output"
 
-    While its Analog In streams, your CAST PRO-1 plays through its optical output, even with **Audio Output** set to **Analog**. That's because Analog In and the analog output share one audio connection inside the device. It goes back to Analog when the stream stops, and this applies to anything else it plays in the meantime.
+    With firmware 26.12.5.4 or newer, your CAST PRO-1 plays its own Analog In through whichever **Audio Output** you picked, **Analog** or **Optical**. That firmware is on the **Beta** channel for now. See [Switch to Beta Firmware](../../general/setup/switch-to-beta-branch.md).
 
-    Speakers on the analog output? Play the source on another player, or connect this CAST PRO-1 to your receiver or soundbar with an optical cable.
+    On older firmware, your CAST PRO-1 plays through its optical output while its Analog In streams, even with **Audio Output** set to **Analog**. With speakers on the analog output, play the source on another player, or connect this CAST PRO-1 to your receiver or soundbar with an optical cable.
 
 1\. Open **Music Assistant** from the Home Assistant sidebar and select the player to hear it on: your CAST PRO-1, or any other player in another room.
 
@@ -80,7 +80,7 @@ Changing it restarts your CAST PRO-1, which stops anything playing on it.
 
 **No sound from the speakers on your CAST PRO-1**
 
-- While its Analog In streams, the CAST PRO-1 only plays through its optical output. See [Play it in Music Assistant](#play-it-in-music-assistant).
+- On firmware older than 26.12.5.4, the CAST PRO-1 only plays through its optical output while its Analog In streams. Update the firmware to play it through the analog output. See [Play it in Music Assistant](#play-it-in-music-assistant).
 
 **Choppy audio**
 
