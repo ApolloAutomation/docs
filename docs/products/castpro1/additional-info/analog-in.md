@@ -51,11 +51,46 @@ No **Setup required** on your CAST PRO-1? It's already set up, so go on to the n
 
 <!-- TODO image: /assets/cast-pro-1-sendspin-source.webp | alt: Music Assistant Browse page showing the Sendspin Source for the CAST PRO-1 -->
 
-Your source now plays until you stop it in Music Assistant. It plays on one player at a time, so picking it on another player moves it there. The jack can't tell when your source starts or stops, so start and stop it from Music Assistant each time. On your CAST PRO-1's own player, it's also in the **Select source** menu. No **Sendspin Source** in **Browse**? See [Troubleshooting](#troubleshooting).
+Your source now plays until you stop it in Music Assistant. It plays on one player at a time, so picking it on another player moves it there. Start and stop it from Music Assistant each time, or have it [start on its own](#start-it-automatically). On your CAST PRO-1's own player, it's also in the **Select source** menu. No **Sendspin Source** in **Browse**? See [Troubleshooting](#troubleshooting).
 
 !!! tip "See a Line In switch?"
 
     That's firmware 26.11.3.2. Update from the **Firmware Update** entity, since 26.11.3.3 removes the switch. Until then, leave it off.
+
+## Start it automatically
+
+With **Line In Signal Detection** on, your CAST PRO-1 listens to its Analog In and tells Music Assistant when your source starts and stops. Drop the needle or turn on the TV, and it plays on its own.
+
+!!! note "Firmware 26.12.5.4 or newer"
+
+    **Line In Signal Detection** needs firmware 26.12.5.4 or newer. That firmware is on the **Beta** channel for now. See [Switch to Beta Firmware](../../general/setup/switch-to-beta-branch.md).
+
+1\. Open your CAST PRO-1's device page in Home Assistant.
+
+2\. Under **Configuration**, turn on **Line In Signal Detection**. It's off by default.
+
+3\. Start your source. Within a few seconds, Music Assistant plays it on your CAST PRO-1. About a minute after the sound ends, Music Assistant stops it.
+
+[![Open your Home Assistant instance and show an integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=esphome)
+
+To hear it on a different player, go to **Settings → Players** in Music Assistant, open your CAST PRO-1's settings, and change **Automatically play line-in on**.
+
+A few things to know:
+
+- Your CAST PRO-1 listens only while nothing else is playing on it, so a source that starts during music won't interrupt it.
+- A source that was already playing won't start by itself. Pause it for a few seconds, then start it again.
+- When your source ends, Music Assistant stops it. It doesn't go back to what was playing before.
+- With **Line In Signal Detection** on, Music Assistant also stops Analog In you started yourself, about a minute after the sound ends.
+
+### Adjust the signal threshold
+
+If a quiet source isn't picked up, or hum starts Analog In with nothing playing, adjust how loud a signal has to be:
+
+1\. On your CAST PRO-1's device page, enable the **Line In Level** and **Line In Signal Threshold** entities. Both are disabled by default.
+
+2\. With your source connected but not playing, note the **Line In Level** reading.
+
+3\. Set **Line In Signal Threshold** about 10 dB above that reading. The default is -50 dBFS.
 
 ## Choose the streaming quality
 
@@ -81,6 +116,13 @@ Changing it restarts your CAST PRO-1, which stops anything playing on it.
 **No sound from the speakers on your CAST PRO-1**
 
 - On firmware older than 26.12.5.4, the CAST PRO-1 only plays through its optical output while its Analog In streams. Update the firmware to play it through the analog output. See [Play it in Music Assistant](#play-it-in-music-assistant).
+
+**Analog In doesn't start on its own**
+
+- Check your CAST PRO-1 is on firmware 26.12.5.4 or newer, and **Line In Signal Detection** is on.
+- Stop anything else playing on your CAST PRO-1. It only listens while idle.
+- In Music Assistant, check **Automatically play line-in on** in your CAST PRO-1's player settings.
+- For a quiet source, lower the threshold. See [Adjust the signal threshold](#adjust-the-signal-threshold).
 
 **Choppy audio**
 
