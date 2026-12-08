@@ -32,6 +32,8 @@ Once added to Home Assistant you can configure different settings for your CAST 
     | **Firmware Update** | n/a | Checks for and installs a firmware update from the selected channel, straight from Home Assistant. See [Updating Firmware](https://wiki.apolloautomation.com/products/general/calibrating-and-updating/updating-firmware/) for the full walkthrough. |
     | **Audio Output** | Analog | Which output the **Analog/Optical Out** jack uses: **Analog** for a 3.5mm audio cable, or **Optical** for a mini-TOSLINK optical cable. On firmware older than 26.12.5.4, it plays through Optical while the **Analog In (Line In)** source streams. |
     | **Line In Streaming** | Compressed (best for WiFi) | How the CAST PRO-1 sends the **Analog In (Line In)** source over your network. **Compressed (best for WiFi)** suits a weaker Wi-Fi connection, **Lossless (Ethernet or strong WiFi)** suits Ethernet or a strong Wi-Fi signal. Changing it restarts the device. See [Play a source through Analog In (Line In)](../additional-info/analog-in.md#choose-the-streaming-quality). |
+    | **Line In Signal Detection** | Off | Turn on to start the **Analog In (Line In)** source automatically when your source starts playing, and stop it after the sound ends. Firmware 26.12.5.4 or newer. See [Start it automatically](../additional-info/analog-in.md#start-it-automatically). |
+    | **Line In Signal Threshold** | -50 dBFS | How loud Analog In has to be to count as a signal, from -80 to -20 dBFS. Disabled by default. Firmware 26.12.5.4 or newer. See [Adjust the signal threshold](../additional-info/analog-in.md#adjust-the-signal-threshold). |
     | **Announcement Ducking** | -40 dB | How far music drops while an announcement plays, from -80 to 0 dB. 0 turns ducking off. Firmware 26.11.3.3 or newer. See [TTS and Announcements](../examples/tts-announcements.md#what-happens-during-an-announcement). |
     | **Announcement LED Brightness** | 100% | How bright the onboard LEDs glow during an announcement. 0% keeps them off. Firmware 26.11.3.3 or newer. |
     | **Bluetooth Proxy** | Off | Lets the CAST PRO-1 act as a Bluetooth proxy for Home Assistant, extending Bluetooth range to nearby devices. |
@@ -57,6 +59,8 @@ Once added to Home Assistant you can configure different settings for your CAST 
     | Entity | What it shows |
     |--------|---------------|
     | **LED Strip Test** | Runs a color test on an [LED strip](../examples/led-strip.md): red, green, blue and white, then a rainbow. Disabled by default. |
+    | **Line In Signal** | Whether **Line In Signal Detection** hears a signal on Analog In. Reads **Unknown** while the CAST PRO-1 isn't listening. Disabled by default. Firmware 26.12.5.4 or newer. |
+    | **Line In Level** | Average level on Analog In while the CAST PRO-1 listens, in dBFS. Use it to set **Line In Signal Threshold**. Disabled by default. Firmware 26.12.5.4 or newer. |
     | **WizMote Status** | Whether a WizMote is paired. Shows "No WizMote paired", "Discovery mode active", or "Paired:" with the remote's MAC address. |
     | **Apollo Firmware Version** | The Apollo firmware build installed on the device (for example, `26.7.12.1`). |
     | **ESPHome Version** | The ESPHome version the firmware was compiled with, and its config hash. |
