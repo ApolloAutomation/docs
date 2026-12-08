@@ -86,11 +86,13 @@ A few things to know:
 
 If a quiet source isn't picked up, or hum starts Analog In with nothing playing, adjust how loud a signal has to be:
 
-1\. On your CAST PRO-1's device page, enable the **Line In Level** and **Line In Signal Threshold** entities. Both are disabled by default.
+1\. On your CAST PRO-1's device page, under **Configuration** and **Diagnostic**, select **+N entities not shown** and turn on **Line In Signal Threshold** and **Line In Level**. Home Assistant adds them after about 30 seconds.
 
-2\. With your source connected but not playing, note the **Line In Level** reading.
+2\. Check **Line In Signal Detection** is on and nothing is playing on your CAST PRO-1, so it's listening.
 
-3\. Set **Line In Signal Threshold** about 10 dB above that reading. The default is -50 dBFS.
+3\. Note the **Line In Level** reading with your source connected but not playing, then again with it playing.
+
+4\. Set **Line In Signal Threshold** between the two readings, about 10 dB above the quiet one if there's room. The default is -50 dBFS.
 
 ## Choose the streaming quality
 
