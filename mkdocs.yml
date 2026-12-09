@@ -498,6 +498,7 @@ nav:
             - General Tips: products/m1/setup/m1-general-tips.md
             - Use Without Wi-Fi: products/m1/setup/use-without-wifi.md
             - Wall Mounting your Panels: products/m1/setup/m1-wall-mounting.md
+            - Pinout: products/m1/setup/m1-pinout.md
           - Addons:
             - Microphone: products/m1/addons/adding-microphone-to-m-1.md
             - WizMote Remote: products/m1/addons/wizmote-remote.md
@@ -883,6 +884,7 @@ nav:
           - Additional Info:
             - General Tips: homey/products/m1/setup/m1-general-tips.md
             - Use Without Wi-Fi: homey/products/m1/setup/use-without-wifi.md
+            - Pinout: homey/products/m1/setup/m1-pinout.md
           - Addons:
             - Microphone: homey/products/m1/addons/adding-microphone-to-m-1.md
             - WizMote Remote: homey/products/m1/addons/wizmote-remote.md
