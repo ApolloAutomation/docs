@@ -8,7 +8,7 @@ Every panel serves its own web page. Open it in a browser on any phone or comput
 
 The page's heading says **Apollo Automation Pulse**, with an **AP** mark, and the browser tab says **Apollo Pulse** and the panel's six characters, like `Apollo Pulse 2f6a70`, so you can tell two panels' tabs apart. Under the heading, in small type, is the panel's name, like `Apollo Automation Pulse 2f6a70`.
 
-![The device page on a computer](/assets/m1-pulse-page-home-desktop.png)
+![The device page on a computer](/assets/m1-pulse-page-home-desktop.webp){ .wide-media }
 
 *The device page on a computer. Team logos are left out here.*
 
@@ -328,7 +328,7 @@ When an update is out, or one [didn't take](../updates/#an-update-that-didnt-tak
 
 When an update is out, a bar at the top of the page says so too, with **Install** and **Later**, so you don't have to scroll to this card. **Later** hides it for that version in that browser. See [Installing an update](../updates/#installing-an-update).
 
-![An update ready at the top of the page](/assets/m1-pulse-page-update-bar.png)
+![An update ready at the top of the page](/assets/m1-pulse-page-update-bar.webp)
 
 *The update bar at the top of the page.*
 

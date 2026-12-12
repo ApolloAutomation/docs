@@ -101,7 +101,7 @@ If the panel joins but then says **Wi-Fi needs / sign-in / use home or / a hotsp
 
 *Wi-Fi needs a sign-in, 128x64.*
 
-**Why:** the panel's Wi-Fi only works on 2.4 GHz. A guest network can let the panel join but keep your phone from reaching it afterwards. A network with a sign-in page lets the panel join, then holds back everything else until someone signs in on that page.
+**Why:** the panel's Wi-Fi only works on 2.4 GHz. A guest network can let the panel join but keep your phone from reaching it afterward. A network with a sign-in page lets the panel join, then holds back everything else until someone signs in on that page.
 
 ## The panel says Wi-Fi lost
 
@@ -198,7 +198,7 @@ A [USB install](../../get-started/install/) erases everything too.
 
 ## The panel won't start
 
-If it stays dark or keeps restarting, check that it's on the power supply that came with it. If that doesn't help, reinstall the firmware over USB from Chrome or Edge on a computer. That erases its settings, so set it up again afterwards. See [Install Apollo Automation Pulse on your M-1](../../get-started/install/). If the reinstall won't start, see [The installer can't find the controller](#the-installer-cant-find-the-controller).
+If it stays dark or keeps restarting, check that it's on the power supply that came with it. If that doesn't help, reinstall the firmware over USB from Chrome or Edge on a computer. That erases its settings, so set it up again afterward. See [Install Apollo Automation Pulse on your M-1](../../get-started/install/). If the reinstall won't start, see [The installer can't find the controller](#the-installer-cant-find-the-controller).
 
 **Why:** a USB install replaces everything on the controller, so it brings back a panel that can't start the firmware it has.
 

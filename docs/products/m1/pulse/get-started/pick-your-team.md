@@ -6,13 +6,17 @@ description: "Choose the team your panel follows on the panel's device page or f
 
 Pick your team on the panel's device page. Home Assistant can change the same setting.
 
+!!! note "Before you start"
+
+    Your panel runs Apollo Automation Pulse and is on your Wi-Fi. See [Install Apollo Automation Pulse on your M-1](../install/) and [Connect your panel to Wi-Fi](../connect-to-wifi/).
+
 ## From the device page
 
 1. Open the device page on any phone or computer on the same Wi-Fi. On a phone, point the camera at the QR code the panel shows when it starts. It opens the page by IP address, so there's nothing to type. Or type the IP address the panel shows into a browser, like `192.168.1.50`. The panel's name works too, like `http://gameday-2f6a70.local` (with your panel's own six characters), on phones and computers that can open `.local` addresses.
 2. Tap **Change team**.
 3. Pick a league tab and tap a logo, or type in **Search teams** to find a team in any league.
 
-![The device page on a computer](/assets/m1-pulse-page-home-desktop.png)
+![The device page on a computer](/assets/m1-pulse-page-home-desktop.webp){ .wide-media }
 
 *The device page on a computer, with Change team beside your team. Team logos are left out here.*
 

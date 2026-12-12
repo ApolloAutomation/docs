@@ -60,11 +60,13 @@ Which row sits upside down is a choice on the device page, **How the rows are mo
 | **All upright** | Every panel stands the right way up. The controller's panel is top left and the second is top right, then a longer cable runs back across to the third, under the first. The fourth is under the second. |
 | **Top row upside down** | The top row is the one turned over. The controller's panel is top right and the second is top left, with the third under the second and the fourth under the first. |
 
+If the bottom half's left and right sides are swapped with **All upright**, or each bottom panel shows its own part upside down with **Bottom row upside down**, every panel stands upright but the third sits under the second. That bottom row runs the other way, and no choice fixes it. Move the third panel under the first and the fourth under the second and keep **All upright**, or turn the bottom row upside down and pick **Bottom row upside down**. Seeing either one any other way? The bottom panels don't sit where the first table puts them for your choice, so move them there.
+
 Printed frames hold a row or a grid together as one flat piece. See [Wall mounting your M-1 panels](/products/m1/setup/m1-wall-mounting.md).
 
 ## Set the layout and the second area
 
-Once your panels are wired and powered, tell the panel what it's driving: open the **Setup** card on the device page and click the picture under **Matrix** that matches your panels. [Panel sizes and layouts](../../pulse/using/panel-sizes/) walks through it, along with what each layout shows, the second area beside the board, the splashes, and fixes for a picture that repeats or shows upside down. A [factory reset](../../pulse/using/buttons-and-resets/#factory-reset) puts the layout back to one 64x64 panel, so pick yours again afterward.
+Once your panels are wired and powered, tell the panel what it's driving: open the **Setup** card on the device page and click the picture under **Matrix** that matches your panels. [Panel sizes and layouts](../../pulse/using/panel-sizes/) walks through it, along with what each layout shows, the second area beside the board, the splashes, and fixes for a picture that repeats or shows upside down. A [factory reset](../../pulse/using/buttons-and-resets/#factory-reset) puts the layout back to one 64x64 panel, so pick yours again afterward. An M-1 installed with the 128x64 choice returns to 128x64 until its first update.
 
 !!! success "Next step: fill your new board"
 

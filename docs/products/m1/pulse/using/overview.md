@@ -6,7 +6,7 @@ description: "Everything the panel does once it's set up, and the three places y
 
 You control the panel from its **device page**, a web page the panel serves itself, with every setting, a live copy of the board, and the firmware updates; open it in any browser on your Wi-Fi. Home Assistant can change the team, the mode, and the rest of its entities. The **button on the controller** turns the panel on and off, shows its address, and resets it, and a **WizMote remote** handles power, brightness, and your first four favorite teams from across the room.
 
-![The device page on a computer](/assets/m1-pulse-page-home-desktop.png)
+![The device page on a computer](/assets/m1-pulse-page-home-desktop.webp){ .wide-media }
 
 *The device page, with the live board at the top. Team logos are left out here.*
 

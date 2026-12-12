@@ -4,7 +4,7 @@ description: "Put the panel on your Wi-Fi from the installer, from its own hotsp
 ---
 # Connect your panel to Wi-Fi (Apollo Automation Pulse)
 
-Once Apollo Automation Pulse is on the panel, it needs your Wi-Fi to get the scores. There are three ways to put it on, quickest first. You need your Wi-Fi name and password, and a phone or computer with a web browser. It takes a few minutes.
+Once Apollo Automation Pulse is on the panel, it needs your Wi-Fi to get the scores. There are three ways to put it on. Try them in this order. You need your Wi-Fi name and password, and a phone or computer with a web browser. It takes a few minutes.
 
 !!! note "Still seeing WLED?"
 

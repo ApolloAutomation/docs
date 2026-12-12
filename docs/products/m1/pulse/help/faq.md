@@ -10,11 +10,11 @@ Yes. Installing Apollo Automation Pulse on an Apollo M-1 replaces WLED and erase
 
 ## Can I go back to WLED?
 
-Yes, any time, from the same Apollo installer over USB. Going back erases Apollo Automation Pulse and its settings, and you can switch to Apollo Pulse again the same way later. See [Going back to WLED](../../get-started/back-to-wled/).
+Yes, any time, from the same Apollo installer over USB. Going back erases Apollo Automation Pulse and its settings, and you can switch to Apollo Automation Pulse again the same way later. See [Going back to WLED](../../get-started/back-to-wled/).
 
 ## What does a USB install erase?
 
-Everything on the controller: the firmware that was on it and all of its settings, so you set the panel up again afterwards, with Wi-Fi, team, and settings. A normal update over Wi-Fi is different and keeps your team, favorites, Wi-Fi, and every other setting. See [Updates](../../using/updates/).
+Everything on the controller: the firmware that was on it and all of its settings, so you set the panel up again afterward, with Wi-Fi, team, and settings. A normal update over Wi-Fi is different and keeps your team, favorites, Wi-Fi, and every other setting. See [Updates](../../using/updates/).
 
 ## My team's season is over. What does the panel show?
 

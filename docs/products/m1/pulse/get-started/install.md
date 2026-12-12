@@ -6,17 +6,17 @@ description: "Step by step: install Apollo Automation Pulse on an Apollo M-1 tha
 
 A new Apollo M-1 comes with WLED on it. To turn it into Apollo Automation Pulse (formerly Game Day Scoreboard), you install the firmware once from a web browser on your computer, over a USB-C cable. It takes about five minutes and needs no other software. Installing replaces WLED, and you can [go back to WLED](../back-to-wled/) any time. After this one install, the panel updates itself over Wi-Fi. Come back to this page too if the panel won't start, or if you want to start over with a clean install.
 
-## Before you start
+!!! note "Before you start"
 
-- **An Apollo M-1 with a Rev6 controller.** The revision is printed on the back of the controller. A Rev4 controller can't run Apollo Automation Pulse. See [Which controller do I have?](#which-controller-do-i-have)
-- **The controller on the panel.** If your controller came separately, gently press it onto the back of the panel first.
-- **A USB-C cable that carries data.** Many cables only charge, and then the computer never sees the M-1. A cable you have used to move files is a safe pick.
-- **A Windows, Mac, Linux, or ChromeOS computer with Chrome or Edge.** A phone or tablet can't do the install, and neither can Safari or Firefox.
-- **Your Wi-Fi name and password.** The panel joins 2.4 GHz networks only. A router or mesh system with one name for both 2.4 and 5 GHz works.
+    - **An Apollo M-1 with a Rev6 controller.** The revision is printed on the back of the controller. A Rev4 controller can't run Apollo Automation Pulse. See [Which controller do I have?](#which-controller-do-i-have)
+    - **The controller on the panel.** If your controller came separately, gently press it onto the back of the panel first.
+    - **A USB-C cable that carries data.** Many cables only charge, and then the computer never sees the M-1. A cable you have used to move files is a safe pick.
+    - **A Windows, Mac, Linux, or ChromeOS computer with Chrome or Edge.** A phone or tablet can't do the install, and neither can Safari or Firefox.
+    - **Your Wi-Fi name and password.** The panel joins 2.4 GHz networks only. A router or mesh system with one name for both 2.4 and 5 GHz works.
 
 ## Install walkthrough
 
-<video src="/assets/m1-pulse-install-walkthrough.mp4" poster="/assets/m1-pulse-install-walkthrough-poster.png" controls muted playsinline preload="metadata" aria-label="The install, step by step: the installer's screens from picking the firmware to Visit Device, the panel starting up and joining Wi-Fi meanwhile, its device page code, and a team's next game"></video>
+<video src="/assets/m1-pulse-install-walkthrough.mp4" poster="/assets/m1-pulse-install-walkthrough-poster.jpg" controls muted playsinline preload="metadata" aria-label="The install, step by step: the installer's screens from picking the firmware to Visit Device, the panel starting up and joining Wi-Fi meanwhile, its device page code, and a team's next game"></video>
 
 *A one-minute walkthrough made from the installer's screens and the panel's own screen renders, with no sound.*
 
@@ -206,35 +206,35 @@ You can put WLED back any time from the same installer, over USB the same way. I
 
 ## Questions
 
-### Does this erase WLED and its settings?
+**Does this erase WLED and its settings?**
 
 Yes. Installing replaces WLED with Apollo Automation Pulse and erases WLED's presets and settings. See [What a USB install erases](../../help/faq/#what-does-a-usb-install-erase).
 
-### Can I go back to WLED?
+**Can I go back to WLED?**
 
 Yes, any time, from the same Apollo installer. See [Going back to WLED](../back-to-wled/).
 
-### Do I need Home Assistant?
+**Do I need Home Assistant?**
 
 No. The panel gets its scores by itself and has its own device page. Home Assistant is optional. See [Does it need Home Assistant?](../../help/faq/#does-it-need-home-assistant)
 
-### Which browsers work, and can I use a phone?
+**Which browsers work, and can I use a phone?**
 
 The install needs Chrome or Edge on a computer. A phone can't install it, but once it's installed, a phone is all you need to put the panel on Wi-Fi and pick your team. See [Connect your panel to Wi-Fi](../connect-to-wifi/).
 
-### How long does it take?
+**How long does it take?**
 
 About five minutes, and the install itself about two.
 
-### Do later updates need the cable?
+**Do later updates need the cable?**
 
 No. The panel updates itself over Wi-Fi from its device page, or on its own overnight if you turn that on. See [Updates](../../using/updates/).
 
-### Will updates keep my settings?
+**Will updates keep my settings?**
 
 Yes. An update over Wi-Fi keeps your team, favorites, Wi-Fi, and every other setting. Only an install over USB, like this one, starts fresh. See [Will it update itself?](../../help/faq/#will-it-update-itself)
 
-### What if I have a Rev4?
+**What if I have a Rev4?**
 
 A Rev4 controller can't run Apollo Automation Pulse. Keep WLED on it with **WLED-MM 14.5.1 (Rev4)** in the same installer. See [Which controller do I have?](#which-controller-do-i-have)
 
