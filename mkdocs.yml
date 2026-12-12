@@ -520,7 +520,7 @@ nav:
               - Media Proxy: products/m1/examples/media-proxy.md
               - SendSpin: products/m1/examples/sendspin.md
           - Apollo Automation Pulse:
-            - Set Up Apollo Automation Pulse (formerly Game Day): products/m1/setup/getting-started-m1-game-day.md
+            - Set Up Apollo Automation Pulse (formerly Game Day Scoreboard): products/m1/setup/getting-started-m1-game-day.md
             - Everyday Use: products/m1/setup/game-day-everyday-use.md
             - Bigger Boards: products/m1/setup/game-day-bigger-boards.md
             - Flash Lights When Your Team Scores: products/m1/examples/game-day-score-lights.md
