@@ -20,7 +20,7 @@ The three mode buttons under **Quick settings** pick what the panel follows. A c
 | --- | --- | --- |
 | **My team** | Follows one team: its next game, the live game, then the final for half an hour (ten minutes for baseball) before it looks up the next game. | Your one team, a golf tour, or a racing series. |
 | **Favorite teams** | Cycles through up to 16 teams from any league, 10 seconds each, and a favorite's game takes the panel shortly before kickoff. | A household with several teams. |
-| **Live games** | Follows a game in progress, picked at random from the leagues you choose, and moves on when it ends or after **Switch every**. | Game days when you want to see everything that's on. |
+| **Live games** | Follows a game in progress, picked at random from the leagues you choose, and moves on when it ends or after **Switch every**. | Busy sports days when you want to see everything that's on. |
 
 In **My team**, tap **Change team** to pick the team. A golf tour or a racing series can only be followed here, not as a favorite or a Live games league.
 
@@ -125,7 +125,7 @@ The **Idle display**, in the **Quick settings** card, picks what the panel shows
 | **Next game** | Each mode's own board: your team's next game, your favorites in turn, or recent scores. A new panel starts here. |
 | **Clock** | The time in your team's colors, with its next game on a wide panel. |
 | **Scores** | Recent final scores and the games still to come today, for your team's and your favorites' leagues. |
-| **My team today** | On game day, the matchup with a countdown to the start, then the final until midnight. Other days, the clock. |
+| **My team today** | On days your team plays, the matchup with a countdown to the start, then the final until midnight. Other days, the clock. |
 | **Off or dim** | The panel goes dark, or down to the **Dim to** level you set, from 0 (off) to 255. **Panel on** stays on. |
 
 A splash finishes before the idle display takes over, so a win's splash always shows whole. A big play in another game still lights the panel for its stay, even with **Off or dim**. To keep the panel dark while games you don't follow are on, turn off **Switch to big plays in other games**.
