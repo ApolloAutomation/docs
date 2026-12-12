@@ -1,6 +1,6 @@
 ---
 title: Flash your lights when your team scores
-description: Make your room celebrate with the Game Day Scoreboard on your M-1 by flashing your lights every time your team scores.
+description: Make your room celebrate with Apollo Automation Pulse on your M-1 by flashing your lights every time your team scores.
 ---
 # Flash your lights when your team scores
 
@@ -14,7 +14,7 @@ In football, baseball, hockey, and soccer, your Apollo M-1 already throws a spla
 
 !!! note "Before you start"
 
-    - Your M-1 runs Game Day Scoreboard and follows your team, in **My team** or **Favorite teams**. See [Getting started (Game Day Scoreboard)](/products/m1/setup/getting-started-m1-game-day.md).
+    - Your M-1 runs Apollo Automation Pulse and follows your team, in **My team** or **Favorite teams**. See [Getting started (Apollo Automation Pulse)](/products/m1/setup/getting-started-m1-game-day.md).
     - The scoreboard is added to Home Assistant through the ESPHome integration.
     - A light in Home Assistant that you want to flash.
 
@@ -47,7 +47,7 @@ The automation watches one entity on your scoreboard. Copy its ID now so you can
     [![Open your Home Assistant instance and show an integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=esphome)
 
 2. Open your scoreboard's device and click **Game Status**.
-3. Click the gear icon and copy the **Entity ID**. It ends with `_game_status`.
+3. Click the gear icon and copy the **Entity ID**. It ends with `_game_status`, like `sensor.apollo_automation_pulse_2f6a70_game_status`. A panel added to Home Assistant before the name changed keeps its old entity ID, like `sensor.game_day_scoreboard_2f6a70_game_status`.
 
 ## Create the automation
 
@@ -59,15 +59,15 @@ This is where your lights join the celebration. You paste a ready-made automatio
 
 2. Open the three-dot menu in the top right and choose **Edit in YAML**.
 3. Paste the automation below over what's there.
-4. Replace `sensor.game_day_scoreboard_2f6a70_game_status` with your Game Status entity ID, and `light.living_room` with the light you want to flash.
+4. Replace `sensor.apollo_automation_pulse_2f6a70_game_status` with your Game Status entity ID, and `light.living_room` with the light you want to flash.
 5. Click **Save** and give the automation a name.
 
 ```yaml title="Flash the lights when my team scores"
 alias: Flash the lights when my team scores
-description: Flashes a light when the team the Game Day Scoreboard follows scores.
+description: Flashes a light when the team the scoreboard follows scores.
 triggers:
   - trigger: state
-    entity_id: sensor.game_day_scoreboard_2f6a70_game_status
+    entity_id: sensor.apollo_automation_pulse_2f6a70_game_status
     # Only state changes, not attribute changes
     to: ~
 conditions:

@@ -1,15 +1,15 @@
 ---
-title: Bigger boards (Game Day Scoreboard)
-description: Run Game Day Scoreboard across two, three, or four M-1 panels in a row or two rows of two, with the right wiring choice, power, and a second area beside the board.
+title: Bigger boards (Apollo Automation Pulse)
+description: Run Apollo Automation Pulse across two, three, or four M-1 panels in a row or two rows of two, with the right wiring choice, power, and a second area beside the board.
 ---
-# Bigger boards (Game Day Scoreboard)
+# Bigger boards (Apollo Automation Pulse)
 
-One Apollo M-1 controller drives up to four 64x64 panels, and Game Day Scoreboard uses every one of them. Two panels side by side give you the wide board, with big scores, the records, and the timeout pips. Three or four in a row stretch it across the wall, and two rows of two put the board on top with a clock, today's scores, or a second game underneath. It's the same firmware for every arrangement: the layout is a setting on the device page, so you can grow your board later without reflashing.
+One Apollo M-1 controller drives up to four 64x64 panels, and Apollo Automation Pulse uses every one of them. Two panels side by side give you the wide board, with big scores, the records, and the timeout pips. Three or four in a row stretch it across the wall, and two rows of two put the board on top with a clock, today's scores, or a second game underneath. It's the same firmware for every arrangement: the layout is a setting on the device page, so you can grow your board later without reflashing.
 
 !!! note "Before you start"
 
-    - Your M-1 runs Game Day Scoreboard and is on your Wi-Fi. See [Getting started (Game Day Scoreboard)](/products/m1/setup/getting-started-m1-game-day.md).
-    - The settings in [Everyday use (Game Day Scoreboard)](/products/m1/setup/game-day-everyday-use.md) work the same on every size of board, so start there if you haven't.
+    - Your M-1 runs Apollo Automation Pulse and is on your Wi-Fi. See [Getting started (Apollo Automation Pulse)](/products/m1/setup/getting-started-m1-game-day.md).
+    - The settings in [Everyday use (Apollo Automation Pulse)](/products/m1/setup/game-day-everyday-use.md) work the same on every size of board, so start there if you haven't.
     - Up to three more M-1 panels, a ribbon data cable and a Matrix Power Module for each extra panel, and a USB-C power supply for every panel. [Multiple Panels](/products/m1/setup/m1-multiple-panels.md) lists the parts.
     - Three or four panels? Set up Wi-Fi through the panel's hotspot. See [Bluetooth setup is off on bigger boards](#bluetooth-setup-is-off-on-bigger-boards).
 
@@ -36,7 +36,7 @@ A new install starts at about half brightness, 128 of 255. Raise it with **Brigh
 
 ## Chain and arrange the panels
 
-The wiring is the same whichever firmware you run, so the [Multiple Panels](/products/m1/setup/m1-multiple-panels.md) page has the step-by-step photos for each arrangement. Follow its **Hardware setup** section, then come back here: its **Software setup** and **Segment setup** sections are for WLED, and Game Day Scoreboard doesn't need them. The **WLED only** warning at the top of its **2x2 Grid** tab compares WLED with WLED-MM: Game Day Scoreboard drives two rows of two with that same wiring.
+The wiring is the same whichever firmware you run, so the [Multiple Panels](/products/m1/setup/m1-multiple-panels.md) page has the step-by-step photos for each arrangement. Follow its **Hardware setup** section, then come back here: its **Software setup** and **Segment setup** sections are for WLED, and Apollo Automation Pulse doesn't need them. The **WLED only** warning at the top of its **2x2 Grid** tab compares WLED with WLED-MM: Apollo Automation Pulse drives two rows of two with that same wiring.
 
 ### Panels in a row
 
@@ -56,7 +56,7 @@ Printed frames hold a row or a grid together as one flat piece. See [Wall mounti
 
 ## Set the layout on the device page
 
-The Game Day installer only offers one or two panels, so for three or four, [flash the firmware](/products/m1/setup/getting-started-m1-game-day.md#flash-game-day-scoreboard) with the **One 64x64 panel** picture. Once your panels are wired and powered, tell the scoreboard what it's driving. This is also how you switch layouts later, with your team and settings kept.
+[The install](/products/m1/setup/getting-started-m1-game-day.md#install-apollo-automation-pulse) sets the M-1 up for one 64x64 panel. Once your panels are wired and powered, tell the scoreboard what it's driving. This is also how you switch layouts later, with your team and settings kept.
 
 1. Open the device page and tap **Setup** to open the Setup card.
 2. Under **Matrix**, click the picture that matches your panels: **One 128x64 panel**, **Three wide**, **Four wide**, or **Two rows of two**.
@@ -66,7 +66,7 @@ The board now fills every panel. For two rows of two, one more choice appears un
 
 !!! tip "The picture repeats, or some panels stay dark?"
 
-    The layout doesn't match the number of panels you have. Pick the picture with as many panels as you wired. More fixes are in the [Game Day Scoreboard panel sizes guide](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/panel-sizes.md).
+    The layout doesn't match the number of panels you have. Pick the picture with as many panels as you wired. More fixes are in the [Apollo Automation Pulse panel sizes guide](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/panel-sizes/).
 
 ### How the rows are mounted
 
@@ -132,7 +132,7 @@ With three or four panels, the scoreboard keeps Bluetooth setup off to leave the
 
 ### A factory reset brings back the starting layout
 
-A [factory reset](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/buttons-and-resets.md) erases every setting, the layout included. An M-1 starts again as one 64x64 panel, or as 128x64 if you installed with the 128x64 picture and the panel hasn't taken an update since. Pick your layout again in the Setup card afterward.
+A [factory reset](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/buttons-and-resets/#factory-reset) erases every setting, the layout included. An M-1 starts again as one 64x64 panel, or as 128x64 if you installed with the 128x64 picture and the panel hasn't taken an update since. Pick your layout again in the Setup card afterward.
 
 !!! success "Next step: fill your new board"
 
@@ -142,5 +142,5 @@ A [factory reset](https://github.com/ApolloAutomation/gameday-scoreboard-main/tr
 
 ## Learn more
 
-- [Panel sizes and layouts](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/panel-sizes.md) in the Game Day Scoreboard docs covers what each layout shows, the second area, and splashes in detail.
-- [Panels and power](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/diy/panels.md) covers chaining and power from the firmware's side.
+- [Panel sizes and layouts](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/panel-sizes/) in the Apollo Automation Pulse docs covers what each layout shows, the second area, and splashes in detail.
+- [Panels and power](https://apolloautomation.github.io/gameday-scoreboard-main/docs/diy/panels/) covers chaining and power from the firmware's side.

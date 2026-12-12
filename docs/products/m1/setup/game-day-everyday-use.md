@@ -1,14 +1,14 @@
 ---
-title: Everyday use (Game Day Scoreboard)
-description: Choose what your Game Day Scoreboard follows, catch big plays, set the clock size, idle display, and night hours, and track ranks, favorite players, bets, and the ticker.
+title: Everyday use (Apollo Automation Pulse)
+description: Choose what your Apollo Automation Pulse scoreboard follows, catch big plays, set the clock size, idle display, and night hours, and track ranks, favorite players, bets, and the ticker.
 ---
-# Everyday use (Game Day Scoreboard)
+# Everyday use (Apollo Automation Pulse)
 
 Once your Apollo M-1 follows a team, the device page is where you decide how the scoreboard spends its day. Follow one team or a whole list, jump to big plays in other games, show a clock between games, dim the panel at night, and keep an eye on your favorite players and the bets you've placed. This guide walks through the settings you'll reach for most, named the way the device page shows them.
 
 !!! note "Before you start"
 
-    - Your M-1 runs Game Day Scoreboard and is on your Wi-Fi. See [Getting started (Game Day Scoreboard)](/products/m1/setup/getting-started-m1-game-day.md).
+    - Your M-1 runs Apollo Automation Pulse and is on your Wi-Fi. See [Getting started (Apollo Automation Pulse)](/products/m1/setup/getting-started-m1-game-day.md).
     - Open the device page: scan the QR code the panel shows when it starts, or open its address, like `gameday-2f6a70.local`. Hold the boot button for about 1.5 seconds to see the address again.
     - Most settings sit in cards that fold. Tap a card's name, like **Panel** or **Celebrations**, to open it.
 
@@ -20,7 +20,7 @@ The three mode buttons under **Quick settings** pick what the panel follows. A c
 | --- | --- | --- |
 | **My team** | Follows one team: its next game, the live game, then the final for half an hour (ten minutes for baseball) before it looks up the next game. | Your one team, a golf tour, or a racing series. |
 | **Favorite teams** | Cycles through up to 16 teams from any league, 10 seconds each, and a favorite's game takes the panel shortly before kickoff. | A household with several teams. |
-| **Live games** | Follows a game in progress, picked at random from the leagues you choose, and moves on when it ends or after **Switch every**. | Game days when you want to see everything that's on. |
+| **Live games** | Follows a game in progress, picked at random from the leagues you choose, and moves on when it ends or after **Switch every**. | Busy sports days when you want to see everything that's on. |
 
 In **My team**, tap **Change team** to pick the team. A golf tour or a racing series can only be followed here, not as a favorite or a Live games league.
 
@@ -125,7 +125,7 @@ The **Idle display**, in the **Quick settings** card, picks what the panel shows
 | **Next game** | Each mode's own board: your team's next game, your favorites in turn, or recent scores. A new panel starts here. |
 | **Clock** | The time in your team's colors, with its next game on a wide panel. |
 | **Scores** | Recent final scores and the games still to come today, for your team's and your favorites' leagues. |
-| **My team today** | On game day, the matchup with a countdown to the start, then the final until midnight. Other days, the clock. |
+| **My team today** | On days your team plays, the matchup with a countdown to the start, then the final until midnight. Other days, the clock. |
 | **Off or dim** | The panel goes dark, or down to the **Dim to** level you set, from 0 (off) to 255. **Panel on** stays on. |
 
 A splash finishes before the idle display takes over, so a win's splash always shows whole. A big play in another game still lights the panel for its stay, even with **Off or dim**. To keep the panel dark while games you don't follow are on, turn off **Switch to big plays in other games**.
@@ -201,12 +201,12 @@ The ticker also tells you when something needs attention. **no update for** and 
 
 ## Learn more
 
-The Game Day Scoreboard docs go deeper on each topic:
+The Apollo Automation Pulse docs go deeper on each topic:
 
-- [Modes](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/modes.md), including big plays in other games and the idle display
-- [Favorite teams](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/favorites.md)
-- [The device page](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/device-page.md), with every setting
-- [Brightness, panel on and off, and the clock](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/brightness-and-clock.md)
-- [The ticker](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/ticker.md), with ranks and standings
-- [Favorite players](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/favorite-players.md)
-- [Bets](https://github.com/ApolloAutomation/gameday-scoreboard-main/tree/main/docs/wiki/src/content/docs/using/bets.md)
+- [Modes](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/modes/), including big plays in other games and the idle display
+- [Favorite teams](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/favorites/)
+- [The device page](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/device-page/), with every setting
+- [Brightness, panel on and off, and the clock](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/brightness-and-clock/)
+- [The ticker](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/ticker/), with ranks and standings
+- [Favorite players](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/favorite-players/)
+- [Bets](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/bets/)
