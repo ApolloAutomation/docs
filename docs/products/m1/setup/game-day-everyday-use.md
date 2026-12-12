@@ -9,7 +9,7 @@ Once your Apollo M-1 follows a team, the device page is where you decide how the
 !!! note "Before you start"
 
     - Your M-1 runs Apollo Automation Pulse and is on your Wi-Fi. See [Getting started (Apollo Automation Pulse)](/products/m1/setup/getting-started-m1-game-day.md).
-    - Open the device page: scan the QR code the panel shows when it starts, or open its address, like `gameday-2f6a70.local`. Hold the boot button for about 1.5 seconds to see the address again.
+    - Open the device page: type the IP address the panel shows after it starts, like `192.168.1.50`, into a browser on the same Wi-Fi, or scan the code beside it. Hold the boot button for about 2 seconds to see the address again. Your router can change the address; reserving it in the router keeps it the same.
     - Most settings sit in cards that fold. Tap a card's name, like **Panel** or **Celebrations**, to open it.
 
 ## Choose what the panel follows
@@ -114,7 +114,7 @@ Reading the panel from across the room? Two settings in the **Panel** card make 
 - **Clock size**: **Normal** or **Large**. **Large** makes the game clock bigger during a game, like **5:21 3rd** or **Halftime**, and the time wherever the panel shows a clock: the off-season clock, the idle display's **Clock**, the **Clock** page, and the second area's **Clock and date**. It only grows where it fits without covering the logos, records, or scores.
 - **Text size**: **Normal** or **Large**. **Large** makes the ticker's letters half again as tall. A golf or racing leaderboard keeps the small letters.
 
-The same card holds **Ticker speed**, from 1 (slowest) to 10 (fastest), starting at 5, and **Showing**, which switches the panel between the **Scoreboard** and a plain **Clock** page.
+The same card holds **Ticker speed**, from 1 (slowest) to 10 (fastest), starting at 5, and **Showing**, which picks what the panel shows: the **Scoreboard**, a plain **Clock** page, or another display: **F1**, **Stocks & Crypto**, **Flight Tracker** or **Weather**.
 
 ## When nothing is on: the idle display
 

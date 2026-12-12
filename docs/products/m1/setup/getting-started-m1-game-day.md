@@ -18,7 +18,7 @@ This page gets you from WLED to your team on the board in about ten minutes. The
     - A Windows, Mac, Linux, or ChromeOS computer with Chrome or Edge. A phone or tablet can't do the install, and neither can Safari or Firefox.
     - A USB-C cable that carries data. Many cables only charge, and then the computer never sees the M-1.
     - Your Wi-Fi name and password. The panel joins 2.4 GHz networks only. A router or mesh system with one name for both 2.4 and 5 GHz works.
-    - A phone with a camera, to scan the panel's QR codes. There's no app to install.
+    - A phone, to join the panel's hotspot if you need it and scan its codes. There's no app to install.
 
 !!! warning "Installing replaces WLED"
 
@@ -44,7 +44,7 @@ You install the firmware once, from the Apollo installer in your browser, with n
 8. Under **Configure Wi-Fi**, pick your network, type its password, and click **Connect**.
 9. When the installer says **Device connected to the network!**, click **Visit Device**. The panel's own web page, the device page, opens in a new tab. Bookmark it.
 
-Meanwhile, the panel starts up, running from the computer, and shows **APOLLO PULSE** and **Starting**. Once it's on your Wi-Fi, it shows a QR code for the device page. When you're done, unplug the M-1 from the computer and plug it back into its own power supply. Your Wi-Fi and team stay.
+Meanwhile, the panel starts up, running from the computer, and shows **APOLLO PULSE** and **Starting**. Once it's on your Wi-Fi, it says **To control it, open** and its IP address, like `192.168.1.50`, with a code that opens the device page. When you're done, unplug the M-1 from the computer and plug it back into its own power supply. Your Wi-Fi and team stay.
 
 !!! tip "The installer can't find your M-1?"
 
@@ -54,21 +54,21 @@ Meanwhile, the panel starts up, running from the computer, and shows **APOLLO PU
 
 ## Connect to Wi-Fi from the panel's hotspot
 
-Skipped the installer's Wi-Fi step, or it never appeared? That's fine. Plug the M-1 back into its own power supply. A panel that isn't on Wi-Fi yet shows **SETUP** and starts its own Wi-Fi hotspot, named **Apollo Pulse** plus six letters and numbers, like **Apollo Pulse 2f6a70**.
+Skipped the installer's Wi-Fi step, or it never appeared? That's fine. Plug the M-1 back into its own power supply. A panel that isn't on Wi-Fi yet starts its own Wi-Fi hotspot and shows two steps: **1 Join Wi-Fi**, with the hotspot's name, **Apollo Pulse** plus six letters and numbers, like **Apollo Pulse 2f6a70**, and **2 Open 192.168.4.1**, with a small QR code.
 
-1. Point your phone's camera at the QR code on the panel and tap to join, or pick the **Apollo Pulse** network from your Wi-Fi list. On a single 64x64 panel, the QR code takes turns with the words, so wait for its turn.
-2. A setup page opens. If it doesn't, open `192.168.4.1` in your browser. If your phone says the network has no internet, choose to stay connected.
+1. On your phone, open the Wi-Fi list and join the **Apollo Pulse** network.
+2. A setup page usually opens by itself. If it doesn't, open `192.168.4.1` in your browser, or scan the code on the panel. If your phone says the network has no internet, choose to stay connected.
 3. Pick your Wi-Fi network, type its password, and tap **Save**.
 
-The panel says **JOINING** and your network's name, then shows a QR code for its device page. If it says **Can't join**, check the password, scan the QR code again, and give it the network once more. Use your main network, not a guest network: a guest network can let the panel join but keep your phone from reaching it. More help, including setup from Home Assistant over Bluetooth, is in [Connect your panel to Wi-Fi](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/setup/).
+The panel says **JOINING** and your network's name, then **To control it, open** and its IP address. If it says **Can't join**, check the password, join the **Apollo Pulse** hotspot again from your Wi-Fi list, and give it the network once more. Use your main network, not a guest network: a guest network can let the panel join but keep your phone from reaching it. More help, including setup from Home Assistant over Bluetooth, is in [Connect your panel to Wi-Fi](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/setup/).
 
 ## Pick your team
 
-1. Open the device page. With your phone on the same Wi-Fi, scan the QR code the panel shows after it joins. Or type the panel's address into a browser with `http://` in front, like `http://gameday-2f6a70.local`, with your panel's six characters. If your phone won't open a `.local` address, use the IP address the panel shows.
+1. Open the device page: with your phone on the same Wi-Fi, type the IP address the panel shows, like `http://192.168.1.50`, into a browser, or scan the code beside it. The panel shows it for 15 seconds after every restart, and until you pick a team on a new panel. The name `http://gameday-2f6a70.local` (your panel's own six characters) works too on most computers. Your router can change the address; reserving it in the router keeps it the same.
 2. Tap **Change team**.
 3. Pick a league tab and tap a logo, or type in **Search teams** to find a team in any league.
 
-The page says **Now following the** and the team's name, and the panel switches to them. Lost the address? Hold the boot button on the controller for about 1.5 seconds and let go. The panel shows its address and IP address for 20 seconds. See [Pick your team](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/pick-your-team/) for every league.
+The page says **Now following the** and the team's name, and the panel switches to them. Lost the address? Hold the boot button on the controller for about 2 seconds and let go. The panel shows its IP address and a code that opens the device page for 20 seconds. See [Pick your team](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/pick-your-team/) for every league.
 
 !!! tip "More than one 64x64 panel?"
 

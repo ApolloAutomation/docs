@@ -109,6 +109,8 @@ One or two panels have no second area. To pick what it shows, open the **Quick s
 | **A second team's game** | Another team's next game, its live game with its own celebrations, and its final. Tap **Pick a team** under **Second team** to choose it. It can be any team but your own, and not a golf tour or a racing series. It doesn't need to be a favorite. |
 | **Today's scores** | Recent final scores and the games still to come today, for your team's and your favorites' leagues. |
 | **Clock and date** | The time and the date, with your next games in its ticker. When the board already shows a clock, the second area shows the date instead of a second clock. |
+| **F1**, **Stocks & Crypto**, **Flight Tracker**, **Weather** | That display in the second area while the main board keeps the scoreboard. |
+| **Scoreboard** | Appears while the main board shows another display: puts the scoreboard in the second area. |
 | **Nothing: the board fills the row** | Three and four wide only: the board stretches across every panel. |
 
 A line under **Shows** says what the second area is doing now, like **Rotating 3 live games.** or **No other live games: showing the clock.** During night hours, **Today's scores** and the rotation give way to the clock, while a second team's live game still shows.
@@ -123,7 +125,7 @@ A few things work differently once the board spans more than two panels.
 
 ### Bluetooth setup is off on bigger boards
 
-With three or four panels, the scoreboard keeps Bluetooth setup off to leave the panels the memory they need. Set up Wi-Fi through the panel's hotspot instead: scan the QR code on its setup screen with your phone's camera. One or two panels work as before. The Setup card on the device page says so under the pictures.
+With three or four panels, the scoreboard keeps Bluetooth setup off to leave the panels the memory they need. Set up Wi-Fi through the panel's hotspot instead: join the **Apollo Pulse** network from your phone's Wi-Fi list, then pick your network on the page that opens, or at `192.168.4.1`. One or two panels work as before. The Setup card on the device page says so under the pictures.
 
 ### Splashes and the ticker
 
