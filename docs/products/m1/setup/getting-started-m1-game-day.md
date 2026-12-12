@@ -32,9 +32,9 @@ Your M-1 LED Matrix and M-1 controller ship separately to keep them safe in tran
 
 ## Install Apollo Automation Pulse
 
-You install the firmware once, from the Apollo installer in your browser, with nothing to install on your computer. After that, the panel updates itself over Wi-Fi.
+You install the firmware once, from the Apollo installer in your browser, with nothing to install on your computer. After that, the panel updates itself over Wi-Fi. The M-1's controller has one USB-C port, for both power and data.
 
-1. The M-1's controller has one USB-C port, for both power and data. Unplug it from its power supply and plug it into the computer with a USB-C cable that carries data, straight into the computer, not a hub, dock, or monitor. The computer powers the panel while you install.
+1. Unplug the M-1 from its power supply and plug it into the computer with a USB-C cable that carries data, straight into the computer, not a hub, dock, or monitor. The computer powers the panel while you install.
 2. Open the [Apollo M-1 installer](https://install.apolloautomation.com/#/m-1) in Chrome or Edge.
 3. Under **Choose your firmware**, click **Apollo Automation Pulse (formerly Game Day Scoreboard, Rev6 only)**. WLED is picked when the page opens, so check that Apollo Automation Pulse is the highlighted choice.
 4. Click **Connect & Install**. Pick the M-1 in the list of ports and click **Connect**.
