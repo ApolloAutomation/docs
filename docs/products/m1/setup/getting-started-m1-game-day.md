@@ -34,7 +34,7 @@ Your M-1 LED Matrix and M-1 controller ship separately to keep them safe in tran
 
 You install the firmware once, from the Apollo installer in your browser, with nothing to install on your computer. After that, the panel updates itself over Wi-Fi.
 
-1. Plug the USB-C cable into the M-1's controller, and the other end straight into the computer, not a hub, dock, or monitor.
+1. The M-1's controller has one USB-C port, for both power and data. Unplug it from its power supply and plug it into the computer with a USB-C cable that carries data, straight into the computer, not a hub, dock, or monitor. The computer powers the panel while you install.
 2. Open the [Apollo M-1 installer](https://install.apolloautomation.com/#/m-1) in Chrome or Edge.
 3. Under **Choose your firmware**, click **Apollo Automation Pulse (Rev6 only)**. WLED is picked when the page opens, so check that Apollo Automation Pulse is the highlighted choice.
 4. Click **Connect & Install**. Pick the M-1 in the list of ports and click **Connect**.
@@ -44,15 +44,15 @@ You install the firmware once, from the Apollo installer in your browser, with n
 8. Under **Configure Wi-Fi**, pick your network, type its password, and click **Connect**.
 9. When the installer says **Device connected to the network!**, click **Visit Device**. The panel's own web page, the device page, opens in a new tab. Bookmark it.
 
-While it starts, the panel shows **APOLLO PULSE** and **Starting**. Once it's on your Wi-Fi, it shows a QR code for the device page. When you're done, unplug the USB cable and power the M-1 from its own power supply as usual. Your Wi-Fi and team stay.
+Meanwhile, the panel starts up, running from the computer, and shows **APOLLO PULSE** and **Starting**. Once it's on your Wi-Fi, it shows a QR code for the device page. When you're done, unplug the M-1 from the computer and plug it back into its own power supply. Your Wi-Fi and team stay.
 
 !!! tip "The installer can't find your M-1?"
 
-    Try another USB-C cable, and a USB port on the computer itself. Close any other tab with an installer open. Still nothing? Unplug the USB cable and the M-1's power supply, press and hold the boot button (the left button), plug the USB-C cable back in while you hold it, then let go. Click **Connect & Install** again. See [M-1 Boot Mode](/products/m1/troubleshooting/m1-boot-mode.md). More fixes are in [Troubleshooting the install](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/install-firmware/#troubleshooting-the-install).
+    Try another USB-C cable, and a USB port on the computer itself. Close any other tab with an installer open. Still nothing? Unplug the USB-C cable, press and hold the boot button (the left button), plug the cable back in while you hold it, then let go. Click **Connect & Install** again. See [M-1 Boot Mode](/products/m1/troubleshooting/m1-boot-mode.md). More fixes are in [Troubleshooting the install](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/install-firmware/#troubleshooting-the-install).
 
 ## Connect to Wi-Fi from the panel's hotspot
 
-Skipped the installer's Wi-Fi step, or it never appeared? That's fine. Power the M-1 as usual. A panel that isn't on Wi-Fi yet shows **SETUP** and starts its own Wi-Fi hotspot, named **Apollo Pulse** plus six letters and numbers, like **Apollo Pulse 2f6a70**.
+Skipped the installer's Wi-Fi step, or it never appeared? That's fine. Plug the M-1 back into its own power supply. A panel that isn't on Wi-Fi yet shows **SETUP** and starts its own Wi-Fi hotspot, named **Apollo Pulse** plus six letters and numbers, like **Apollo Pulse 2f6a70**.
 
 1. Point your phone's camera at the QR code on the panel and tap to join, or pick the **Apollo Pulse** network from your Wi-Fi list. On a single 64x64 panel, the QR code takes turns with the words, so wait for its turn.
 2. A setup page opens. If it doesn't, open `192.168.4.1` in your browser. If your phone says the network has no internet, choose to stay connected.
