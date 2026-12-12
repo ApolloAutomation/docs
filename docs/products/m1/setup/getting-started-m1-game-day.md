@@ -1,8 +1,8 @@
 ---
-title: Getting started (Apollo Automation Pulse, formerly Game Day Scoreboard)
+title: Getting started (Apollo Automation Pulse)
 description: Install Apollo Automation Pulse on your M-1 from your browser, put the panel on your Wi-Fi, and pick the team it follows.
 ---
-# Getting started (Apollo Automation Pulse, formerly Game Day Scoreboard)
+# Getting started (Apollo Automation Pulse)
 
 !!! tip "Running WLED instead?"
 
@@ -82,7 +82,7 @@ The page says **Now following the** and the team's name, and the panel switches 
 
 ## Add it to Home Assistant
 
-Nothing about the scoreboard needs Home Assistant, but it's an ordinary ESPHome device. Home Assistant discovers it under **Settings → Devices & services** as **Apollo Automation Pulse** and its six characters, with no encryption key to enter. A panel that hasn't updated since the name changed still shows up as **Game Day Scoreboard**. See [Home Assistant](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/home-assistant/) for the entities and how to add it by its address.
+Nothing about the scoreboard needs Home Assistant, but it's an ordinary ESPHome device. Home Assistant discovers it under **Settings → Devices & services** as **Apollo Automation Pulse** and its six characters, with no encryption key to enter. A panel that hasn't updated since the name changed still shows up with its old name, like **Game Day Scoreboard 2f6a70**. See [Home Assistant](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/home-assistant/) for the entities and how to add it by its address.
 
 !!! success "Next step: celebrate scores with your lights"
 
