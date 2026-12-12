@@ -47,7 +47,7 @@ The automation watches one entity on your scoreboard. Copy its ID now so you can
     [![Open your Home Assistant instance and show an integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=esphome)
 
 2. Open your scoreboard's device and click **Game Status**.
-3. Click the gear icon and copy the **Entity ID**. It ends with `_game_status`, like `sensor.apollo_automation_pulse_2f6a70_game_status`. A panel added to Home Assistant under its old name, Game Day Scoreboard, keeps its old entity ID, like `sensor.game_day_scoreboard_2f6a70_game_status`.
+3. Click the gear icon and copy the **Entity ID**. It ends with `_game_status`, like `sensor.apollo_automation_pulse_2f6a70_game_status`. A panel added to Home Assistant before the name changed keeps its old entity ID, like `sensor.game_day_scoreboard_2f6a70_game_status`.
 
 ## Create the automation
 
