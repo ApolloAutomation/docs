@@ -39,6 +39,11 @@ article.md-typeset img {
   }
 }
 
+/* Side-by-side grid images fit their column. */
+article.md-typeset .grid figure img:not(.phone-media) {
+  max-width: 100%;
+}
+
 /* Responsive video embeds: scale to viewport, hold 16:9, cap at the
    intrinsic 560px on wide screens. Authors keep using the existing
    <div class="cms-embed"><iframe ...></iframe></div> markup. */

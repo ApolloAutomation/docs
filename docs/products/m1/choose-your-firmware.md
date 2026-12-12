@@ -43,4 +43,4 @@ On a Rev6 controller you can move to stock WLED over the air and keep your setti
 
 Apollo Automation Pulse is made for the M-1 and is installed from the [Apollo M-1 installer](https://install.apolloautomation.com/#/m-1).
 
-[Set Up Apollo Automation Pulse](/products/m1/setup/getting-started-m1-game-day.md){: .md-button }
+[Set Up Apollo Automation Pulse](/products/m1/pulse/get-started/overview.md){: .md-button }

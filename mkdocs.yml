@@ -133,6 +133,9 @@ plugins:
         'homey/products/msr2/calibrating-and-updating/zones-hlk.md': 'homey/products/msr2/setup/zones-hlk.md'
         # Apollo mmWave dashboard usage guide moved next to its setup guide
         'products/general/calibrating-and-updating/radar-tuning/apollo-mmwave-dashboard.md': 'products/general/setup/apollo-mmwave-dashboard.md'
+        # Apollo Automation Pulse guides moved to products/m1/pulse/
+        'products/m1/setup/getting-started-m1-game-day.md': 'products/m1/pulse/get-started/overview.md'
+        'products/m1/setup/game-day-everyday-use.md': 'products/m1/pulse/using/overview.md'
 
 extra:
   social:
@@ -520,10 +523,48 @@ nav:
               - Media Proxy: products/m1/examples/media-proxy.md
               - SendSpin: products/m1/examples/sendspin.md
           - Apollo Automation Pulse:
-            - Set Up Apollo Automation Pulse: products/m1/setup/getting-started-m1-game-day.md
-            - Everyday Use: products/m1/setup/game-day-everyday-use.md
-            - Bigger Boards: products/m1/setup/game-day-bigger-boards.md
-            - Flash Lights When Your Team Scores: products/m1/examples/game-day-score-lights.md
+            - Get Started:
+              - Overview: products/m1/pulse/get-started/overview.md
+              - Install on Your M-1: products/m1/pulse/get-started/install.md
+              - Connect to Wi-Fi: products/m1/pulse/get-started/connect-to-wifi.md
+              - Pick Your Team: products/m1/pulse/get-started/pick-your-team.md
+              - Going Back to WLED: products/m1/pulse/get-started/back-to-wled.md
+            - Using Your Panel:
+              - Overview: products/m1/pulse/using/overview.md
+              - The Device Page: products/m1/pulse/using/device-page.md
+              - My Team, Favorites, Live Games: products/m1/pulse/using/modes.md
+              - Favorite Teams: products/m1/pulse/using/favorites.md
+              - Favorite Players: products/m1/pulse/using/favorite-players.md
+              - Football: products/m1/pulse/using/football.md
+              - Baseball: products/m1/pulse/using/baseball.md
+              - Minor League Baseball: products/m1/pulse/using/minor-league-baseball.md
+              - Basketball: products/m1/pulse/using/basketball.md
+              - Hockey: products/m1/pulse/using/hockey.md
+              - AHL and ECHL Hockey: products/m1/pulse/using/minor-league-hockey.md
+              - Soccer: products/m1/pulse/using/soccer.md
+              - Golf: products/m1/pulse/using/golf.md
+              - Racing: products/m1/pulse/using/racing.md
+              - Formula 1: products/m1/pulse/using/f1.md
+              - The Ticker: products/m1/pulse/using/ticker.md
+              - Bets: products/m1/pulse/using/bets.md
+              - Stocks & Crypto: products/m1/pulse/using/markets.md
+              - Flight Tracker: products/m1/pulse/using/flights.md
+              - Weather: products/m1/pulse/using/weather.md
+              - Panel Sizes and Layouts: products/m1/pulse/using/panel-sizes.md
+              - Wire Bigger Boards: products/m1/setup/game-day-bigger-boards.md
+              - WizMote Remote: products/m1/pulse/using/remote.md
+              - Firmware Updates: products/m1/pulse/using/updates.md
+              - Boot Button and Resets: products/m1/pulse/using/buttons-and-resets.md
+              - Wi-Fi: products/m1/pulse/using/wifi.md
+              - Home Assistant: products/m1/pulse/using/home-assistant.md
+              - Flash Lights When Your Team Scores: products/m1/examples/game-day-score-lights.md
+              - Brightness and Clock: products/m1/pulse/using/brightness-and-clock.md
+            - Help:
+              - Overview: products/m1/pulse/help/overview.md
+              - Troubleshooting: products/m1/pulse/help/troubleshooting.md
+              - Panel Messages: products/m1/pulse/help/panel-messages.md
+              - FAQ: products/m1/pulse/help/faq.md
+              - Get Support: products/m1/pulse/help/support.md
           - Reviews: products/m1/m1-reviews.md
       - MLED-1 (LED Controller):
           - Introduction: products/mled1/introduction.md

@@ -14,7 +14,7 @@ In football, baseball, hockey, and soccer, your Apollo M-1 already throws a spla
 
 !!! note "Before you start"
 
-    - Your M-1 runs Apollo Automation Pulse and follows your team, in **My team** or **Favorite teams**. See [Getting started (Apollo Automation Pulse)](/products/m1/setup/getting-started-m1-game-day.md).
+    - Your M-1 runs Apollo Automation Pulse and follows your team, in **My team** or **Favorite teams**. See [Get started (Apollo Automation Pulse)](../../pulse/get-started/overview/).
     - The scoreboard is added to Home Assistant through the ESPHome integration.
     - A light in Home Assistant that you want to flash.
 
