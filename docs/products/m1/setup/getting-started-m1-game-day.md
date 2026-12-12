@@ -1,14 +1,14 @@
 ---
-title: Getting started (Apollo Automation Pulse)
+title: Getting started (Apollo Automation Pulse, formerly Game Day Scoreboard)
 description: Install Apollo Automation Pulse on your M-1 from your browser, put the panel on your Wi-Fi, and pick the team it follows.
 ---
-# Getting started (Apollo Automation Pulse)
+# Getting started (Apollo Automation Pulse, formerly Game Day Scoreboard)
 
 !!! tip "Running WLED instead?"
 
     M-1 units ship with WLED. If you want to keep it, the [Getting Started page](/products/m1/setup/getting-started-m1.md) covers it. You can come back to Apollo Automation Pulse any time, and go back to WLED the same way.
 
-Apollo Automation Pulse turns your Apollo M-1 LED Matrix into a live scoreboard for your team. It shows the next game, the live score and clock, and a splash in your team's color when they score, and it reads the scores by itself, with no hub or account to set up. It used to be called Game Day Scoreboard. The panel and its hotspot shorten the name to **Apollo Pulse**.
+Apollo Automation Pulse (formerly Game Day Scoreboard) turns your Apollo M-1 LED Matrix into a live scoreboard for your team. It shows the next game, the live score and clock, and a splash in your team's color when they score, and it reads the scores by itself, with no hub or account to set up. The panel and its hotspot shorten the name to **Apollo Pulse**.
 
 This page gets you from WLED to your team on the board in about ten minutes. The [Apollo Automation Pulse docs](https://apolloautomation.github.io/gameday-scoreboard-main/docs/) cover every step in more detail, with pictures of each screen.
 
@@ -36,7 +36,7 @@ You install the firmware once, from the Apollo installer in your browser, with n
 
 1. The M-1's controller has one USB-C port, for both power and data. Unplug it from its power supply and plug it into the computer with a USB-C cable that carries data, straight into the computer, not a hub, dock, or monitor. The computer powers the panel while you install.
 2. Open the [Apollo M-1 installer](https://install.apolloautomation.com/#/m-1) in Chrome or Edge.
-3. Under **Choose your firmware**, click **Apollo Automation Pulse (Rev6 only)**. WLED is picked when the page opens, so check that Apollo Automation Pulse is the highlighted choice.
+3. Under **Choose your firmware**, click **Apollo Automation Pulse (formerly Game Day Scoreboard, Rev6 only)**. WLED is picked when the page opens, so check that Apollo Automation Pulse is the highlighted choice.
 4. Click **Connect & Install**. Pick the M-1 in the list of ports and click **Connect**.
 5. Click **Install Apollo Automation Pulse**. If the installer first lists choices like **Visit Device** and **Change Wi-Fi**, those belong to WLED, so skip them.
 6. On the **Confirm Installation** screen, click **Install**. It says all data on the device will be erased: that's WLED being replaced.
@@ -49,6 +49,8 @@ Meanwhile, the panel starts up, running from the computer, and shows **APOLLO PU
 !!! tip "The installer can't find your M-1?"
 
     Try another USB-C cable, and a USB port on the computer itself. Close any other tab with an installer open. Still nothing? Unplug the USB-C cable, press and hold the boot button (the left button), plug the cable back in while you hold it, then let go. Click **Connect & Install** again. See [M-1 Boot Mode](/products/m1/troubleshooting/m1-boot-mode.md). More fixes are in [Troubleshooting the install](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/install-firmware/#troubleshooting-the-install).
+
+    After an install in boot mode, the M-1 may not restart by itself, and the Wi-Fi step may not appear. Once the installer says **Installation complete!**, unplug the USB-C cable and plug it back in, then put the panel on your Wi-Fi from its hotspot, as below.
 
 ## Connect to Wi-Fi from the panel's hotspot
 
@@ -80,7 +82,7 @@ The page says **Now following the** and the team's name, and the panel switches 
 
 ## Add it to Home Assistant
 
-Nothing about the scoreboard needs Home Assistant, but it's an ordinary ESPHome device. Home Assistant discovers it under **Settings → Devices & services** as **Apollo Automation Pulse** and its six characters, with no encryption key to enter. See [Home Assistant](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/home-assistant/) for the entities and how to add it by its address.
+Nothing about the scoreboard needs Home Assistant, but it's an ordinary ESPHome device. Home Assistant discovers it under **Settings → Devices & services** as **Apollo Automation Pulse** and its six characters, with no encryption key to enter. A panel that hasn't updated since the name changed still shows up as **Game Day Scoreboard**. See [Home Assistant](https://apolloautomation.github.io/gameday-scoreboard-main/docs/using/home-assistant/) for the entities and how to add it by its address.
 
 !!! success "Next step: celebrate scores with your lights"
 
@@ -98,7 +100,7 @@ You can put WLED back any time from the same installer, over USB the same way. I
 4. Click **Install Apollo M-1**, tick **Erase device**, and click **Next**.
 5. Click **Install** and wait for **Installation complete!**
 
-From there, WLED's own setup takes over, starting from the [Getting Started page](/products/m1/setup/getting-started-m1.md). The [Factory re-flash M-1](/products/m1/troubleshooting/m1-reflash.md) page shows the same install with pictures.
+From there, WLED's own setup takes over, starting from the [Getting Started page](/products/m1/setup/getting-started-m1.md). The [Factory re-flash M-1](/products/m1/troubleshooting/m1-reflash.md) page shows the same install with pictures. [Going back to WLED](https://apolloautomation.github.io/gameday-scoreboard-main/docs/get-started/back-to-wled/) in the Apollo Automation Pulse docs has more detail, including how to switch back later.
 
 ## Learn more
 
