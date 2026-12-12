@@ -115,7 +115,7 @@ Replace `sensor.apollo_air_1_co2` (in both places) with your own sensor. The sam
 
 ## Celebrate when your team scores
 
-If you have an Apollo M-1 running Game Day Scoreboard, your MLED-1 strip can join the celebration. Follow [flash your lights when your team scores](../../m1/examples/game-day-score-lights.md), and replace the `actions:` section of its automation with the one below. The WLED integration doesn't support Home Assistant's `flash` option, so these blink the strip in your team's color for 10 seconds instead, then put it back.
+If you have an Apollo M-1 running Apollo Automation Pulse, your MLED-1 strip can join the celebration. Follow [flash your lights when your team scores](../../m1/examples/game-day-score-lights.md), and replace the `actions:` section of its automation with the one below. The WLED integration doesn't support Home Assistant's `flash` option, so these blink the strip in your team's color for 10 seconds instead, then put it back.
 
 ```yaml title="Blink the strip in your team's color"
 actions:

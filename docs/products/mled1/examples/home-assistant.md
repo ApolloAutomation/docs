@@ -127,7 +127,7 @@ To check it now, open the automation's three-dot menu and choose **Run actions**
     - **Use a preset instead:** replace the `light.turn_on` action with the one below, using the name of a preset saved on the MLED-1.
     - **Turn it off at bedtime:** add a second automation with a **Time** trigger and the `light.turn_off` action.
     - **Show alerts:** blink the strip red when a door opens, or color it by a sensor reading. See [show Home Assistant alerts on your strip](home-assistant-alerts.md).
-    - **Celebrate when your team scores:** with an Apollo M-1 running Game Day Scoreboard, your strip can blink in your team's color. See [celebrate when your team scores](home-assistant-alerts.md#celebrate-when-your-team-scores).
+    - **Celebrate when your team scores:** with an Apollo M-1 running Apollo Automation Pulse, your strip can blink in your team's color. See [celebrate when your team scores](home-assistant-alerts.md#celebrate-when-your-team-scores).
 
 ```yaml title="Start a saved preset"
 actions:
