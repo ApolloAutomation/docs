@@ -15,7 +15,7 @@ Open your M-1 in a browser and tap **Info**. The version is at the top.
 | 16.0.1 or newer | WLED |
 | 14.5.1 | WLED-MM |
 
-If the page that opens is titled **Apollo Automation Pulse**, **Apollo Pulse**, or **Game Day Scoreboard** (its old name), your M-1 runs [Apollo Automation Pulse](#apollo-automation-pulse), and its **Device** card shows the version.
+If the page that opens is titled **Apollo Automation Pulse**, **Apollo Pulse**, or **Game Day Scoreboard**, your M-1 runs [Apollo Automation Pulse (formerly Game Day Scoreboard)](#apollo-automation-pulse), and its **Device** card shows the version.
 
 ## WLED
 
@@ -39,6 +39,6 @@ On a Rev6 controller you can move to stock WLED over the air and keep your setti
 
 ## Apollo Automation Pulse
 
-[Apollo Automation Pulse](https://github.com/ApolloAutomation/gameday-scoreboard-main), formerly Game Day Scoreboard, turns the M-1 into a live sports scoreboard for your teams: the next game, the live score and clock, and a splash with the team's logo and points when it scores or makes a big play. It follows the NFL, college football, MLB, minor league baseball, the NBA, the WNBA, men's college basketball, the NHL, the AHL, the ECHL, MLS, and the Premier League, plus golf's PGA Tour and LPGA Tour, Formula 1, and the NASCAR Cup Series. It reads the scores by itself, serves its own settings page, runs on one to four panels, and shows up in Home Assistant as an ESPHome device. It needs a **Rev6** controller.
+[Apollo Automation Pulse](https://github.com/ApolloAutomation/gameday-scoreboard-main) (formerly Game Day Scoreboard) turns the M-1 into a live sports scoreboard for your teams: the next game, the live score and clock, and a splash with the team's logo and points when it scores or makes a big play. It follows the NFL, college football, MLB, minor league baseball, the NBA, the WNBA, men's college basketball, the NHL, the AHL, the ECHL, MLS, and the Premier League, plus golf's PGA Tour and LPGA Tour, Formula 1, and the NASCAR Cup Series. It reads the scores by itself, serves its own settings page, runs on one to four panels, and shows up in Home Assistant as an ESPHome device. It needs a **Rev6** controller.
 
 [Set Up Apollo Automation Pulse](/products/m1/setup/getting-started-m1-game-day.md){: .md-button }
