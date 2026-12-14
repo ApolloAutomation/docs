@@ -96,14 +96,15 @@ Changing the team or the mode turns a panel that's off back on, since it means s
 | **WizMote Auto-Discovery**, **WizMote MAC Address**, **Clear WizMote Pairing** | Pairing a WizMote remote: discovery on, the paired remote's address, and forgetting it. See [WizMote remote](../remote/). |
 | **Reset Wi-Fi** | Restarts the panel into Wi-Fi setup for 15 minutes, for a new router or password. It keeps your settings and saved networks. See [Reset Wi-Fi](../buttons-and-resets/#reset-wi-fi). |
 | **Factory Reset** | Erases everything, Wi-Fi included, and restarts the panel as it came out of the box. See [Factory reset](../buttons-and-resets/#factory-reset). |
+| **Can it run DOOM?** | Starts Pulse Arcade, the Doom engine with Freedoom, on the panel. See [Can it run DOOM?](../arcade/). |
 
 ![The Configuration card for the panel in Home Assistant](/assets/m1-pulse-ha-configuration.png)
 
 *The Configuration card.*
 
-!!! warning "Reset Wi-Fi and Factory Reset don't ask first"
+!!! warning "Reset Wi-Fi, Factory Reset, and Can it run DOOM? don't ask first"
 
-    Home Assistant runs **Reset Wi-Fi** and **Factory Reset** the moment you press them, without asking first. Home Assistant loses the panel while it's in setup, and after a factory reset until you put it back on your Wi-Fi.
+    Home Assistant runs **Reset Wi-Fi**, **Factory Reset**, and **Can it run DOOM?** the moment you press them, without asking first. Home Assistant loses the panel while it's in setup, after a factory reset until you put it back on your Wi-Fi, and while the arcade runs until the panel is back on Pulse.
 
 ### Diagnostic
 
@@ -375,7 +376,7 @@ A panel added under its old name keeps it until it updates; see [Names and entit
 
 ### Entities are missing
 
-**RSSI** and the three free memory sensors are off by default; see [Diagnostic](#diagnostic) to turn them on. **Microphone Enabled** is only on the MoonHub75 firmware. Many settings have no entity at all; see [Settings only on the device page](#settings-only-on-the-device-page). An entity that showed up after an update appears once Home Assistant reconnects to the panel.
+**RSSI** and the three free memory sensors are off by default; see [Diagnostic](#diagnostic) to turn them on. **Microphone Enabled** is only on the MoonHub75 firmware, which the Apollo M-1 uses, and so is **Can it run DOOM?**. Many settings have no entity at all; see [Settings only on the device page](#settings-only-on-the-device-page). An entity that showed up after an update appears once Home Assistant reconnects to the panel.
 
 ### Removing the panel from Home Assistant
 
