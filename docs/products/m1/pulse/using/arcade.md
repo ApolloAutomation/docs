@@ -30,7 +30,7 @@ Only Xbox controllers are supported:
 - The Xbox Wireless Controller for Xbox Series X|S, the Xbox One controller with Bluetooth, or the Elite Series 2.
 - The controller needs firmware that supports Bluetooth LE. A controller on older firmware never shows up. Update it first with the Xbox Accessories app on Windows or on an Xbox console.
 
-PlayStation and Nintendo controllers can't work: they use Bluetooth Classic, and the panel only has Bluetooth LE. Other gamepads aren't supported either.
+PlayStation and Nintendo controllers can't work: they use Bluetooth Classic, and the panel only has Bluetooth LE. Other gamepads aren't supported either, and the panel ignores them.
 
 ## Pair the controller
 
@@ -66,7 +66,7 @@ If the link drops, because the controller went to sleep, its batteries ran out, 
 
 Holding **View** or **Share** shows **HOLD TO QUIT** and a bar at the bottom of the panel. Let go before the bar fills to keep playing.
 
-When the game asks a question, like whether to quit, the panel shows a short prompt with the buttons to answer it, such as **QUIT GAME?** with **Y=YES B=NO**.
+When the game asks a question, like whether to quit, the panel shows a short prompt at the top with the buttons to answer it, such as **QUIT GAME?** with **Y=YES B=NO**.
 
 ### Picture and view
 
@@ -77,7 +77,7 @@ The panel isn't shaped like a TV, so the views fit the game to it in different w
 
 Each start picks the picture and view for your panel layout: **FILL** on two rows of two, **CROP** on other layouts, and **NATURAL** everywhere. Your choices aren't saved, so the next start begins there again.
 
-While one of the game's menus is open, the picture zooms in on the menu so you can read it. On two rows of two panels, the main menu shows nearly full size and the other menus at about half to two-thirds size. On a single 64x64 panel, the menus are still hard to read.
+While one of the game's menus is open, the picture zooms in on the menu so you can read it, and goes back to your view when the menu closes. On two rows of two panels, the main menu shows nearly full size and the other menus at about half to two-thirds size. On three or four panels in a row, most menus show at full size, a few rows at a time. On a single 64x64 panel, the menus stay hard to read.
 
 ## Go back to Pulse
 

@@ -376,7 +376,7 @@ A panel added under its old name keeps it until it updates; see [Names and entit
 
 ### Entities are missing
 
-**RSSI** and the three free memory sensors are off by default; see [Diagnostic](#diagnostic) to turn them on. **Microphone Enabled** is only on the MoonHub75 firmware, and so is **Can it run DOOM?**. Many settings have no entity at all; see [Settings only on the device page](#settings-only-on-the-device-page). An entity that showed up after an update appears once Home Assistant reconnects to the panel.
+**RSSI** and the three free memory sensors are off by default; see [Diagnostic](#diagnostic) to turn them on. **Microphone Enabled** is only on the MoonHub75 firmware, which the Apollo M-1 uses, and so is **Can it run DOOM?**. Many settings have no entity at all; see [Settings only on the device page](#settings-only-on-the-device-page). An entity that showed up after an update appears once Home Assistant reconnects to the panel.
 
 ### Removing the panel from Home Assistant
 
