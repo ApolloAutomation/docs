@@ -71,7 +71,7 @@ description: "Answers to common questions about the AIR-1 air quality sensor wit
 15\. **How do I calibrate the CO2 sensor?**
 
 * You usually don't need to. The latest AIR-1 firmware enables automatic self-calibration, which keeps the SCD40 accurate as long as the sensor sees fresh air (about 420 ppm) at least once a week.
-* If your AIR-1 sits in a space that rarely gets fresh air (a sealed office, a basement, a grow room), turn automatic self-calibration off and calibrate by hand every 1 to 2 years instead. The **CO2 Auto Calibration** switch isn't in Homey: turn it off on the sensor's own web page (see question 13 for the address). Then follow the [manual calibration guide](../../general/calibrating-and-updating/co2-calibration/), which uses the **Calibrate SCD40 to 420 ppm** maintenance action in the device's **Settings** in Homey.
+* If your AIR-1 sits in a space that rarely gets fresh air (a sealed office, a basement, a grow room), turn automatic self-calibration off and calibrate by hand every 1 to 2 years instead. The **CO2 Auto Calibration** switch isn't in Homey: turn it off on the sensor's own web page (see question 13 for the address). Then follow the [manual calibration guide](../../general/calibrating-and-updating/co2-calibration/), which uses the **Calibrate SCD40 to 420 ppm** maintenance action in the device's **Settings** in Homey. On AIR-1 firmware 26.11.11.1 and newer, that action may still be listed but no longer works, and the guide explains how to use **Calibrate CO2** instead.
 
 16\. **Does the AIR-1 work outdoors?**
 
