@@ -6,6 +6,8 @@ description: Install Luxio, open source firmware for Wi-Fi LED strips, on your A
 
 Your Apollo MLED-1 ships with Apollo's build of WLED, and it can run [Luxio](https://luxio.lighting/) instead. Luxio is open source firmware for Wi-Fi LED strips, created by Emile Nijssen, the founder of Homey. It gives your strip colors, gradients, and animations you can write yourself, and it works with the Luxio apps, Homey, Home Assistant, and Matter. The MLED-1 is on Luxio's list of recommended controllers, and you flash it from your browser in a few minutes.
 
+![Luxio's Recommended Controllers list, with the Apollo Automation MLED-1 row: ESP32, 5V, no relay, no button, and a check for Matter](/assets/mled-1-luxio-recommended.png)
+
 !!! tip "Who supports what"
 
     Luxio is a third-party project. Help with Luxio itself, its apps, and its integrations comes from the [Luxio project on GitHub](https://github.com/luxio-lighting). Apollo supports the MLED-1 hardware and its WLED firmware, so if you want to go back to WLED, we're here to help on [Discord](https://link.apolloautomation.com/discord).

@@ -46,7 +46,7 @@ Save your favorite looks on the MLED-1 in Studio or the Luxio app first, then ca
 
 [Luxio Studio](https://studio.luxio.lighting/) in your browser and the Luxio app for [iPhone](https://apps.apple.com/us/app/luxio/id6828093615) and [Android](https://play.google.com/store/apps/details?id=lighting.luxio) control the MLED-1 directly, over Wi-Fi or Bluetooth. Open the MLED-1 and pick a tab:
 
-![Luxio Studio's light page, with the power switch and brightness slider at the top, the Color, Gradient, and Animation tabs, the color wheel, and a grid of presets](/assets/mled-1-luxio-studio-light.png)
+![Luxio Studio's light page, with the power switch and brightness slider at the top, the Color, Gradient, and Animation tabs, the color wheel, and a grid of presets](/assets/mled-1-luxio-studio-light.png){ .phone-media }
 
 | Tab | What it does |
 | --- | --- |

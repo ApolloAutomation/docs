@@ -35,7 +35,7 @@ Luxio has a web app and a phone app, and both talk to the MLED-1 directly:
 
 Open the MLED-1 in Studio or the app. The power switch and brightness slider sit at the top, with three tabs below them:
 
-![Luxio Studio's light page, with the power switch and brightness slider at the top, the Color, Gradient, and Animation tabs, the color wheel, and a grid of presets](/assets/mled-1-luxio-studio-light.png)
+![Luxio Studio's light page, with the power switch and brightness slider at the top, the Color, Gradient, and Animation tabs, the color wheel, and a grid of presets](/assets/mled-1-luxio-studio-light.png){ .phone-media }
 
 | Tab | What it does |
 | --- | --- |
