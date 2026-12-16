@@ -72,6 +72,12 @@ Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over U
 
 The MLED-1 runs Apollo's build of WLED 16.0.1, with the data pin and setup hotspot already set for this board. Its update page only accepts files built for the MLED-1, so a stock WLED file is turned away unless you tick **Ignore firmware validation**. We support Apollo's build, so stick with it unless you know what you're doing.
 
+## Can I use Luxio instead of WLED?
+
+Yes. The MLED-1 is on the recommended controller list of [Luxio](https://luxio.lighting/), open source firmware for Wi-Fi LED strips with its own apps for iPhone and Android, an app for Homey, an integration for Home Assistant, and Matter support. You flash it from your browser with Luxio Studio and set **Data Pin** to 13 during setup. Luxio replaces WLED, so your WLED settings and presets don't carry over, and the Apollo installer puts WLED back whenever you like. See [flash Luxio on your MLED-1](luxio/flash-luxio.md) and [use Luxio](luxio/use-luxio.md).
+
+Luxio is a third-party project, so help with Luxio comes from the [Luxio project on GitHub](https://github.com/luxio-lighting). We support the MLED-1 hardware and its WLED firmware.
+
 ## How do I factory reset the MLED-1?
 
 You have three options:

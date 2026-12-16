@@ -20,6 +20,8 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 
 **Everything WLED does:** Effects and palettes, segments that split one strip into parts, presets and playlists, a fade-out timer, and sync between WLED lights. [Everything your MLED-1 can do](examples/everything-mled1-can-do.md) has a short guide for each.
 
+**Or run Luxio:** The MLED-1 is on the recommended controller list of [Luxio](https://luxio.lighting/), open source firmware for Wi-Fi LED strips that works with the Luxio apps, Homey, Home Assistant, and Matter. Flash it from your browser with Luxio Studio, and switch back to WLED with the Apollo installer anytime. See [flash Luxio on your MLED-1](luxio/flash-luxio.md).
+
 ![The Apollo MLED-1 in the palm of a hand, showing its WAGO LED output connector and USB-C port](/assets/mled-1-connector.jpg)
 
 ## Product details
@@ -37,6 +39,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 | **Home Assistant** | WLED integration. See [Home Assistant](examples/home-assistant.md). |
 | **Homey** | Apollo Automation app, version 2.5.0 and later |
 | **Firmware** | Apollo's build of WLED 16.0.1, open source under the EUPL-1.2. Source on [GitHub](https://github.com/ApolloAutomation/MLED-1). |
+| **Other firmware** | [Luxio](https://luxio.lighting/), with Data Pin 13. See [flash Luxio on your MLED-1](luxio/flash-luxio.md). |
 
 !!! tip "Ask Apollo for help, not the WLED project"
 

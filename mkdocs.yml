@@ -587,6 +587,9 @@ nav:
             - WizMote Remote: products/mled1/addons/wizmote-remote.md
           - Examples:
             - Show Home Assistant Alerts: products/mled1/examples/home-assistant-alerts.md
+          - Luxio:
+            - Flash Luxio: products/mled1/luxio/flash-luxio.md
+            - Use Luxio: products/mled1/luxio/use-luxio.md
           - Troubleshooting:
             - Common Problems: products/mled1/troubleshooting/common-problems.md
             - Update or Reflash: products/mled1/troubleshooting/reflash.md
@@ -945,6 +948,9 @@ nav:
       - MLED-1 (LED Controller):
           - Introduction: homey/products/mled1/introduction.md
           - Getting Started: homey/products/mled1/setup/getting-started.md
+          - Luxio:
+            - Flash Luxio: homey/products/mled1/luxio/flash-luxio.md
+            - Use Luxio: homey/products/mled1/luxio/use-luxio.md
           - Troubleshooting:
             - Update or Reflash: homey/products/mled1/troubleshooting/reflash.md
             - Find IP Address and Hostname: homey/products/mled1/troubleshooting/find-ip-address-and-hostname.md

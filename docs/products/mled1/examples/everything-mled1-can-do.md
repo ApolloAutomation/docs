@@ -35,6 +35,8 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 | [Update or reflash](../troubleshooting/reflash.md) | Install the latest firmware over Wi-Fi or USB. |
 | [Common problems](../troubleshooting/common-problems.md) | Fix wrong colors, a dim strip, or a missing hotspot. |
 | [Find the IP address and hostname](../troubleshooting/find-ip-address-and-hostname.md) | Find the MLED-1 on your network. |
+| [Flash Luxio](../luxio/flash-luxio.md) | Swap WLED for Luxio, open source firmware with its own apps, from your browser. |
+| [Use Luxio](../luxio/use-luxio.md) | Control Luxio from its apps, Homey, Home Assistant, or Matter, and go back to WLED. |
 
 ## Which guide do I need?
 
@@ -57,6 +59,9 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 | Erase everything and start over | [Button and factory reset](button-and-factory-reset.md#factory-reset) |
 | Make two strips match | [Sync WLED devices](sync-wled-devices.md) |
 | Update the firmware | [Update or reflash](../troubleshooting/reflash.md) |
+| Try Luxio instead of WLED | [Flash Luxio](../luxio/flash-luxio.md) |
+| Add the MLED-1 to Apple Home or Google Home with Matter | [Use Luxio](../luxio/use-luxio.md#matter) |
+| Go back to WLED after Luxio | [Use Luxio](../luxio/use-luxio.md#go-back-to-wled) |
 
 ## What's on the main page
 

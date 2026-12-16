@@ -49,6 +49,10 @@ If no serial port shows up, or the installer stops with an error while connectin
 
 The MLED-1 stays in boot mode until it restarts, so unplug it and plug it back in once the installer shows **Installation complete!**.
 
+### Go back to WLED after Luxio
+
+If your MLED-1 runs [Luxio](../../luxio/flash-luxio/), reflash it over USB with the steps above and tick **Erase device**. Close Luxio Studio first, so the installer can open the serial port. Luxio's settings don't carry over, so set up Wi-Fi and your strip again from [getting started](../../setup/getting-started/#connect-to-your-network), then add the MLED-1 to Homey again with the Apollo Automation app. The full steps are in [go back to WLED](../../luxio/use-luxio/#go-back-to-wled).
+
 ## Update over Wi-Fi
 
 Each MLED-1 release on GitHub carries an update file named like `WLED_<version>_Apollo_MLED-1.bin`. Upload it from the MLED-1's own WLED page and your settings and presets stay put.
