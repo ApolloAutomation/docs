@@ -70,7 +70,7 @@ Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over U
 
 ## Can I put stock WLED on the MLED-1?
 
-The MLED-1 runs Apollo's build of WLED 16.0.1, with the data pin and setup hotspot already set for this board. Its update page only accepts files built for the MLED-1, so a stock WLED file is turned away unless you tick **Ignore firmware validation**. We support Apollo's build, so stick with it unless you know what you're doing.
+The MLED-1 runs Apollo's firmware 16.0.2, built on WLED 16.0.1, with the data pin and setup hotspot already set for this board. Its update page only accepts files built for the MLED-1, so a stock WLED file is turned away unless you tick **Ignore firmware validation**. We support Apollo's build, so stick with it unless you know what you're doing.
 
 ## Can I use Luxio instead of WLED?
 

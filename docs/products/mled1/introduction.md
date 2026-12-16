@@ -38,7 +38,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 | **Default strip setup** | 30 **WS281x RGB** LEDs, **GRB** color order. Change it to match your strip in [set up your LED strip](setup/led-strip.md). |
 | **Home Assistant** | WLED integration. See [Home Assistant](examples/home-assistant.md). |
 | **Homey** | Apollo Automation app, version 2.5.0 and later |
-| **Firmware** | Apollo's build of WLED 16.0.1, open source under the EUPL-1.2. Source on [GitHub](https://github.com/ApolloAutomation/MLED-1). |
+| **Firmware** | Apollo's firmware 16.0.2, built on WLED 16.0.1 and open source under the EUPL-1.2. Source on [GitHub](https://github.com/ApolloAutomation/MLED-1). |
 | **Other firmware** | [Luxio](https://luxio.lighting/), with Data Pin 13. See [flash Luxio on your MLED-1](luxio/flash-luxio.md). |
 
 !!! tip "Ask Apollo for help, not the WLED project"
