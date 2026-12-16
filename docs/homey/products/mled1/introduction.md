@@ -20,7 +20,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 
 **Control it your way:** Use Homey, the WLED web page in any browser, or the WLED app for iPhone and Android. It all runs with local control: your home runs on your own network, and your devices keep working even if your internet goes down or Apollo goes away.
 
-**Or run Luxio:** The MLED-1 is on the recommended controller list of [Luxio](https://luxio.lighting/), open source firmware for Wi-Fi LED strips created by Homey's founder, with its own Luxio app for Homey. Flash it from your browser with Luxio Studio, and switch back to WLED with the Apollo installer anytime. See [flash Luxio on your MLED-1](../luxio/flash-luxio/).
+**Or run Luxio:** The MLED-1 is on the recommended controller list of [Luxio](https://luxio.lighting/), open source firmware for Wi-Fi LED strips by Emile Nijssen, who also founded Homey, with its own Luxio app for Homey. Flash it from your browser with Luxio Studio, and switch back to WLED with the Apollo installer anytime. See [flash Luxio on your MLED-1](../luxio/flash-luxio/).
 
 ![The Apollo MLED-1 in the palm of a hand, showing its WAGO LED output connector and USB-C port](/assets/mled-1-connector.jpg)
 

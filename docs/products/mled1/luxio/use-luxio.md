@@ -8,7 +8,7 @@ Once your Apollo MLED-1 runs Luxio, your strip shows a single color, a gradient 
 
 !!! note "Before you start"
 
-    Flash Luxio on your MLED-1 and set **Data Pin** to `13` first. [Flash Luxio on your MLED-1](flash-luxio.md) walks you through it.
+    Flash Luxio on your MLED-1 and set **Data Pin** to `13` first. [Flash Luxio on your MLED-1](../flash-luxio/) walks you through it.
 
 !!! tip "Who supports what"
 
@@ -18,7 +18,7 @@ Once your Apollo MLED-1 runs Luxio, your strip shows a single color, a gradient 
 
 Luxio has a web app and a phone app, and both talk to the MLED-1 directly:
 
-- **[Luxio Studio](https://studio.luxio.lighting/)** runs in your browser. It lists the Luxio lights on your network, and **Connect via USB** and **Connect via Bluetooth** at the bottom of the sidebar reach one directly. Studio is also where you write your own animations.
+- **[Luxio Studio](https://studio.luxio.lighting/)** runs in your browser. It lists the Luxio lights on your network, and **Connect via USB** and **Connect via Bluetooth** at the bottom of the sidebar reach one directly. Studio is also where you write your own animations. To control a light over Wi-Fi, open Studio in Chrome or Edge on a computer or Android phone. On iPhone, use the Luxio app.
 - **The Luxio app** for iPhone and Android controls your lights over Wi-Fi or Bluetooth.
 
 === "iOS"
@@ -156,7 +156,7 @@ Luxio only updates when you ask it to, over your Wi-Fi.
 
 2\. Under **FIRMWARE**, click **Check for Updates**. If the MLED-1 is current, Studio says **Your Luxio is up to date.**
 
-3\. If a new build is out, click the **Build … available** line that appears, then **Install**. Keep the MLED-1 powered until the update finishes.
+3\. If a new build is out, Studio shows **Update Available**. Click **Install** and keep the MLED-1 powered until the update finishes.
 
 **Build** under **FIRMWARE** shows the build the MLED-1 runs.
 
@@ -180,14 +180,14 @@ The Apollo installer puts Apollo's build of WLED back on the MLED-1 over USB. Lu
 
 6\. Keep the page visible until you see **Installation complete!**.
 
-Your MLED-1 is back on WLED, with its **Apollo MLED-1 Hotspot** ready for setup. Put it on your Wi-Fi with [getting started](../setup/getting-started.md#connect-to-your-network), then set up your strip again. Home Assistant finds it through the WLED integration again, and you can remove the Luxio light.
+Your MLED-1 is back on WLED, with its **Apollo MLED-1 Hotspot** ready for setup. Put it on your Wi-Fi with [getting started](../../setup/getting-started/#connect-to-your-network), then set up your strip again. Home Assistant finds it through the WLED integration again, and you can remove the Luxio light.
 
-If the installer can't connect, see [if the installer can't connect](../troubleshooting/reflash.md#if-the-installer-cant-connect).
+If the installer can't connect, see [if the installer can't connect](../../troubleshooting/reflash/#if-the-installer-cant-connect).
 
 !!! success "Next step: see everything your MLED-1 can do"
 
     Back on WLED, or curious what WLED offers? Every MLED-1 feature has its own short guide.
 
-    [Everything your MLED-1 can do](../examples/everything-mled1-can-do.md){ .md-button .md-button--primary }
+    [Everything your MLED-1 can do](../../examples/everything-mled1-can-do/){ .md-button .md-button--primary }
 
 [Join our Discord if you need more help! :simple-discord:](https://link.apolloautomation.com/discord){ .md-button }

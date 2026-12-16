@@ -4,7 +4,7 @@ description: Install Luxio, open source firmware for Wi-Fi LED strips, on your A
 ---
 # Flash Luxio on your MLED-1
 
-Your Apollo MLED-1 ships with Apollo's build of WLED, and it can run [Luxio](https://luxio.lighting/) instead. Luxio is open source firmware for Wi-Fi LED strips, created by Emile Nijssen, the founder of Homey. It gives your strip colors, gradients, and animations you can write yourself, and it works with the Luxio apps, Homey, Home Assistant, and Matter. The MLED-1 is on Luxio's list of recommended controllers, and you flash it from your browser in a few minutes.
+Your Apollo MLED-1 ships with Apollo's build of WLED, and it can run [Luxio](https://luxio.lighting/) instead. Luxio is open source firmware for Wi-Fi LED strips, created by Emile Nijssen, who also founded Homey. It gives your strip colors, gradients, and animations you can write yourself, and it works with the Luxio apps, Homey, Home Assistant, and Matter. The MLED-1 is on Luxio's list of recommended controllers, and you flash it from your browser in a few minutes.
 
 ![Luxio's Recommended Controllers list, with the Apollo Automation MLED-1 row: ESP32, 5V, no relay, no button, and a check for Matter](/assets/mled-1-luxio-recommended.png)
 
@@ -17,7 +17,8 @@ Your Apollo MLED-1 ships with Apollo's build of WLED, and it can run [Luxio](htt
 Luxio replaces WLED on the MLED-1. Here's what that means before you start:
 
 - **Your WLED setup doesn't carry over.** WLED's settings, presets, and playlists stay behind, and so does the WLED page. To keep a copy, open the MLED-1's WLED page, go to **Config → Security & Updates**, and use **Backup & Restore** before you flash.
-- **You add it again in your apps.** The WLED app, the WLED integration in Home Assistant, and the Apollo MLED-1 device in Homey's Apollo Automation app stop reaching the MLED-1. Luxio has its own apps, a Luxio app for Homey, and a Luxio integration for Home Assistant. [Use Luxio](../use-luxio/) covers each one.
+- **You add it again in your apps.** The WLED app, the WLED integration in Home Assistant, and the Apollo MLED-1 device in Homey's Apollo Automation app stop reaching the MLED-1. Luxio has its own apps, a Luxio app for Homey, and a Luxio integration for Home Assistant. [Use Luxio](../use-luxio/) shows how to add it again.
+- **The button stops controlling your strip.** On WLED, the button turns the strip on and off, brings the hotspot back, and factory resets the MLED-1. Under Luxio it still works for boot mode when you plug in USB.
 - **Setup happens over USB.** Luxio Studio installs the firmware, puts the MLED-1 on your Wi-Fi, and sets up your strip over the same USB cable, so the **Apollo MLED-1 Hotspot** goes away.
 - **You can switch back anytime.** The Apollo installer puts WLED back in a few minutes. See [go back to WLED](../use-luxio/#go-back-to-wled).
 
@@ -86,7 +87,7 @@ Once the MLED-1 joins, Studio shows **Connected to** your network name and moves
 | **LED Count** | The number of LEDs on your strip. Luxio starts at 1, so only the first LED lights until you change it. |
 | **Data Pin** | `13` |
 | **Enable Relay** | Off. The MLED-1 has no relay. |
-| **Enable Button** | Off. Luxio lists the MLED-1 without a control button. |
+| **Enable Button** | Off, as on Luxio's recommended controller list. |
 
 Changes show up on your strip right away, so you can count along as you raise **LED Count**.
 
