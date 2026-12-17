@@ -211,7 +211,7 @@ An AHL or ECHL team with no small logo shows its abbreviation in a box in the lo
 
 ## On the other displays and the second area
 
-These show on Weather, the Flight Tracker, Stocks & Crypto, or F1, on the main board or in the second area, or in the second area's ticker.
+These show on Weather, the Flight Tracker, Stocks & Crypto, F1, or Creator Stats, on the main board or in the second area, or in the second area's ticker.
 
 | The panel says | What it means | What to do |
 | --- | --- | --- |
@@ -224,6 +224,8 @@ These show on Weather, the Flight Tracker, Stocks & Crypto, or F1, on the main b
 | **Loading weather** or **Loading radar** | Weather's first forecast or radar picture is on its way. | Wait. |
 | **No planes nearby**, with **Checked out to** and a distance | The Flight Tracker found nothing flying within that distance of your home. | Nothing. See [Flight Tracker](../../using/flights/). |
 | **No F1 races scheduled** in the ticker | F1 read the schedule, and the next season isn't listed yet. | Nothing. See [F1](../../using/f1/). |
+| **Add channels on the device page** | Creator Stats has no accounts to show. | Add your accounts in the Creator Stats card on the device page. See [Creator Stats](../../using/creator-stats/#adding-your-accounts). |
+| On Creator Stats, an amber line in place of the counts, like **Needs a key**, **Key not accepted**, **Daily quota used up**, **Not found**, or **Can't reach** | That account can't be read right now. | See [When something's wrong](../../using/creator-stats/#when-somethings-wrong) for each one. |
 | **Pick the second team on the device page** in the second area | The second area is set to **A second team's game**, with no team picked. | Pick one under **Shows** in the Quick settings card. See [The second area](../../using/panel-sizes/#the-second-area). |
 
 ![Set your location on the device page](/assets/m1-pulse-flights-no-location-128x64.webp)

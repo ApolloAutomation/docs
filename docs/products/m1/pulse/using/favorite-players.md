@@ -4,7 +4,7 @@ description: "Pick up to 16 players: the ticker shows their stat line while they
 ---
 # Favorite players (Apollo Automation Pulse)
 
-Pick the players you follow, from any team in the football, baseball, basketball, hockey, and soccer leagues the panel knows. While one of their games is on the board, the ticker shows their stat line whenever ESPN lists them among the game's leaders, and when they score, the celebration says their name, like **ALLEN TOUCHDOWN**. The panel keeps up to 16 players. Golf tours and racing series have no players to pick, and neither do minor league baseball, AHL, or ECHL teams: the rosters come from ESPN, which doesn't carry those leagues.
+Pick the players you follow, from any team in the football, baseball, basketball, hockey, and soccer leagues the panel knows. While one of their games is on the board, the ticker shows their stat line whenever ESPN lists them among the game's leaders, and when they score, the celebration says their name, like **ALLEN TOUCHDOWN**. The panel keeps up to 16 players. Golf tours and racing series have no players to pick here; the [Golf display](../golf/#following-golfers) and the [NASCAR display](../racing/#following-drivers) follow up to four golfers or drivers each, from their own cards. Neither do minor league baseball, AHL, or ECHL teams: the rosters come from ESPN, which doesn't carry those leagues.
 
 ## Adding a player
 

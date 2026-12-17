@@ -73,9 +73,9 @@ The **MiLB** tab lists the minor league teams under a heading for each level, an
 
 The **AHL** and **ECHL** tabs hold minor league hockey. Their scores come from HockeyTech, the stats service the two leagues use for their own websites, instead of ESPN. See [Hockey: AHL and ECHL](../../using/minor-league-hockey/).
 
-A **Golf** tab holds the **PGA Tour** and the **LPGA Tour**. Pick one to follow that tour's tournament each week, its leaderboard, and its next event. See [Golf](../../using/golf/).
+A **Golf** tab holds the **PGA Tour** and the **LPGA Tour**. Pick one to follow that tour's tournament each week, its leaderboard, and its next event. See [Golf](../../using/golf/). To keep your team and have golf on a page of its own, with the golfers you follow, tap **Golf** under **On the panel** in Quick settings instead. The tab says so too, with an **Open the Golf card** button. See [The Golf display](../../using/golf/#the-golf-display).
 
-A **Racing** tab holds **Formula 1** and the **NASCAR Cup Series**. Pick one to follow that series' race weekends: each session's order, the race's winner, and the next race. See [Racing](../../using/racing/).
+A **Racing** tab holds **Formula 1** and the **NASCAR Cup Series**. Pick one to follow that series' race weekends: each session's order, the race's winner, and the next race. See [Racing](../../using/racing/). For NASCAR on a page of its own, with the drivers you follow, tap **NASCAR** under **On the panel** in Quick settings instead, or **Open the NASCAR card** on the tab. See [The NASCAR display](../../using/racing/#the-nascar-display).
 
 Soccer clubs are followed into their cup competitions too: Premier League clubs into the Champions League, Europa League, and Conference League, and MLS clubs into the CONCACAF Champions Cup.
 
@@ -112,7 +112,7 @@ A panel nobody has picked a team for doesn't follow one. It shows live NFL and c
 
 See [Modes](../../using/modes/) and [Favorite teams](../../using/favorites/).
 
-A golf tour or a racing series can be your team in **My team**, but not a favorite or a **Live games** league. See [Golf](../../using/golf/) and [Racing](../../using/racing/).
+A golf tour or a racing series can be your team in **My team**, but not a favorite or a **Live games** league. See [Golf](../../using/golf/) and [Racing](../../using/racing/). The [Golf display](../../using/golf/#the-golf-display) and the [NASCAR display](../../using/racing/#the-nascar-display) put a tour's leaderboard or NASCAR's running order on the panel without changing your team, with up to four golfers or drivers you follow.
 
 !!! success "Next step: make the panel yours"
 
