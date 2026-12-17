@@ -23,8 +23,8 @@ You control the panel from its **device page**, a web page the panel serves itse
 - [Hockey: NHL](../hockey/)
 - [Hockey: AHL and ECHL](../minor-league-hockey/)
 - [Soccer: MLS and the Premier League](../soccer/)
-- [Golf: PGA Tour and LPGA Tour](../golf/)
-- [Racing: Formula 1 and NASCAR Cup Series](../racing/)
+- [Golf: PGA Tour and LPGA Tour](../golf/): a tour as your team, or the Golf display with the golfers you follow.
+- [Racing: Formula 1 and NASCAR Cup Series](../racing/): a series as your team, or the NASCAR display with the drivers you follow.
 - [Bets](../bets/): type in bets and player props you've placed, and the ticker says whether each one is covering or on track.
 - [The ticker](../ticker/): the scrolling line along the bottom.
 - [Panel sizes and layouts](../panel-sizes/): one 64x64 panel, a 128x64 display, three or four panels in a row, or two rows of two, and the second area.
@@ -38,4 +38,5 @@ You control the panel from its **device page**, a web page the panel serves itse
 - [Stocks & Crypto](../markets/): up to eight stocks, funds, indexes, and coins, on the main board or in the second area.
 - [Flight Tracker](../flights/): the planes flying near a spot you pick, on the main board or in the second area.
 - [Weather](../weather/): the weather at home, an animated radar, air quality, and the National Weather Service's warnings, on the main board or in the second area.
+- [Creator Stats](../creator-stats/): the subscriber, follower, and star counts of up to six of your own YouTube, Bluesky, Mastodon, and GitHub accounts, on the main board or in the second area.
 - [Can it run DOOM?](../arcade/): start Pulse Arcade on your M-1 and play Freedoom with an Xbox controller.

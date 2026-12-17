@@ -1,6 +1,6 @@
 ---
 title: FAQ (Apollo Automation Pulse)
-description: "Common questions about Apollo Automation Pulse: replacing WLED and going back, the offseason, using it outside, Home Assistant, how often it checks scores, running costs, favorites, the remote, updates, DOOM, and where to get support."
+description: "Common questions about Apollo Automation Pulse: replacing WLED and going back, the offseason, using it outside, Home Assistant, how often it checks scores, running costs, favorites, the remote, updates, golf and NASCAR, Creator Stats, DOOM, and where to get support."
 ---
 # FAQ (Apollo Automation Pulse)
 
@@ -78,6 +78,14 @@ If your internet plan has a data cap, **Data used** in the Device card on the de
 Yes. **Favorite teams** holds up to 16 teams from any league, in priority order. Turn on **Only today's games** to cycle through only the favorites playing today. When two favorites play at once, the panel sticks with the higher one, or alternates between them if you choose **Alternate**. See [Favorite teams](../../using/favorites/).
 
 A golf tour or a racing series can't be a favorite yet. Follow it in **My team**. See [Golf](../../using/golf/) and [Racing](../../using/racing/).
+
+## Where are the golf and NASCAR settings?
+
+Golf and NASCAR have displays of their own, which can fill the panel without changing your team. On the device page, tap **Golf** or **NASCAR** under **On the panel** at the top of Quick settings, and tap **Golf card** or **NASCAR card** under the row for their settings: the tour, and up to four golfers or drivers you follow, found by name. See [The Golf display](../../using/golf/#the-golf-display) and [The NASCAR display](../../using/racing/#the-nascar-display).
+
+## Can it show my YouTube subscribers or followers?
+
+Yes, with Creator Stats: up to six of your own YouTube, Bluesky, Mastodon, and GitHub accounts, one at a time, with their subscribers, followers, or stars. On the device page, tap **Creator Stats** under **On the panel** in Quick settings, then add your accounts in the **Creator Stats** card. Bluesky, Mastodon, and GitHub need nothing to sign up for; YouTube needs a free key of your own from Google, which the card walks you through. See [Creator Stats](../../using/creator-stats/).
 
 ## Can I use a remote?
 

@@ -1,12 +1,161 @@
 ---
 title: "Racing: Formula 1 and NASCAR Cup Series (Apollo Automation Pulse)"
-description: "Follow Formula 1 or the NASCAR Cup Series like a team: the race weekend's sessions and the latest one's order, the race winner, the next race between weekends, and a clock between seasons."
+description: "Put the NASCAR Cup Series on the panel as a display of its own and follow up to four drivers, or follow Formula 1 or NASCAR like a team: the race weekend's sessions and the latest one's order, the race winner, the next race between weekends, and a clock between seasons."
 ---
 # Racing: Formula 1 and NASCAR Cup Series (Apollo Automation Pulse)
 
-You follow a racing series the way you follow a team or a golf tour. Pick **Formula 1** or the **NASCAR Cup Series**, and the panel shows that series' race weekend: the next session and when it starts, the order of the session on track or the latest one, and the race's winner. This page describes a 128x64 display and notes where a single 64x64 panel differs. See [Panel sizes and layouts](../panel-sizes/). The names and gaps in its examples show the format, not real results.
+There are three ways to have racing on the panel:
+
+- **The NASCAR display**: the NASCAR Cup Series on a page of its own, which can fill the panel, with up to four drivers you follow wherever they run. Your team stays as it is. See [The NASCAR display](#the-nascar-display).
+- **The F1 display**, the same for Formula 1, with its circuit, weather, and championships. See [The F1 display](../f1/).
+- **A series as your team**, in **My team**, the way the rest of this page describes, with the scoreboard's ticker and Home Assistant's **Game Status**. See [Following a series](#following-a-series).
+
+## The NASCAR display
+
+The NASCAR display shows the Cup Series on the board or in the [second area](../panel-sizes/#the-second-area), whatever team you follow. During a race it shows the running order, the lap, and the drivers you follow. Between races it shows the next race with a countdown and the last winner. It needs no account, sign-up, or key.
+
+### Turning it on
+
+On the device page, at the top of **Quick settings**, the **On the panel** row has a button for each display. Tap **NASCAR**, and the panel shows it at once, with no restart. Tap **Scoreboard** to go back. **NASCAR card** under the row opens the NASCAR card and scrolls to it. **Showing** in the Panel card lists **NASCAR** too. See [Turning on the Golf display](../golf/#turning-it-on) for a picture of the row.
+
+The **NASCAR** card, after the Golf card, holds NASCAR's settings:
+
+| Setting | What it does |
+| --- | --- |
+| The line under the description | What the panel has, like "Xfinity 500: Race lap 143/500.", "Up next: NASCAR Cup Series at Miami, Sun 8:00 PM.", or "Can't reach the NASCAR scores right now. The panel keeps trying." |
+| **Show now**, **Back to Scoreboard** | Puts NASCAR on the board, or the scoreboard back. |
+| **Second area**: **Show there** | On two rows of two and three or four panels in a row: puts NASCAR in the second area while the board shows something else. |
+| **Animations** | Celebrations across the panel and a small oval where the cards leave room. See [Animations](#animations). Its **Try it** buttons play each one now. |
+| **Drivers you follow** | Up to four, each with their car number and, while they're in the race, their place, laps down, and laps led, like "#10 Ty Dillon P22 +2 laps". The × stops following them. |
+| **Find a driver** | Search by name or car number. See [Following drivers](#following-drivers). |
+
+![The NASCAR card](/assets/m1-pulse-page-nascar.png)
+
+*The NASCAR card during a race, following one driver.*
+
+The panel reads NASCAR only while the NASCAR display is on the board or in the second area. Each change shows at once.
+
+### What it shows
+
+| When | Cards |
+| --- | --- |
+| During the race | **Running order** for 20 seconds, then **Following** for 8 seconds while a driver you follow is in it. |
+| Up to 2 days after the race | **Final** for 15 seconds, then the order for 10 and Following for 8. |
+| Before the race and between races | **Next** for 15 seconds, then **Last race** for 10 seconds once the panel has seen a race end. |
+
+The small oval in the pictures below is part of the display's [animations](#animations).
+
+**Running order.** A gray band along the top with the lap, like "Lap 143/500", "White flag" with one lap to go, and "Checkered" once the race is over, and on 128 wide the race's name on the left of it, like "Martinsville". Under it six rows with the place and the last name, and on 128 wide the car number and the laps down, like "+2L". A driver you follow is in gold. When some are further back, the first of them takes the last row, with their own place, like "22". The NASCAR display leaves out caution and red-flag colors.
+
+<div class="grid" markdown>
+
+<figure markdown="span">
+![NASCAR display running order on one 64x64 panel](/assets/m1-pulse-nascar-live-64x64.webp)
+<figcaption>One panel, 64x64</figcaption>
+</figure>
+
+<figure markdown="span">
+![NASCAR display running order with a followed driver in the last row](/assets/m1-pulse-nascar-live-128x64.webp)
+<figcaption>128x64</figcaption>
+</figure>
+
+<figure markdown="span">
+![NASCAR display running order filling a 2x2 panel](/assets/m1-pulse-nascar-live-128x128.webp)
+<figcaption>Full screen, 128x128</figcaption>
+</figure>
+
+</div>
+
+*The running order during a race, the followed driver in gold. Drawn by the panel's software.*
+
+**Following.** Only the drivers you follow who are in the race, in gold, with "Following" on the left on 128 wide. The ticker has each one in full, like "#10 Dillon P22, +2 laps, started 28th", with the laps they've led.
+
+![NASCAR display Following card](/assets/m1-pulse-nascar-follow-128x64.webp)
+
+*Following, 128x64.*
+
+**Next.** "NEXT" and a countdown to the green flag, like "30:00", in amber in the last hour, then the race's name, like "Miami", its day and time, like "Today 8:00p", and the track. Between races, before ESPN lists the next one, the card comes from the series' schedule: the race's day, like "Sun", in place of the countdown, and its date in place of the time.
+
+<div class="grid" markdown>
+
+<figure markdown="span">
+![NASCAR display: the next race and its countdown](/assets/m1-pulse-nascar-next-128x64.webp)
+<figcaption>128x64</figcaption>
+</figure>
+
+<figure markdown="span">
+![NASCAR display: the next race filling a 2x2 panel](/assets/m1-pulse-nascar-next-128x128.webp)
+<figcaption>Full screen, 128x128</figcaption>
+</figure>
+
+</div>
+
+*The next race.*
+
+**Final** and **Last race.** The winner's name in big letters, like "BYRON", their car number and the laps they led, like "#24, led 362 laps", places 2 to 5 with their car numbers, and on 128 wide a checkered strip. **Last race** is the same card after the 2 days. The panel keeps the last winner until it restarts, so after a restart Last race waits for the next race to end.
+
+![NASCAR display: the final](/assets/m1-pulse-nascar-final-128x64.webp)
+
+*Final, 128x64.*
+
+**Full screen on two rows of two.** With **Full screen** on, the NASCAR display fills all four panels, 128x128. The order has 10 rows, or 8 and a gold line under them for each driver you follow, like "22 Dillon #10 +2L". Following spaces its rows out, and Next and Final use bigger letters. On three and four panels in a row, the rows stay 128 wide in the middle.
+
+The ticker has the race as on the [racing board](#during-a-session), then "Next race:" with the next one's days once known, and on Next and Last race "Last:" with the last winner. Before the panel has read anything the board says "NASCAR" and the ticker "Reading the NASCAR schedule".
+
+### Animations
+
+While NASCAR is on the main board during a race, two moments play a short pixel-art scene across the whole panel, with a caption across the top:
+
+- **A new leader.** Two cars run down the straightaway, the second drafting on the first's bumper, then it pulls out and slingshots past, under **NEW LEADER** and the driver's name.
+- **The winner.** The winning car does a burnout in a cloud of smoke beside a waving checkered flag, then confetti falls, under **WINNER!** and the driver's name.
+
+A new leader plays at most once every 90 seconds after the last one that played; the winner always plays. Each lasts 3 to just over 4 seconds, then the card comes back. The cars carry no numbers or paint schemes.
+
+<div class="grid" markdown>
+
+<figure markdown="span">
+![NASCAR new leader animation on a 128x64 panel](/assets/m1-pulse-nascar-anim-pass-128x64.gif)
+<figcaption>A new leader, 128x64</figcaption>
+</figure>
+
+<figure markdown="span">
+![NASCAR winner animation on a 128x64 panel](/assets/m1-pulse-nascar-anim-win-128x64.gif)
+<figcaption>The winner, 128x64</figcaption>
+</figure>
+
+</div>
+
+Between them, where a card leaves room, a small oval fills it with six cars drafting round, a lap every 6 seconds. It never covers words, so on a card with no room there is none.
+
+![NASCAR display Following card with the oval under it](/assets/m1-pulse-nascar-scene-128x64.gif)
+
+*The oval under the Following card, 128x64.*
+
+Nothing plays on the first read after the panel starts, after you change who you follow, after NASCAR has been off the panel, or when a read comes long after the last one. Nothing plays when NASCAR is only in the second area, in the [night hours](../brightness-and-clock/#night-hours) unless a race keeps NASCAR on the panel, while the panel is off or dim, or while the second area shows a live game or another display that's busy. In the night hours and while the panel is off or dim the oval holds still.
+
+**Animations** in the NASCAR card turns them all off, the oval too. It starts on. **Try it** under it plays each one now as a sample, its name line marked **SAMPLE**: **New leader** and **Winner**. See [The Golf and NASCAR cards](../device-page/#the-golf-and-nascar-cards).
+
+### Following drivers
+
+In the NASCAR card, type part of a name or a car number in **Find a driver**, like "dillon" or "#24". Tap a match to follow them, up to four. They show on the panel wherever they run.
+
+The search lists the drivers in ESPN's listing of the race, so it fills once the race is listed and the panel has read it: tap **Show now** first. Between races the last list stays.
+
+### In the second area
+
+On two rows of two, and three or four panels in a row, pick **NASCAR** under **Shows** in Quick settings, or tap **Show there** in the NASCAR card. On three or four panels in a row its ticker starts with an amber flag. See [The second area](../device-page/#the-second-area).
+
+### Night hours and Off or dim
+
+In the [night hours](../brightness-and-clock/#night-hours) the clock takes the NASCAR display's place, unless a race is on: then NASCAR stays up while the panel keeps reading it, through five hours from the start even when ESPN's answers are slow to come. With the **Idle display** on **Off or dim** and NASCAR on the board, the panel goes dark or dim and lights up while a race is on.
+
+### How often it reads
+
+The race as often as the [racing board](#how-often-it-updates): every 30 seconds during the race and less often between races. The series' schedule only after a race or with no race listed, then every 6 hours, or 15 minutes after a failed read. Both come from ESPN, and wait while ESPN turns the panel away. After three failed reads the ticker starts with "Can't reach ESPN right now". When your team is the NASCAR Cup Series too, one read serves both.
 
 ## Following a series
+
+You follow a racing series the way you follow a team or a golf tour. Pick **Formula 1** or the **NASCAR Cup Series**, and the panel shows that series' race weekend: the next session and when it starts, the order of the session on track or the latest one, and the race's winner. This page describes a 128x64 display and notes where a single 64x64 panel differs. See [Panel sizes and layouts](../panel-sizes/). The names and gaps in its examples show the format, not real results.
 
 On the device page, tap **Change team** and open the **Racing** tab, which holds both series. Tap **Formula 1** or **NASCAR Cup Series**. Search finds them too, by their names or by "racing". In Home Assistant, the **Team** entity has **Racing: Formula 1** and **Racing: NASCAR Cup Series** after the golf tours, before the AHL and ECHL teams.
 
@@ -88,9 +237,9 @@ ESPN lists only the race for the NASCAR Cup Series, not its practice or qualifyi
 
 ## Not there yet
 
-This first version follows a series, not a driver. Not there yet:
+A series as your team follows the series, not a driver. Not there yet:
 
-- Following one driver or team.
+- Following a driver with a series as your team. The [NASCAR display](#following-drivers) follows up to four NASCAR drivers. Following an F1 driver or team.
 - A series as a favorite. The **Racing** tab is hidden while you add a favorite. See [Favorite teams](../favorites/).
 - Racing in **Live games**. Its league buttons and the **On now** tab leave racing out.
 - Other series, like NASCAR's O'Reilly Auto Parts Series (formerly the Xfinity Series), the Truck Series, or IndyCar.

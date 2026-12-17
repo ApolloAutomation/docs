@@ -32,7 +32,7 @@ The panel always comes back on after a restart or a power cut.
 
 With the **Idle display** set to **Off or dim**, the panel also goes dark, or down to its **Dim to** level, while none of the games it follows is on, and lights up again by itself when one starts. That isn't the same as **Panel on**: the switch stays on, Home Assistant still sees the panel as on, and your Brightness setting doesn't change. Pressing **ON** on the remote doesn't light a panel that's dark this way; pick another idle display, or turn **Off or dim** back off, to see it. The remote's brighter and dimmer buttons do nothing while the panel is dark or dimmed this way, so they can't change your Brightness without you seeing it; **NIGHT** still sets your Brightness to the night level. The panel stays lit while it isn't on Wi-Fi, so you can see its screens about getting connected. See [When nothing is on: the idle display](../modes/#when-nothing-is-on-the-idle-display).
 
-With a display on the main board, that display decides what lights the panel: an F1 session, a market you listed opening, a plane nearby, or a National Weather Service warning or watch for Weather. See [F1](../f1/), [Stocks & Crypto](../markets/), [Flight Tracker](../flights/), and [Weather](../weather/).
+With a display on the main board, that display decides what lights the panel: an F1 session, a market you listed opening, a plane nearby, or a National Weather Service warning or watch for Weather, or a NASCAR race on for NASCAR. Golf and [Creator Stats](../creator-stats/) never light it. See [F1](../f1/), [Stocks & Crypto](../markets/), [Flight Tracker](../flights/), and [Weather](../weather/).
 
 With a [second area](../panel-sizes/#the-second-area), **Off or dim** darkens or dims the whole panel, and the panel lights up for the second area too while its team's game is on or its final is still up, or while a big play has it. What the board shows stays as the idle display says. Today's scores aren't read while the panel is dark or dimmed this way.
 
@@ -50,7 +50,7 @@ If you change the brightness during the night hours, on the device page, in Home
 
 ## Showing: the scoreboard, the clock, or another display
 
-**Showing** picks what the panel shows: the **Scoreboard**, a **Clock** page, or another display, [F1](../f1/), [Stocks & Crypto](../markets/), [Flight Tracker](../flights/), or [Weather](../weather/). The scoreboard is the page that follows your games; the clock page is a plain clock for when you want one. Home Assistant has the choice between the scoreboard and the clock page as **Select Page**.
+**Showing** picks what the panel shows: the **Scoreboard**, a **Clock** page, or another display, [F1](../f1/), [Stocks & Crypto](../markets/), [Flight Tracker](../flights/), [Weather](../weather/), [Golf](../golf/#the-golf-display), [NASCAR](../racing/#the-nascar-display), or [Creator Stats](../creator-stats/). The scoreboard is the page that follows your games; the clock page is a plain clock for when you want one. Home Assistant has the choice between the scoreboard and the clock page as **Select Page**.
 
 ### The off-season clock
 
