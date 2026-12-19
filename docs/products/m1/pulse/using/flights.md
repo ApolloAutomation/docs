@@ -17,6 +17,8 @@ The device page has a **Flight Tracker** card. It needs a home location before i
 3. Pick how far from home a plane can be under **Within**: 5 to 100 miles, or 5 to 150 km outside the US and UK. A new panel starts at 10 miles.
 4. Choose **Flight Tracker** under **Showing** in the Panel card, or under **Shows** for the second area.
 
+With [Rotate displays](../device-page/#rotate-displays) on, the Flight Tracker is skipped with no home location, with no planes near even at the widest distance it reads, and while it can't reach any of its sources. It reads planes just before its turn.
+
 The home is [Weather](../weather/)'s too: setting or clearing it in the Flight Tracker card or the Weather card changes both.
 
 **Planes near** shows the spot the panel has, with **Clear** to remove it. The line at the bottom of the card says what the panel is doing, like **12 planes nearby, from Flightradar24.**

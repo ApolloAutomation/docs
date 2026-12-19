@@ -13,6 +13,8 @@ description: "Up to eight stocks, funds, indexes, and coins on the panel, with t
 
 The panel keeps following your games while it shows Stocks & Crypto, and Home Assistant's Game Status and Last Play stay on them. A celebration shows only where the scoreboard is on screen.
 
+With [Rotate displays](../device-page/#rotate-displays) on, Stocks & Crypto is skipped until it has read its first prices. Its prices are read just before its turn, as often as when it's up on its own.
+
 ## What the panel shows
 
 Each symbol gets a row: its logo, where there's room, then the symbol, its price, and the day's change in percent, green when it's up, red when it's down, and white when it hasn't moved. A row goes gray when its price is more than half an hour old while its market is open: a stock nobody has traded lately, or any symbol while the panel can't get new prices. Coins trade around the clock, so theirs is always open. A symbol the panel has no price for yet shows **--**.

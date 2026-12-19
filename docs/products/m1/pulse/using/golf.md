@@ -150,6 +150,8 @@ On two rows of two, and three or four panels in a row, pick **Golf** under **Sho
 
 In the [night hours](../brightness-and-clock/#night-hours) the clock takes the Golf display's place, and Golf comes back after them. With the **Idle display** on **Off or dim** and Golf on the board, the panel stays dark or dim: no golf event wakes it.
 
+With [Rotate displays](../device-page/#rotate-displays) on, Golf is skipped until it has read a tournament, its next one, or the last winner, and at night it gets no turn.
+
 ### How often it reads
 
 The leaderboard as often as the [golf board](#how-often-it-updates): every minute during a round, every 5 minutes between rounds, and less often between tournaments. The tour's schedule only after a final or with no event listed, then every 6 hours, or 15 minutes after a failed read. Both come from ESPN, and wait while ESPN turns the panel away. After three failed reads the ticker starts with "Can't reach ESPN right now". When your team is the same tour, one read serves both.

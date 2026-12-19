@@ -83,6 +83,10 @@ A golf tour or a racing series can't be a favorite yet. Follow it in **My team**
 
 Golf and NASCAR have displays of their own, which can fill the panel without changing your team. On the device page, tap **Golf** or **NASCAR** under **On the panel** at the top of Quick settings, and tap **Golf card** or **NASCAR card** under the row for their settings: the tour, and up to four golfers or drivers you follow, found by name. See [The Golf display](../../using/golf/#the-golf-display) and [The NASCAR display](../../using/racing/#the-nascar-display).
 
+## Can the panel switch displays by itself?
+
+Yes. Turn on **Rotate displays** under **On the panel** in Quick settings, and the main board moves from one display to the next, like Weather, then F1, then the Scoreboard, 15 seconds to 5 minutes each. Every display starts ticked; one with nothing to show is skipped, a game you follow takes the panel until it's over, and tapping a display holds it for 5 minutes. Home Assistant has it as **Rotate Displays**. See [Rotate displays](../../using/device-page/#rotate-displays).
+
 ## Can it show my YouTube subscribers or followers?
 
 Yes, with Creator Stats: up to six of your own YouTube, Bluesky, Mastodon, and GitHub accounts, one at a time, with their subscribers, followers, or stars. On the device page, tap **Creator Stats** under **On the panel** in Quick settings, then add your accounts in the **Creator Stats** card. Bluesky, Mastodon, and GitHub need nothing to sign up for; YouTube needs a free key of your own from Google, which the card walks you through. See [Creator Stats](../../using/creator-stats/).
