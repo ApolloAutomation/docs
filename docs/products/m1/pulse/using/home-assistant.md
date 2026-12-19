@@ -38,7 +38,7 @@ Picking a team or a mode from Home Assistant counts as setting the panel up, the
 
 ## Not discovered? Add it by address
 
-1. Find the panel's address. The panel shows its IP address, like `192.168.1.50`, each time it starts, and when you hold its button for about 2 seconds. Its name, like `gameday-2f6a70.local` with your panel's six characters, works too.
+1. Find the panel's address. The panel shows its IP address, like `192.168.1.50`, each time it starts lit, and when you hold its button for about 2 seconds, which also turns a dark panel on. Its name, like `gameday-2f6a70.local` with your panel's six characters, works too.
 2. In Home Assistant, open **Settings → Devices & services** and press **Add integration**. Search for **ESPHome** and pick it. This button opens the same window:
 
     [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=esphome)
@@ -403,7 +403,7 @@ The panel treats your home network as trusted: Home Assistant and the device pag
 
 ### The panel shows as unavailable
 
-Home Assistant can't reach the panel. Check that it's plugged in and on your Wi-Fi: it shows its address each time it starts. Turning it off with **Power** doesn't do this, since it stays connected with its lights off.
+Home Assistant can't reach the panel. Check that it's plugged in and on your Wi-Fi: it shows its address each time it starts lit. A panel you turned off with **Power** starts dark, so hold its button for about 2 seconds to light it and see the address. Turning it off with **Power** doesn't do this, since it stays connected with its lights off.
 
 If your router gave the panel a new address, Home Assistant usually finds it again by its name within a few minutes. If it doesn't, for example because mDNS is blocked on your network, add it by its new address the way [Not discovered?](#not-discovered-add-it-by-address) describes: Home Assistant recognizes the panel and points the one it already has at the new address. Reserving the address in your router stops it changing; see [The address can change](../wifi/#the-address-can-change).
 

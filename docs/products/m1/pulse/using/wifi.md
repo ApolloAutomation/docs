@@ -86,7 +86,7 @@ To see how often it happens, look under **Diagnostics** in the Device card on th
 
 ## The panel's address
 
-The panel's device page is at its IP address, a number your router gives it, like `192.168.1.50`. The panel shows it each time it starts, with a QR code that opens it, and again when you hold the boot button for about 2 seconds. The device page shows it in the Device card under **Address**.
+The panel's device page is at its IP address, a number your router gives it, like `192.168.1.50`. The panel shows it each time it starts lit, with a QR code that opens it, and again when you hold the boot button for about 2 seconds, which also turns a dark panel on. The device page shows it in the Device card under **Address**.
 
 Every panel also has a name on your network that opens the same page, like `http://gameday-2f6a70.local` (with your panel's own six characters). Type the `http://` in front too: without it, many phone browsers run a search instead. The name never changes and is different on every panel, so two panels in one house never get mixed up. Some phones can't open `.local` addresses: use the IP address there. The device page shows the name under **Name**, and four panels in a row or two rows of two show it under the IP address.
 
