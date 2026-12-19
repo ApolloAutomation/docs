@@ -110,6 +110,8 @@ Changing the team or the mode turns a panel that's off back on, since it means s
 
     Home Assistant runs **Reset Wi-Fi**, **Factory Reset**, and **Can it run DOOM?** the moment you press them, without asking first. Home Assistant loses the panel while it's in setup, after a factory reset until you put it back on your Wi-Fi, and while the arcade runs until the panel is back on Pulse.
 
+**Can it run DOOM?** isn't only in Home Assistant: the device page's **Device** card has a **Start** button for it that asks first. See [From the device page](../arcade/#from-the-device-page).
+
 ### Diagnostic
 
 | Entity | What it shows |
