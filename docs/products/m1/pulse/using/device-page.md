@@ -125,7 +125,7 @@ The settings, in the order the page shows them:
 
 | Setting | What it does |
 | --- | --- |
-| **On the panel** (Quick settings) | A button for each display: **Scoreboard**, **F1**, **Stocks & Crypto**, **Flight Tracker**, **Weather**, **Golf**, **NASCAR**, and **Creator Stats**. A tap puts it on the panel, from the Clock page too. See [On the panel](#on-the-panel). |
+| **On the panel** (Quick settings) | A button for each display: **Scoreboard**, **F1**, **Stocks & Crypto**, **Flight Tracker**, **Weather**, **Golf**, **NASCAR**, and **Creator Stats**. A tap puts it on the panel, from the Clock page too. **Rotate displays** under it moves the board from one display to the next by itself. See [On the panel](#on-the-panel). |
 | **Panel on** (Quick settings) | Turns the panel's lights on or off. |
 | **Brightness** (Quick settings) | Panel brightness, 1 to 255. |
 | **Follow this game** (Quick settings) | Keeps the game on the board instead of moving on. Shown while there's a game to follow. See [Follow this game](#follow-this-game). |
@@ -177,7 +177,7 @@ The settings, in the order the page shows them:
 
 *The Panel card. Night hours read 22:00 and 07:00 here, as in a browser set to 24-hour time. One set to 12-hour time shows 10:00 PM and 7:00 AM.*
 
-**Showing** in the Panel card lists the other displays besides the Scoreboard and Clock pages: **F1** (the [F1 display](../f1/)), **Stocks & Crypto** (your stocks and coins, see [Stocks & Crypto](../markets/)), **Flight Tracker** (the planes near your home, see [Flight Tracker](../flights/)), **Weather** (the weather at the home you set, see [Weather](../weather/)), **Golf** and **NASCAR** (see [Golf](../golf/#the-golf-display) and [Racing](../racing/#the-nascar-display)), and **Creator Stats** (your own YouTube, Bluesky, Mastodon, and GitHub accounts, see [Creator Stats](../creator-stats/)). Pick one to put it on the main board in place of the scoreboard, and **Scoreboard** to bring the games back. The board at the top of the page keeps showing your team's game, and Home Assistant keeps following it. F1 has no settings of its own; the others' are in [The Stocks & Crypto card](#the-stocks--crypto-card), [The Flight Tracker card](#the-flight-tracker-card), [The Weather card](#the-weather-card), [The Golf and NASCAR cards](#the-golf-and-nascar-cards), and [The Creator Stats card](#the-creator-stats-card).
+**Showing** in the Panel card lists the other displays besides the Scoreboard and Clock pages: **F1** (the [F1 display](../f1/)), **Stocks & Crypto** (your stocks and coins, see [Stocks & Crypto](../markets/)), **Flight Tracker** (the planes near your home, see [Flight Tracker](../flights/)), **Weather** (the weather at the home you set, see [Weather](../weather/)), **Golf** and **NASCAR** (see [Golf](../golf/#the-golf-display) and [Racing](../racing/#the-nascar-display)), and **Creator Stats** (your own YouTube, Bluesky, Mastodon, and GitHub accounts, see [Creator Stats](../creator-stats/)). Pick one to put it on the main board in place of the scoreboard, and **Scoreboard** to bring the games back. The board at the top of the page keeps showing your team's game, and Home Assistant keeps following it. F1's one switch is in [The F1 card](#the-f1-card); the others' settings are in [The Stocks & Crypto card](#the-stocks--crypto-card), [The Flight Tracker card](#the-flight-tracker-card), [The Weather card](#the-weather-card), [The Golf and NASCAR cards](#the-golf-and-nascar-cards), and [The Creator Stats card](#the-creator-stats-card).
 
 Under **Idle display** a line says what the panel is doing about it now, like **Showing the clock, in the night hours, until a game you follow starts** or **The panel is dark until a game you follow starts**. The board at the top of the page keeps showing the game the mode follows, such as your team's next game, with that game's ticker under it, while the panel shows the idle display. Each change shows on the page at once and stays there while the panel takes it. With a display on the main board and **Off or dim** dark, the line names what lights the panel instead: **The panel is dark until an F1 session is on** for F1, **until a market you listed opens** for Stocks & Crypto, **until a plane comes near** for the Flight Tracker, **until the National Weather Service has a warning or a watch out for home** for Weather, and **until a NASCAR race is on** for NASCAR. Golf and Creator Stats never light it, and the line says so, like **The panel stays dark while Creator Stats is on the main board: nothing there lights it.**
 
@@ -200,6 +200,26 @@ Under it, **Golf card**, **NASCAR card**, and **Creator Stats card** open those 
 ![The On the panel row in Quick settings](/assets/m1-pulse-page-on-the-panel.png)
 
 *The On the panel row, with Golf on the panel.*
+
+#### Rotate displays
+
+**Rotate displays**, under the row, moves the main board from one display to the next by itself, like Weather, then F1, then the Scoreboard. The first time you turn it on, every display is ticked, so there's nothing to set up: a display with nothing to show is skipped, like the Flight Tracker before you set a home or with no planes near, Weather with no home, Creator Stats with no accounts or only errors, or F1, Stocks & Crypto, Golf, and NASCAR before their first read. A skipped display is read again every few minutes, no more often than it reads on its own, and rejoins once it has something, like planes back overhead or the internet back after an outage. If none of them has anything, the Scoreboard stays up.
+
+With the switch on, a list shows each display with a tick and a time: **15 seconds**, **30 seconds** (where each starts), **1 minute**, or **5 minutes**. Untick one to leave it out of the rotation. A note under a display says why it's left out now, like **Skipped: set your home on the Flight Tracker card.**, **Skipped: nothing to show right now.**, or **Already in the second area.**, or **Read just before its turn.** for one the panel hasn't read yet. An unticked display has no note.
+
+- **A game you follow comes first.** While it's on, and through its final and anything else that keeps the scoreboard up today, like **Follow this game** or a big play in another game, rotation stops on the Scoreboard. It picks up after the game with the display after the one it left. With the second area showing the **Scoreboard**, the game is already on the panel, so the main board keeps rotating.
+- **Fresh figures without extra reads.** Each display reads only as often as it does when it's up on its own, starting about 20 seconds before its turn (from the start of a 15-second turn), so its turn starts with fresh figures. One that hasn't read in time waits for the next lap, and displays not read yet take turns reading, so one that can't be reached doesn't hold up the rest.
+- **A tap holds a display.** Tapping a display in the row, or picking one under **Showing** or in Home Assistant, puts it up for 5 minutes, then rotation goes on. The line under the row says **Holding Weather until 3:42 PM, then rotating again.**, with **Resume now** to go on at once. A hold doesn't light a dark panel or beat the night hours' clock, and the line says so, like **Weather is picked until 3:42 PM, but the panel stays dark: Off or dim is on.**
+- **Celebrations finish.** The next display waits for a celebration or a splash on the panel to end.
+- **Night hours and Off or dim still apply.** At night only a display with something on, like an F1 session or a NASCAR race, gets a turn, and with none the clock shows. With **Off or dim**, only a display that lights the panel, like planes overhead or a weather warning, gets a turn, and with none the panel goes dark or dims as usual. The panel keeps checking the others in turn, so planes coming near still light it. **Panel on** off keeps the panel dark either way.
+- **The Scoreboard page only.** Rotation waits while the panel shows its Clock page, and for up to 30 seconds after a restart or a team change while the scoreboard reads; the line says **Rotation starts in a moment, once the scoreboard has read.**
+- Weather starts at its first screen each turn, so a short time may not reach them all; F1 carries on through its cards by the clock. Give either **1 minute** or **5 minutes** to see more of them.
+
+The line under the row says what the rotation does now, like **Rotating: Weather now, F1 next. Tap one to hold it for 5 minutes.**, **A game you follow is on, so the scoreboard stays up. Rotation picks up after it.**, **Night hours: the clock is up, and rotation picks up after them.**, **Nothing to show on the ticked displays, so the scoreboard is up.**, or, with none ticked, **No display is ticked, so the scoreboard is up.** Home Assistant has the switch as **Rotate Displays**, and what the main board shows as **Showing**. See [What you get in Home Assistant](../home-assistant/#what-you-get-in-home-assistant).
+
+![Rotate displays in Quick settings](/assets/m1-pulse-page-rotate-displays.png)
+
+*Rotate displays on, with NASCAR left out and Weather up.*
 
 ### The second area
 
@@ -275,15 +295,21 @@ The **Golf** and **NASCAR** cards come after the Panel card. They start open unt
 | **Show now** | Puts the display on the main board, and the panel back on its Scoreboard page if it's on another one. While it's there, **Back to Scoreboard** takes its place. With the **Idle display** on **Off or dim**, the line says so when the panel stays dark: golf never lights it, and NASCAR lights it while a race is on. |
 | **Second area**: **Show there** | On two rows of two, and three or four panels in a row: puts the display in the second area while the main board shows something else. The second area is part of the Scoreboard page, so the panel goes back to that page if it's on another one. |
 | **Tour** (Golf) | **PGA Tour** or **LPGA Tour**. |
-| **Animations** | A short scene across the panel when the lead changes, when a golfer you follow makes a birdie or better, and for the winner, and a small green or oval where the cards leave room. It starts on, and the hint says what it plays. **Try it** under it plays each one now on the Scoreboard page, its name line marked **SAMPLE**: **New leader**, **Birdie** (Golf), and **Winner**. A tap says **Playing on the panel**, and plays whether the switch is on or off. With **Showing** on the Clock page it says **Set Showing to Scoreboard to try it**, and while the panel is dark, **The panel is dark now, so there's nothing to see**; neither plays anything. See [Golf](../golf/#animations) and [Racing](../racing/#animations). |
+| **Animations** | A short scene across the panel when the lead changes, when a golfer you follow makes a birdie or better, for the winner, and for NASCAR's green and red flags, and a small green or the race's track where the cards leave room. It starts on, and the hint says what it plays. **Try it** under it plays each one now on the Scoreboard page, its name line marked **SAMPLE**: **New leader**, **Birdie** (Golf), **Winner**, and **Green flag** and **Red flag** (NASCAR). A tap says **Playing on the panel**, and plays whether the switch is on or off. With **Showing** on the Clock page it says **Set Showing to Scoreboard to try it**, and while the panel is dark, **The panel is dark now, so there's nothing to see**; neither plays anything. See [Golf](../golf/#animations) and [Racing](../racing/#animations). |
 | **Golfers you follow**, **Drivers you follow** | Up to four, each with where they stand while they're in the current event, like **Chanettee Wannasaen T15 -8 thru 14** or **#10 Ty Dillon P22 +2 laps**. The × stops following them. |
 | **Find a golfer**, **Find a driver** | Type part of a name, or for NASCAR a car number like **#24**, and tap a match to follow them. Accents don't matter. The list is the names in ESPN's listing for this week, which the panel reads while the display is on it, so tap **Show now** first. With four followed, the hint says **You follow 4, the most. Remove one to add another.** |
+
+NASCAR draws the race's track: beside the running order during a race, and in the free room of the other cards, with the next race's venue and a gold marker lapping it, or the final's cars parked in order. **Animations** off turns the track off too and brings back the full table on every size.
 
 A line at the bottom points to the other way, a tour or series as your team: **Change team**, then the **Golf** or **Racing** tab. See [Golf](../golf/#following-a-tour) and [Racing](../racing/#following-a-series).
 
 ![The Golf card](/assets/m1-pulse-page-golf.png)
 
 *The Golf card on the LPGA Tour, following two golfers.*
+
+## The F1 card
+
+With the F1 display on, its card on the device page has one switch, **Animations**. On, a drawing of the circuit sits beside the running order during a session, with the cars going round it in their team colors, and the start, flag changes, a new leader, and the winner each play a short scene across the panel. Off, the board shows the full table with full names and pit stops instead, on every size, and nothing plays. It starts on. **Try it** under it plays each scene now as a sample: **Lights out**, **New leader**, **Winner**, **Yellow flag**, **Red flag**, and **Green flag**, as the Golf and NASCAR cards' do. See [The F1 display](../f1/#animations).
 
 ## The Creator Stats card
 
