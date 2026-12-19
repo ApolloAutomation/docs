@@ -43,4 +43,6 @@ Buttons 1 to 4 are the first four teams in your favorites list, in order. The de
 - In **My team** or **Live games**, a button switches the panel to My team, following that favorite.
 - A button for an empty slot does nothing.
 
+With [Rotate displays](../device-page/#rotate-displays) on, a numbered button also holds the Scoreboard on the main board for 5 minutes, so you see the team you picked, then rotation goes on.
+
 To change what a button does, reorder your favorites on the device page. See [Favorite teams](../favorites/).

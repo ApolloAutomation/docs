@@ -169,6 +169,8 @@ On two rows of two, and three or four panels in a row, pick **Creator Stats** un
 
 In the [night hours](../brightness-and-clock/#night-hours) the clock takes Creator Stats' place, and the panel stops reading the counts until they end. With the **Idle display** on **Off or dim** and Creator Stats on the main board, the panel stays dark or dim: nothing on Creator Stats lights it. The card says **The panel stays dark while Creator Stats is on the main board: nothing there lights it.**
 
+With [Rotate displays](../device-page/#rotate-displays) on, Creator Stats is skipped with no accounts, or while every account has an error, like a missing YouTube key. Its counts are read on their own schedule, so the rotation never reads GitHub or YouTube more often.
+
 ## Privacy
 
 The panel reads only the counts of the accounts you list, from each service's public interface, and sends each service only the account it asks about and the panel's software name and version:

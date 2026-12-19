@@ -227,6 +227,8 @@ While the main board shows one of these (**Showing** in the Panel card), **Shows
 
 *Game details in a 128x64 second area, drawn with the made-up HOME and AWAY sample game.*
 
+With [Rotate displays](../device-page/#rotate-displays) on, the second area's own display never takes a turn on the main board, and with the second area on the **Scoreboard**, a game you follow shows there while the main board keeps rotating. With **Full screen** on, the Scoreboard gets no turn of its own, since each turn would change the layout and read the second area again; a game you follow still takes the panel, and the Scoreboard shows when no display has anything.
+
 **Full screen.** Under **Shows**, a **Full screen** switch lets F1, Stocks & Crypto, the Flight Tracker, or Weather take the whole panel when it's the one picked under **Showing**, instead of sharing it with the second area. It starts off, so nothing changes until you turn it on.
 
 | Arrangement | With Full screen on and a display under Showing |

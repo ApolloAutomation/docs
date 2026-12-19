@@ -52,6 +52,8 @@ If you change the brightness during the night hours, on the device page, in Home
 
 **Showing** picks what the panel shows: the **Scoreboard**, a **Clock** page, or another display, [F1](../f1/), [Stocks & Crypto](../markets/), [Flight Tracker](../flights/), [Weather](../weather/), [Golf](../golf/#the-golf-display), [NASCAR](../racing/#the-nascar-display), or [Creator Stats](../creator-stats/). The scoreboard is the page that follows your games; the clock page is a plain clock for when you want one. Home Assistant has the choice between the scoreboard and the clock page as **Select Page**.
 
+With **Rotate displays** on, under **On the panel** in Quick settings, the main board moves from one display to the next by itself. The night hours and **Off or dim** still decide what shows: at night a display gets its turn only while it has something on, like an F1 session, and the clock shows otherwise; with **Off or dim**, only a display that lights the panel gets a turn, and with none the panel goes dark or dims as before. Home Assistant's **Showing** says which display the main board shows, changing with each turn, and picking one there puts it up; it shows on the panel while **Select Page** is **Scoreboard**. See [Rotate displays](../device-page/#rotate-displays).
+
 ### The off-season clock
 
 Separate from the Clock page, the scoreboard shows a clock of its own when there's no game to follow, so the panel isn't stuck on "No upcoming game" for months between seasons:
