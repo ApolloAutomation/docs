@@ -399,6 +399,8 @@ Under them: the **Firmware** box, the **Install updates automatically** and **Fo
 - **Reboot** restarts the panel. The page says it's restarting and reconnects when the panel is back.
 - **Reset Wi-Fi** and **Factory reset** restart the panel into setup, so the page can't follow it. See [The boot button and resets](../buttons-and-resets/).
 
+Just above **Restart and reset**, **Pulse Arcade** has a **Start** button beside **Can it run DOOM?**. It asks you to confirm first, then starts Pulse Arcade, the same as the button in Home Assistant, and the page says it's starting. While the arcade runs, this page can't reach the panel; it comes back by itself when Pulse does. See [Can it run DOOM?](../arcade/#from-the-device-page).
+
 When an update is out, or one [didn't take](../updates/#an-update-that-didnt-take), the card opens by itself with the **Install** button in sight, unless you've opened or folded it yourself in that browser. While it's folded, the words beside **Device** say what needs you in it, in place of what it holds: **Update available** and the version, **Update didn't take**, **Installing** and the version, or **Weak signal**.
 
 ![The Firmware box with an update ready](/assets/m1-pulse-page-firmware.png)
