@@ -1,8 +1,18 @@
 ---
 title: FAQ (Apollo Automation Pulse)
-description: "Common questions about Apollo Automation Pulse: replacing WLED and going back, the offseason, using it outside, Home Assistant, how often it checks scores, running costs, favorites, the remote, updates, golf and NASCAR, Creator Stats, DOOM, and where to get support."
+description: "Common questions about Apollo Automation Pulse: its old name, replacing WLED and going back, the offseason, using it outside, Home Assistant, how often it checks scores, running costs, favorites, the remote, updates, golf and NASCAR, Creator Stats, DOOM, and where to get support."
 ---
 # FAQ (Apollo Automation Pulse)
+
+## Is Apollo Automation Pulse the Game Day Scoreboard?
+
+Yes. Apollo Automation Pulse used to be called Game Day Scoreboard. It's the same firmware, with the same settings, and it updates the same way. In the Apollo installer it's the choice **Apollo Automation Pulse (formerly Game Day Scoreboard, Rev6 only)**. Its address is still `gameday-2f6a70.local`, with your panel's six characters, and Home Assistant and the small line under the device page's heading list it as **Apollo Automation Pulse** with those six characters, like `Apollo Automation Pulse 2f6a70`. When a panel updates from the old name, Home Assistant renames it unless you renamed it yourself, and its entity ids stay the same, so your automations and dashboards keep working. A panel that hasn't updated yet still shows `Game Day Scoreboard 2f6a70` until it updates.
+
+The panel, its hotspot, and the device page's browser tab shorten the name to Apollo Pulse: the start-up and setup screens say **APOLLO PULSE**, the hotspot is `Apollo Pulse 2f6a70`, and the tab says `Apollo Pulse 2f6a70`. The device page's heading says **Apollo Automation Pulse**.
+
+![Start-up screen with Apollo and the progress bar](/assets/m1-pulse-startup-128x64.webp)
+
+*The start-up screen, 128x64. Drawn by the panel's software.*
 
 ## Does it replace WLED?
 
