@@ -56,7 +56,7 @@ Home Assistant sorts the panel's entities into four groups on its device page.
 
 | Entity | What it does |
 | --- | --- |
-| **Power** | Turns the panel's lights off and on. The panel keeps following the game while it's off, and always comes back on after a restart or a power cut. |
+| **Power** | Turns the panel's lights off and on. The panel keeps following the game while it's off, and stays off through a restart, an update, or a crash when you turned it off. Plugging the panel in, or the power coming back after a cut, turns it back on. See [Panel on](../brightness-and-clock/#turning-the-panel-off-and-on). |
 | **Brightness** | 1 (dimmest) to 255 (brightest). A new panel starts at 128. |
 | **Team** | The team the panel follows in My team, like `NFL: Kansas City Chiefs`. Every league is in it except men's college basketball and minor league baseball, whose lists would make it too long; pick those teams on the device page. The golf tours (**Golf: PGA Tour**, **Golf: LPGA Tour**) come after the NHL teams, then the racing series (**Racing: Formula 1**, **Racing: NASCAR Cup Series**), and the AHL and ECHL teams at the end, like `AHL: Syracuse Crunch`. |
 | **Mode** | **My team**, **Favorite teams**, or **Live games**, plus the older **Live NFL**, **Live college**, and **Live anything**. See [Modes](../modes/). |
@@ -189,7 +189,7 @@ Each example is a whole automation. In Home Assistant, open **Settings → Autom
 
 ### Turn the panel off at bedtime and on in the morning
 
-The panel comes back on after any restart, an overnight update included, so the second trigger turns it off again if that happens in the night.
+A panel you turned off stays off through a restart or an update, but the power coming back after a cut turns it on, so the second trigger turns it off again if that happens in the night.
 
 ```yaml
 alias: Panel off at night

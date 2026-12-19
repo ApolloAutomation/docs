@@ -48,7 +48,7 @@ Once the panel is on your Wi-Fi, it shows its IP address and a QR code that open
 
 ## Why did the panel's address change?
 
-Your router hands out the panel's IP address, and most routers can give it a different one, usually after a power cut or a router restart. The panel shows its current address each time it starts, and when you hold its button for about 2 seconds. To keep it the same, reserve the address for the panel in your router's settings. See [The address can change](../../using/wifi/#the-address-can-change).
+Your router hands out the panel's IP address, and most routers can give it a different one, usually after a power cut or a router restart. The panel shows its current address each time it starts lit, and when you hold its button for about 2 seconds. To keep it the same, reserve the address for the panel in your router's settings. See [The address can change](../../using/wifi/#the-address-can-change).
 
 ## Does it need Home Assistant?
 

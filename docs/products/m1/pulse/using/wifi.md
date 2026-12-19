@@ -120,7 +120,9 @@ To find the IP address:
 
 ### The address can change
 
-Most routers hand out addresses that can change, usually after a power cut or a router restart, so a bookmark to `http://192.168.1.50` can stop working one day. The panel shows its current address each time it starts and whenever you hold its button for about 2 seconds, so you can always read the new one. If you turned off **Show the address when the panel starts**, the panel still shows its address once after a restart when it has changed.
+Most routers hand out addresses that can change, usually after a power cut or a router restart, so a bookmark to `http://192.168.1.50` can stop working one day. The panel shows its current address each time it starts lit and whenever you hold its button for about 2 seconds, so you can always read the new one. If you turned off **Show the address when the panel starts**, the panel still shows its address once after a restart when it has changed.
+
+A panel you turned off with **Panel on** stays dark when it restarts, so it shows no address then. A changed address waits and shows the next time the panel starts lit. To see it now, hold the button for about 2 seconds, which turns the panel on.
 
 To keep the address the same, reserve it for the panel in your router's settings. Routers call this an address reservation, a DHCP reservation, or a fixed IP; look for the panel listed by its name, like `gameday-2f6a70`. The `.local` name never changes, on phones and computers that can open it.
 
