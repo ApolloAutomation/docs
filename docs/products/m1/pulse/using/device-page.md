@@ -394,7 +394,7 @@ The Device card has the buttons and the details about the panel itself. It start
 - **Refresh scores** reads your team again right away. Use it when the board looks wrong, for example after a game moved.
 - **Check for updates** asks the update server now. See [Firmware updates](../updates/).
 
-Under them: the **Firmware** box, the **Install updates automatically** and **Follow beta** switches, the Wi-Fi networks list, the panel's **Address** and **Name**, and **Diagnostics**. Under **Address**, a note says your router can give the panel a new address, that the panel shows it each time it starts and when you hold its button, and that reserving it in your router keeps it the same; see [The address can change](../wifi/#the-address-can-change). At the very bottom, under **Restart and reset**, sit the buttons that restart the panel. Each of them asks you to confirm first:
+Under them: the **Firmware** box, the **Install updates automatically** and **Follow beta** switches, the Wi-Fi networks list, the panel's **Address** and **Name**, and **Diagnostics**. Under **Address**, a note says your router can give the panel a new address, that the panel shows it each time it starts lit and when you hold its button, and that reserving it in your router keeps it the same; see [The address can change](../wifi/#the-address-can-change). At the very bottom, under **Restart and reset**, sit the buttons that restart the panel. Each of them asks you to confirm first:
 
 - **Reboot** restarts the panel. The page says it's restarting and reconnects when the panel is back.
 - **Reset Wi-Fi** and **Factory reset** restart the panel into setup, so the page can't follow it. See [The boot button and resets](../buttons-and-resets/).

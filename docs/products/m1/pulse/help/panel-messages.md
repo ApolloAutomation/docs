@@ -267,7 +267,7 @@ If the whole panel lights red, green, blue, and white in turn, then a white line
 
 ## During an update
 
-While an update installs, the panel says **Updating**, **Keep it plugged in**, and **Back in a minute** (on a single 64x64 panel, **Updating**, **Keep it plugged in**). Leave it powered. It restarts on the new version and comes back on its start-up screen, or goes back to what it was showing if the install doesn't go through. The device page shows how the update is going, and a bar at its top with **Install** whenever an update is out. See [Updates](../../using/updates/).
+While an update installs, the panel says **Updating**, **Keep it plugged in**, and **Back in a minute** (on a single 64x64 panel, **Updating**, **Keep it plugged in**). Leave it powered. It restarts on the new version and comes back on its start-up screen (it stays dark if you turned it off with **Panel on**), or goes back to what it was showing if the install doesn't go through. The device page shows how the update is going, and a bar at its top with **Install** whenever an update is out. See [Updates](../../using/updates/).
 
 <div class="grid" markdown>
 

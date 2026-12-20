@@ -86,7 +86,7 @@ To see how often it happens, look under **Diagnostics** in the Device card on th
 
 ## The panel's address
 
-The panel's device page is at its IP address, a number your router gives it, like `192.168.1.50`. The panel shows it each time it starts, with a QR code that opens it, and again when you hold the boot button for about 2 seconds. The device page shows it in the Device card under **Address**.
+The panel's device page is at its IP address, a number your router gives it, like `192.168.1.50`. The panel shows it each time it starts lit, with a QR code that opens it, and again when you hold the boot button for about 2 seconds, which also turns a dark panel on. The device page shows it in the Device card under **Address**.
 
 Every panel also has a name on your network that opens the same page, like `http://gameday-2f6a70.local` (with your panel's own six characters). Type the `http://` in front too: without it, many phone browsers run a search instead. The name never changes and is different on every panel, so two panels in one house never get mixed up. Some phones can't open `.local` addresses: use the IP address there. The device page shows the name under **Name**, and four panels in a row or two rows of two show it under the IP address.
 
@@ -120,7 +120,9 @@ To find the IP address:
 
 ### The address can change
 
-Most routers hand out addresses that can change, usually after a power cut or a router restart, so a bookmark to `http://192.168.1.50` can stop working one day. The panel shows its current address each time it starts and whenever you hold its button for about 2 seconds, so you can always read the new one. If you turned off **Show the address when the panel starts**, the panel still shows its address once after a restart when it has changed.
+Most routers hand out addresses that can change, usually after a power cut or a router restart, so a bookmark to `http://192.168.1.50` can stop working one day. The panel shows its current address each time it starts lit and whenever you hold its button for about 2 seconds, so you can always read the new one. If you turned off **Show the address when the panel starts**, the panel still shows its address once after a restart when it has changed.
+
+A panel you turned off with **Panel on** stays dark when it restarts, so it shows no address then. A changed address waits and shows the next time the panel starts lit. To see it now, hold the button for about 2 seconds, which turns the panel on.
 
 To keep the address the same, reserve it for the panel in your router's settings. Routers call this an address reservation, a DHCP reservation, or a fixed IP; look for the panel listed by its name, like `gameday-2f6a70`. The `.local` name never changes, on phones and computers that can open it.
 

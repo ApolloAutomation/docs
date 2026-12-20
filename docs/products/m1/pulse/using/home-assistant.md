@@ -38,7 +38,7 @@ Picking a team or a mode from Home Assistant counts as setting the panel up, the
 
 ## Not discovered? Add it by address
 
-1. Find the panel's address. The panel shows its IP address, like `192.168.1.50`, each time it starts, and when you hold its button for about 2 seconds. Its name, like `gameday-2f6a70.local` with your panel's six characters, works too.
+1. Find the panel's address. The panel shows its IP address, like `192.168.1.50`, each time it starts lit, and when you hold its button for about 2 seconds, which also turns a dark panel on. Its name, like `gameday-2f6a70.local` with your panel's six characters, works too.
 2. In Home Assistant, open **Settings → Devices & services** and press **Add integration**. Search for **ESPHome** and pick it. This button opens the same window:
 
     [![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=esphome)
@@ -56,7 +56,7 @@ Home Assistant sorts the panel's entities into four groups on its device page.
 
 | Entity | What it does |
 | --- | --- |
-| **Power** | Turns the panel's lights off and on. The panel keeps following the game while it's off, and always comes back on after a restart or a power cut. |
+| **Power** | Turns the panel's lights off and on. The panel keeps following the game while it's off, and stays off through a restart, an update, or a crash when you turned it off. Plugging the panel in, or the power coming back after a cut, turns it back on. See [Panel on](../brightness-and-clock/#turning-the-panel-off-and-on). |
 | **Brightness** | 1 (dimmest) to 255 (brightest). A new panel starts at 128. |
 | **Team** | The team the panel follows in My team, like `NFL: Kansas City Chiefs`. Every league is in it except men's college basketball and minor league baseball, whose lists would make it too long; pick those teams on the device page. The golf tours (**Golf: PGA Tour**, **Golf: LPGA Tour**) come after the NHL teams, then the racing series (**Racing: Formula 1**, **Racing: NASCAR Cup Series**), and the AHL and ECHL teams at the end, like `AHL: Syracuse Crunch`. |
 | **Mode** | **My team**, **Favorite teams**, or **Live games**, plus the older **Live NFL**, **Live college**, and **Live anything**. See [Modes](../modes/). |
@@ -189,7 +189,7 @@ Each example is a whole automation. In Home Assistant, open **Settings → Autom
 
 ### Turn the panel off at bedtime and on in the morning
 
-The panel comes back on after any restart, an overnight update included, so the second trigger turns it off again if that happens in the night.
+A panel you turned off stays off through a restart or an update, but the power coming back after a cut turns it on, so the second trigger turns it off again if that happens in the night.
 
 ```yaml
 alias: Panel off at night
@@ -403,7 +403,7 @@ The panel treats your home network as trusted: Home Assistant and the device pag
 
 ### The panel shows as unavailable
 
-Home Assistant can't reach the panel. Check that it's plugged in and on your Wi-Fi: it shows its address each time it starts. Turning it off with **Power** doesn't do this, since it stays connected with its lights off.
+Home Assistant can't reach the panel. Check that it's plugged in and on your Wi-Fi: it shows its address each time it starts lit. A panel you turned off with **Power** starts dark, so hold its button for about 2 seconds to light it and see the address. Turning it off with **Power** doesn't do this, since it stays connected with its lights off.
 
 If your router gave the panel a new address, Home Assistant usually finds it again by its name within a few minutes. If it doesn't, for example because mDNS is blocked on your network, add it by its new address the way [Not discovered?](#not-discovered-add-it-by-address) describes: Home Assistant recognizes the panel and points the one it already has at the new address. Reserving the address in your router stops it changing; see [The address can change](../wifi/#the-address-can-change).
 
