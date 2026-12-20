@@ -45,7 +45,15 @@ The panel reads NASCAR only while the NASCAR display is on the board or in the s
 
 The track in the pictures below is part of the display's [animations](#animations).
 
-**Running order.** The top row is a green band that lights up from the left as the laps go by, with the lap on the right, like "Lap 143/500", "White flag" with one lap to go, and, 128 wide and up, the race's name on the left, like "Martinsville". Once the race is over it shows a checkered flag. Each row has a short bar at the left in its car's maker color (Chevrolet gold, Ford blue, Toyota red), then the place and the last name, and where there's room the car number and the laps down, like "+2L". A driver you follow is in gold. When some are further back, the first of them takes the last row, with their own place, like "22". ESPN doesn't say when NASCAR is under caution, so the band has no caution color.
+**Running order.** The top row is a green band that lights up from the left as the laps go by, with the lap on the right, like "Lap 143/500", "White flag" with one lap to go, and, 128 wide and up, the race's name on the left, like "Martinsville". Once the race is over it shows a checkered flag. Each row has a short bar at the left in its car's maker color (Chevrolet gold, Ford blue, Toyota red), then the place and the last name, and where there's room the car number and the laps down, like "+2L". A driver you follow is in gold. When some are further back, the first of them takes the last row, with their own place, like "22".
+
+**Cautions.** Under caution the band turns yellow with "Caution" and the lap, like "Caution L143". Where the lap would cut the race's name short, as for Martinsville on 128x64, and on one 64x64 panel, it shows just "Caution". The cars on the track run nose to tail behind the leader at half speed, with the start line blinking yellow. When the race goes green again the band does too. A red flag turns the band red with "Red flag". The Following card's track does the same, and the ticker says "yellow flag".
+
+ESPN doesn't send NASCAR's flag, so this comes from NASCAR's own live timing feed, on the same NASCAR website the car number badges come from, with no account or key. While a race is on, the panel reads only the first part of that feed, the flag and the lap, every 30 seconds between ESPN's reads. It takes the flag only when NASCAR's lap and race length match the race ESPN shows, so another series' race on the feed isn't taken for the Cup race. When NASCAR's feed can't be reached, the panel asks less often, up to every 8 minutes, and after about 3 minutes without word from it the band goes back to the lap, even while ESPN isn't answering either. The caution has not yet been seen through a live race, so the first races may show some quirks.
+
+![NASCAR running order under caution, the band yellow and the cars nose to tail](/assets/m1-pulse-nascar-caution-128x64.png)
+
+*Under caution, 128x64: just "Caution", so "Martinsville" fits. Drawn by the panel's software.*
 
 **The track beside the order.** During a race a drawing of the race's track sits beside the running order: its banked asphalt, the outside wall, the apron, a checkered start line, and on bigger layouts pit road and the stands. The leading ten cars go round it in order, each colored by its maker. The leader is outlined white, and a driver you follow in gold, blinking. A followed driver outside the top ten takes the last car on the track, as they take the last row. The cars show the order, not where each car really is: ESPN sends no gaps for NASCAR, so the leader runs a little clear, then a pack, then the rest. In the night hours and while the panel is off or dim they hold still behind the start line, and after the race they park there in finishing order. On a small track only as many cars as fit in half a lap are drawn.
 
@@ -124,22 +132,23 @@ The ticker has the race as on the [racing board](#during-a-session), then "Next 
 While NASCAR is on the main board during a race, these moments play a short pixel-art scene across the whole panel, with a caption across the top:
 
 - **The start.** A green flag waves as the race starts, under **GREEN FLAG** and the leader's name.
-- **A red flag.** A red flag waves when ESPN says the race is stopped after it started, under **RED FLAG** and the lap, then the green flag again with the lap when it restarts. A rain delay before the start plays no red flag; the green flag waits for the start.
+- **A caution.** A yellow flag waves when NASCAR's own timing says the race is under caution, under **CAUTION** and the lap, and the green flag waves with the lap when racing resumes. See [Cautions](#what-it-shows) for where the flag comes from.
+- **A red flag.** A red flag waves when ESPN says the race is stopped after it started, or when NASCAR's own timing shows a red flag, even before ESPN says so, under **RED FLAG** and the lap, then the green flag again with the lap when it restarts. A rain delay before the start plays no red flag; the green flag waits for the start.
 - **A new leader.** Two cars run down the straightaway, the second drafting on the first's bumper, then it pulls out and slingshots past, under **NEW LEADER** and the driver's name.
-- **The winner.** The winning car does a burnout in a cloud of smoke beside a waving checkered flag, then confetti falls, under **WINNER!** and the driver's name.
+- **The winner.** Seen from above, the winning car drives onto the frontstretch by the checkered start line and spins two and a half donuts in place, in its maker's color. Its rear tires lay curved black rubber on the asphalt and throw up a cloud of white tire smoke that swirls and drifts away. Then the car stops, the rings of rubber stay, and confetti falls, under **WINNER!** and the driver's name. It lasts just over 4 seconds, on every panel size. F1's winner keeps its [burnout](../f1/#animations).
 
-A new leader plays at most once every 90 seconds after the last one that played, and a green flag at most once every 90 seconds; a red flag and the winner always play. Each lasts 3 to just over 4 seconds, then the card comes back. The new leader's car and the winner's car are drawn in their maker's color: Chevrolet gold, Ford blue, Toyota red. They carry no numbers or paint schemes. ESPN doesn't say when NASCAR is under caution, so there's no caution scene during a race.
+A new leader plays at most once every 90 seconds after the last one that played, and a yellow or a green flag at most once every 90 seconds, so a green flag that comes soon after a caution doesn't play, though the band still goes back to green. A red flag and the winner always play. When a race ends under caution or a red flag, no green flag waves at the finish. Nothing plays when NASCAR's timing first comes in, after it has been out of reach for about 3 minutes or more, or when it starts on a different race. Each scene lasts 3 to just over 4 seconds, then the card comes back. The new leader's car and the winner's car are drawn in their maker's color: Chevrolet gold, Ford blue, Toyota red. They carry no numbers or paint schemes.
 
 <div class="grid" markdown>
 
 <figure markdown="span">
-![NASCAR new leader animation on a 128x64 panel](/assets/m1-pulse-nascar-anim-pass-128x64.gif)
-<figcaption>A new leader, 128x64</figcaption>
+![NASCAR winner doing donuts in tire smoke on a 128x64 panel](/assets/m1-pulse-nascar-anim-win-128x64.gif)
+<figcaption>The winner's donuts, 128x64</figcaption>
 </figure>
 
 <figure markdown="span">
-![NASCAR winner animation on a 128x64 panel](/assets/m1-pulse-nascar-anim-win-128x64.gif)
-<figcaption>The winner, 128x64</figcaption>
+![NASCAR new leader animation on a 128x64 panel](/assets/m1-pulse-nascar-anim-pass-128x64.gif)
+<figcaption>A new leader, 128x64</figcaption>
 </figure>
 
 </div>
@@ -152,7 +161,7 @@ Between them, where a card leaves room, the race's track fills it, with the cars
 
 Nothing plays on the first read after the panel starts, after you change who you follow, after NASCAR has been off the panel, or when a read comes long after the last one. Nothing plays when NASCAR is only in the second area, in the [night hours](../brightness-and-clock/#night-hours) unless a race keeps NASCAR on the panel, while the panel is off or dim, or while the second area shows a live game or another display that's busy. In the night hours and while the panel is off or dim the cars on the track hold still.
 
-**Animations** in the NASCAR card turns them all off, the track too, and brings back the full table. It starts on. **Try it** under it plays each one now as a sample, its name line marked **SAMPLE**: **New leader**, **Winner**, **Green flag**, and **Red flag**. See [The Golf and NASCAR cards](../device-page/#the-golf-and-nascar-cards).
+**Animations** in the NASCAR card turns them all off, the track too, and brings back the full table. It starts on. **Try it** under it plays each one now as a sample, its name line marked **SAMPLE**: **New leader**, **Winner**, **Yellow flag**, **Green flag**, and **Red flag**. **Yellow flag** is the caution scene, under **CAUTION**. See [The Golf and NASCAR cards](../device-page/#the-golf-and-nascar-cards).
 
 ### Following drivers
 
@@ -173,6 +182,8 @@ With [Rotate displays](../device-page/#rotate-displays) on, NASCAR is skipped un
 ### How often it reads
 
 The race as often as the [racing board](#how-often-it-updates): every 30 seconds during the race and less often between races. The series' schedule only after a race or with no race listed, then every 6 hours, or 15 minutes after a failed read. Both come from ESPN, and wait while ESPN turns the panel away. After three failed reads the ticker starts with "Can't reach ESPN right now". When your team is the NASCAR Cup Series too, one read serves both.
+
+During a race the panel also reads the flag from NASCAR's own live timing every 30 seconds, a few hundred bytes each time, and only while ESPN shows the race running. See [Cautions](#what-it-shows).
 
 ## Following a series
 
