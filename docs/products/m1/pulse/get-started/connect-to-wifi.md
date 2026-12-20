@@ -202,7 +202,7 @@ A new panel keeps its address up for 45 seconds, or until you pick a team. Misse
 
 Once the address goes, or straight away over a live game, the ticker starts with the panel's IP address and `.local` name for 30 seconds, like **Open 192.168.1.50 | gameday-2f6a70.local**. Both open the device page from a phone or computer on the same Wi-Fi; use the IP address if your phone won't open the `.local` one.
 
-Your router hands out the IP address, and it can change. The panel shows the one it has each time it starts. See [The address can change](../../using/wifi/#the-address-can-change).
+Your router hands out the IP address, and it can change. The panel shows the one it has each time it starts lit, or when you hold its button for about 2 seconds. See [The address can change](../../using/wifi/#the-address-can-change).
 
 !!! tip
 

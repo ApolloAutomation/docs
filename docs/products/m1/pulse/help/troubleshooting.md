@@ -55,7 +55,7 @@ Joined, but no page opened? See [The setup page doesn't open](#the-setup-page-do
 
 ## The device page won't open
 
-Point your phone's camera at the QR code the panel shows each time it starts. It opens the device page by IP address, which works on phones that won't open `.local` names. Your phone has to be on the same Wi-Fi network as the panel. Or type its IP address into a browser, like `192.168.1.50`, or its name with `http://` in front, like `http://gameday-2f6a70.local`. If you don't have either, hold the button on the controller for about 2 seconds and the panel shows its address and the code for 20 seconds.
+Point your phone's camera at the QR code the panel shows each time it starts lit. It opens the device page by IP address, which works on phones that won't open `.local` names. Your phone has to be on the same Wi-Fi network as the panel. Or type its IP address into a browser, like `192.168.1.50`, or its name with `http://` in front, like `http://gameday-2f6a70.local`. If you don't have either, hold the button on the controller for about 2 seconds and the panel shows its address and the code for 20 seconds.
 
 ![The address shown while the button is pressed](/assets/m1-pulse-button-address-128x64.webp)
 
