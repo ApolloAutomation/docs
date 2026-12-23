@@ -51,7 +51,7 @@ No **Setup required** on your CAST PRO-1? It's already set up, so go on to the n
 
 <!-- TODO image: /assets/cast-pro-1-sendspin-source.webp | alt: Music Assistant Browse page showing the Sendspin Source for the CAST PRO-1 -->
 
-Your source now plays until you stop it in Music Assistant. It plays on one player at a time, so picking it on another player moves it there. Start and stop it from Music Assistant each time, or have it [start on its own](#start-it-automatically). On your CAST PRO-1's own player, it's also in the **Select source** menu. No **Sendspin Source** in **Browse**? See [Troubleshooting](#troubleshooting).
+Your source now plays until you stop it in Music Assistant. It plays on one player or one group at a time. Pick a group, and it plays on every speaker in that group, in sync. Pick a different player or group, and it moves there instead of adding to it. Start and stop it from Music Assistant each time, or have it [start on its own](#start-it-automatically). On your CAST PRO-1's own player, it's also in the **Select source** menu. No **Sendspin Source** in **Browse**? See [Troubleshooting](#troubleshooting).
 
 !!! tip "See a Line In switch?"
 
@@ -73,7 +73,7 @@ With **Line In Signal Detection** on, your CAST PRO-1 listens to its Analog In a
 
 [![Open your Home Assistant instance and show an integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=esphome)
 
-To hear it on a different player, go to **Settings → Players** in Music Assistant, open your CAST PRO-1's settings, and change **Automatically play line-in on**.
+To hear it on a different player or a group, go to **Settings → Players** in Music Assistant, open your CAST PRO-1's settings, and change **Automatically play line-in on**. Pick a group there, and your source starts on every speaker in that group.
 
 A few things to know:
 
@@ -123,7 +123,7 @@ Changing it restarts your CAST PRO-1, which stops anything playing on it.
 
 - Check your CAST PRO-1 is on firmware 26.12.5.4 or newer, and **Line In Signal Detection** is on.
 - Stop anything else playing on your CAST PRO-1. It only listens while idle.
-- In Music Assistant, check **Automatically play line-in on** in your CAST PRO-1's player settings.
+- In Music Assistant, check **Automatically play line-in on** in your CAST PRO-1's player settings. It should be set to the player or group you want to hear it on, not **Off**.
 - For a quiet source, lower the threshold. See [Adjust the signal threshold](#adjust-the-signal-threshold).
 
 **Choppy audio**
