@@ -3,3 +3,5 @@
 --8<-- "_snippets/bluetooth-proxy/msr-2.md"
 
 --8<-- "_snippets/bluetooth-proxy/method1-finish.md"
+
+--8<-- "_snippets/bluetooth-proxy/switch-after-install.md"

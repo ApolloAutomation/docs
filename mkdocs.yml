@@ -287,6 +287,7 @@ nav:
           - Additional Info:
             - Sensor Definitions: products/cast1/setup/sensor-definitions.md
             - ESPHome Device Builder: products/cast1/additional-info/esphome-device-builder.md
+            - Bluetooth Proxy: products/cast1/additional-info/bluetooth-proxy.md
           - Addons:
             - Ethernet Module: products/cast1/addons/ethernet-module.md
           - Examples:
@@ -305,6 +306,7 @@ nav:
             - Sensor Definitions: products/castpro1/setup/sensor-definitions.md
             - ESPHome Device Builder: products/castpro1/additional-info/esphome-device-builder.md
             - Analog In (Line In): products/castpro1/additional-info/analog-in.md
+            - Bluetooth Proxy: products/castpro1/additional-info/bluetooth-proxy.md
           - Examples:
             - LED Strip: products/castpro1/examples/led-strip.md
             - TTS and Announcements: products/castpro1/examples/tts-announcements.md
@@ -482,6 +484,7 @@ nav:
               - Getting Started: products/h3/setup/getting-started.md
               - Additional Info:
                 - How To Wake Up Your Sensor: products/h3/battery-sensors/wake-up-battery-sensor.md
+                - Bluetooth Proxy: products/h3/additional-info/bluetooth-proxy.md
               - Examples:
                 - Holiday Songs: products/h3/examples/holiday-songs.md
               - Troubleshooting:

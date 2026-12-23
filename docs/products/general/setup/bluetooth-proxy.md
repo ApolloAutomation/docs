@@ -6,6 +6,10 @@ description: Tutorial for how to turn your Apollo device into a BLE proxy!
 
 --8<-- "_snippets/bluetooth-proxy/intro.md"
 
+!!! tip "Check for a Bluetooth Proxy switch first"
+
+    The AIR-1, MSR-1, MSR-2, CAST-1, CAST PRO-1, H-3, and NFC-1 firmware already includes the Bluetooth proxy. Open your device under **Settings → Devices & services → ESPHome** and look for **Bluetooth Proxy** under **Configuration**. If it's there, turn it on and you're done, with nothing to flash. Each device's own Bluetooth proxy page has the steps: [AIR-1](../../../air1/additional-info/bluetooth-proxy/), [MSR-1](../../../msr1/additional-info/bluetooth-proxy/), [MSR-2](../../../msr2/additional-info/bluetooth-proxy/), [CAST-1](../../../cast1/additional-info/bluetooth-proxy/), [CAST PRO-1](../../../castpro1/additional-info/bluetooth-proxy/), [H-3](../../../h3/additional-info/bluetooth-proxy/), and [NFC-1](../../../nfc1/additional-info/bluetooth-proxy/).
+
 ## Method 1: Switch to \_BLE.yaml firmware
 
 Select your product below to see the full walkthrough.
