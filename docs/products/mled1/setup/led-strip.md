@@ -30,11 +30,21 @@ Common strips that fit: WS2812B, WS2811 (5V), SK6812 RGB, and SK6812 RGBW.
 
 1\. Find your strip's three wires: 5V, data, and ground. The data wire is often labeled **DIN** or **DI**. Use the end of the strip where the arrows point away from you.
 
-2\. Push each wire into its matching terminal on the MLED-1's WAGO connector. The terminals are labeled on the board.
+2\. Match each wire to its hole on the MLED-1's WAGO connector. The case marks them **5V**, **IO13** (data), and **GND**, and the holes sit in the slot beside the push buttons.
 
-<!-- TODO(image): mled-1-wiring.png, the MLED-1's WAGO connector with the 5V, data, and ground terminals labeled, and a strip's three wires going into them. -->
+![The MLED-1 case with arrows labeling its three wire holes: 5V at the top, IO13 (data) in the middle, and GND at the bottom](/assets/mled-1-case-labels.jpg)
 
-3\. Plug the MLED-1 back into power.
+!!! danger "Press lightly, and never lift"
+
+    The push buttons look like levers, but they only move down, and only a little. A light press with the tip of the screwdriver opens the clamp. Pressing hard or prying a push button up can break the connector.
+
+3\. For each wire, rest the tip of a small flathead screwdriver on the dimple in its push button and press down lightly. While you hold it down, push the wire all the way into its hole, then let go of the push button. Give the wire a gentle tug to check that it's held.
+
+<video src="/assets/mled-1-wire-led-strip.mp4" autoplay loop muted playsinline aria-label="A small screwdriver pressing lightly down on each push button on the MLED-1's WAGO connector in turn while the strip's power, data, and ground wires go into the matching holes: 5V at the top, IO13 in the middle, and GND at the bottom"></video>
+
+If a wire won't go in, don't press harder. Twist its strands together, line it up with the hole, and try again. To take a wire out, press the same push button lightly and pull the wire free.
+
+4\. Plug the MLED-1 back into power.
 
 The first 30 LEDs light up warm orange. That's WLED's starting look, and it tells you the wiring works.
 

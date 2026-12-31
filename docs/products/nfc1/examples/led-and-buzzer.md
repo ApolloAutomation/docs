@@ -20,7 +20,7 @@ These cues play while the NFC-1 reads tags and talks to phones.
 | --- | --- | --- | --- |
 | Tag scanned | One green flash | One short high beep | The NFC-1 read a tag or card. |
 | Phone detected | One purple flash | One short lower beep | You held a phone to the reader. Plays once per tap; a re-tap within about 5 seconds gives no new cue. Only plays when **Card Emulation** is off. |
-| Emulated tag read | One light blue (cyan) flash | Two quick high beeps | A phone read the link from [card emulation](../card-emulation/). |
+| Emulated tag read | One cyan flash | Two quick high beeps | A phone read the link from [card emulation](../card-emulation/). |
 
 A phone never counts as a tag. It doesn't change **Last Tag** or **Tag Present**, and it doesn't show up under **Settings → Tags**. Instead, **Phone Present** turns on while the phone is at the reader. See [Phones](../phones/) for more.
 
@@ -54,23 +54,23 @@ See [Write tags](../write-tags/) and [Clean and format tags](../clean-and-format
 
 The NFC-1 also uses the LED to show its connection and reader health. These colors always show at full brightness, even when **LED Feedback** is off or **Feedback Brightness** is turned down.
 
-After startup or a button tap, the LED first shows the connection color for 5 seconds, then a solid green or red to show whether the NFC reader works.
+Once you've scanned your first tag, the LED shows the connection color for 5 seconds each time the NFC-1 starts, then turns off. Tap the **boot** button, the one next to the USB-C port, to see the connection color again, followed by a solid green or red that shows whether the NFC reader works. Before your first tag, the NFC-1 goes straight to the green or red reader check when it starts.
 
 | LED | When | What it means |
 | --- | --- | --- |
-| Blue for 5 seconds | At startup (after you've scanned your first tag), or when you tap the button | Connected to Home Assistant |
-| Green for 5 seconds | At startup (after you've scanned your first tag), or when you tap the button | Connected to Wi-Fi, but not to Home Assistant |
-| Yellow for 5 seconds | At startup (after you've scanned your first tag), or when you tap the button | Not connected to Wi-Fi |
-| Blinking sky blue | Before Wi-Fi is set up | Waiting for you to set up Wi-Fi |
-| Blinking sky blue and red | Before Wi-Fi is set up | Waiting for Wi-Fi setup, and the NFC reader didn't start |
-| Solid green until you scan a tag (or start a write, clean, or format) | First start, or a few seconds after a button tap | The NFC reader is working |
-| Solid red | First start, or a few seconds after a button tap | The NFC reader didn't start. Stays on; contact support. |
+| Blue for 5 seconds | At startup (after you've scanned your first tag), or when you tap **boot** | Connected to Home Assistant |
+| Green for 5 seconds | At startup (after you've scanned your first tag), or when you tap **boot** | Connected to Wi-Fi, but not to Home Assistant |
+| Yellow for 5 seconds | At startup (after you've scanned your first tag), or when you tap **boot** | Not connected to Wi-Fi |
+| Blinking light blue | Before Wi-Fi is set up | Waiting for you to set up Wi-Fi |
+| Blinking light blue and red | Before Wi-Fi is set up | Waiting for Wi-Fi setup, and the NFC reader didn't start |
+| Solid green until you scan a tag (or start a write, clean, or format) | At startup (before you've scanned your first tag), or a few seconds after you tap **boot** | The NFC reader is working |
+| Solid red | At startup (before you've scanned your first tag), or a few seconds after you tap **boot** | The NFC reader didn't start. Stays on; contact support. |
 
 [Check the status light](../../setup/getting-started/#check-the-status-light) in the getting started guide walks through the first start in more detail.
 
-!!! warning "Hold the button only if you mean to reset"
+!!! warning "Hold boot only if you mean to factory reset"
 
-    A short tap on the button shows the status colors. Holding it for 10 seconds or longer factory resets the NFC-1.
+    A short tap on **boot** shows the status colors. Holding it for 10 seconds or longer, then letting go, factory resets the NFC-1. The **reset** button, farther from the USB-C port, only restarts it.
 
 ## Change the feedback settings
 
@@ -105,7 +105,7 @@ When **LED Feedback** is on, cue flashes and the armed pulse take over the LED. 
 
 3\. Scan a tag. The LED keeps your color, and the buzzer still beeps unless **Buzzer** is off.
 
-The status colors still show at startup and when you tap the button, because **LED Feedback** doesn't control them. A button tap replaces your color: the LED shows the status color, then the solid green reader check until you scan a tag, and then turns off. Turn **RGB Light** back on afterwards.
+The status colors still show at startup and when you tap **boot**, because **LED Feedback** doesn't control them. Tapping **boot** replaces your color: the LED shows the status color, then the solid green reader check until you scan a tag, and then turns off. Turn **RGB Light** back on afterwards.
 
 ## Play your own tune
 
@@ -138,9 +138,9 @@ See [Piezo buzzer](../../../general/piezo/) for more tunes to try.
 | No sounds when you scan a tag | Turn on **Buzzer** and raise **Volume** above 0%. |
 | Your own tune is silent | Raise **Volume** above 0%. The **Buzzer** switch doesn't affect it. |
 | No flashes when you scan a tag | Turn on **LED Feedback** and raise **Feedback Brightness**. |
-| No purple flash when a phone is held to the reader | **Card Emulation** is on. While it's on, you get the light blue flash when the phone reads the link instead. The flash also plays only once per tap; a re-tap within about 5 seconds gives no new cue. |
+| No purple flash when a phone is held to the reader | **Card Emulation** is on. While it's on, you get the cyan flash when the phone reads the link instead. The flash also plays only once per tap; a re-tap within about 5 seconds gives no new cue. |
 | The LED stays solid green | The NFC-1 is showing that the reader works. Scan any tag to turn it off. |
-| The LED is solid red, or blinks sky blue and red | The NFC reader didn't start. Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com. |
+| The LED is solid red, or blinks light blue and red | The NFC reader didn't start. Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com. |
 | Your RGB Light color keeps getting replaced | Turn off **LED Feedback** so cues stop using the LED. |
 | Red flashes right after you arm a task | The NFC-1 refused the task. Check **Last Operation** for the reason, for example a phone or unsupported card left on the reader, or an empty **Write URL**. |
 

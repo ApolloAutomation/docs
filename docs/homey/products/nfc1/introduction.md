@@ -38,7 +38,7 @@ The Apollo NFC-1 is an NFC reader, writer, and emulator that runs ESPHome. Add i
 | **Tag modes** | Read, Write, Clean, Format |
 | **Supported tags** | NTAG / MIFARE Ultralight and MIFARE Classic |
 | **Feedback** | RGB LED and buzzer, with adjustable brightness and volume |
-| **Button** | Tap it to show the connection status and recheck the NFC reader. Hold it for 10 seconds to factory reset. |
+| **Buttons** | Two, beside the USB-C port. **Boot**, next to the port: tap it to show the connection status, then a green (OK) or red (fault) light for the NFC reader. Hold it for 10 seconds, then let go, to factory reset (this erases Wi-Fi and settings; see [Reset Wi-Fi credentials](../troubleshooting/nfc1-reset-wi-fi-credentials/)). **Reset**, farther from the port: restarts the NFC-1. |
 | **Setup** | USB serial from the Apollo installer, plus a Wi-Fi fallback hotspot |
 | **Homey** | Apollo Automation app, version 2.5.0 and later |
 | **Firmware** | Open source ESPHome, with Stable and Beta channels and over-the-air updates. Source on [GitHub](https://github.com/ApolloAutomation/NFC-1). |
