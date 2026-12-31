@@ -27,9 +27,9 @@ If your NFC-1 is already in Home Assistant and you plan to set it up from scratc
 
 5\. Keep the page open until you see **Installation complete!**, then click **Next**.
 
-!!! warning "Unplug it if you used boot mode"
+!!! warning "Restart it if you used boot mode"
 
-    An NFC-1 in boot mode stays there after the flash. Unplug it and plug it back in so it starts the new firmware.
+    An NFC-1 in boot mode stays there after the flash. Unplug it and plug it back in, or press its **reset** button (the one farther from the USB-C port), so it starts the new firmware.
 
 6\. If the installer offers **Connect to Wi-Fi**, pick your **Network**, type the **Password**, and click **Connect**. Otherwise, set up Wi-Fi with the [getting started guide](../../setup/getting-started/#connect-to-your-network).
 

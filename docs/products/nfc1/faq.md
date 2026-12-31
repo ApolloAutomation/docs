@@ -88,7 +88,7 @@ Answers to common questions about the Apollo NFC-1, grouped by topic. Each answe
 
 13\. **Can I use the LED as a regular light?**
 
-* Yes. Turn off **LED Feedback**, then control **RGB Light** like any other light in Home Assistant. The NFC-1 still shows its status colors at start and when you tap the button. It has **Slow Pulse**, **Fast Pulse**, and **Armed Pulse** effects. See [Use the RGB light as a normal light](../examples/led-and-buzzer/#use-the-rgb-light-as-a-normal-light).
+* Yes. Turn off **LED Feedback**, then control **RGB Light** like any other light in Home Assistant. The NFC-1 still shows its status colors at start and when you tap the **boot** button. It has **Slow Pulse**, **Fast Pulse**, and **Armed Pulse** effects. See [Use the RGB light as a normal light](../examples/led-and-buzzer/#use-the-rgb-light-as-a-normal-light).
 
 14\. **Can I play my own sounds on the buzzer?**
 
@@ -110,7 +110,7 @@ Answers to common questions about the Apollo NFC-1, grouped by topic. Each answe
 
 18\. **Does Home Assistant ask for an encryption key?**
 
-* No. The NFC-1 firmware ships without an API encryption key, so you add it to Home Assistant with no key to type in. Home Assistant sets an encryption key for you when you add it. To add the NFC-1 to a different Home Assistant later, factory reset it first.
+* No. The NFC-1 firmware ships without an API encryption key, so you add it to Home Assistant with no key to type in. Home Assistant sets an encryption key for you when you add it. To add the NFC-1 to a different Home Assistant later, [factory reset it](../troubleshooting/nfc1-reset-wi-fi-credentials/) first. The **reset** button only restarts it.
 
 19\. **Does the NFC-1 have its own web page?**
 
@@ -147,13 +147,15 @@ Answers to common questions about the Apollo NFC-1, grouped by topic. Each answe
 | NXP PN7160 NFC controller (I²C address `0x28`) | SDA GPIO0, SCL GPIO1, IRQ GPIO22, VEN GPIO23, DWL_REQ GPIO21 |
 | RGB LED (WS2812) | GPIO5 |
 | Buzzer | GPIO6 |
-| Button | GPIO9 |
+| Boot button | GPIO9 |
 
 ## Troubleshooting
 
-26\. **What does the button do?**
+26\. **What do the buttons do?**
 
-* Tap it to show the connection color on the status light, then a green light if the NFC reader is working or red if it isn't. The green or red light stays on until you scan a tag. Hold it for 10 seconds to factory reset the NFC-1. See [Reset Wi-Fi credentials](../troubleshooting/nfc1-reset-wi-fi-credentials/).
+* The NFC-1 has two buttons beside its USB-C port. **Boot** is the one next to the port. Tap it to show the connection color on the status light, then a green light if the NFC reader is working or red if it isn't. The green or red light stays on until you scan a tag. Hold it for 10 seconds, then let go, to factory reset the NFC-1. See [Reset Wi-Fi credentials](../troubleshooting/nfc1-reset-wi-fi-credentials/).
+* **Reset**, farther from the port, restarts the NFC-1. It doesn't clear any settings.
+* Hold **boot** while you plug in the NFC-1 to put it in [boot mode](../troubleshooting/nfc1-boot-mode/) for a factory re-flash.
 
 27\. **What do the status light colors mean?**
 
@@ -161,7 +163,7 @@ Answers to common questions about the Apollo NFC-1, grouped by topic. Each answe
 
 28\. **My NFC-1 lights red. What's wrong?**
 
-* On the first start, or after you tap the button, solid red means the NFC reader didn't start, and the **NFC Reader** diagnostic entity shows it as disconnected. To run the check again, tap the button. If it stays red, reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
+* Before you've scanned your first tag, or after you tap the **boot** button, solid red means the NFC reader didn't start, and the **NFC Reader** diagnostic entity shows it as disconnected. To make the NFC-1 try the reader again, restart it: unplug it and plug it back in, or press its **reset** button. Tapping **boot** only shows the last result again. If it's still red after a restart, reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
 * Red flashes after a write, clean, or format mean the task failed. Check **Last Operation** for the reason. See [Check the result](../examples/read-and-write-tags/#check-the-result).
 
 29\. **My NFC-1 stopped reading tags. What do I check?**

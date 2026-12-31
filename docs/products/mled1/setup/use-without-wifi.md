@@ -48,9 +48,9 @@ The hotspot ships open so first setup is quick, which also means anyone in range
 
 !!! warning "Write the password down"
 
-    You need it every time you join the hotspot. If you forget it, hold the MLED-1's button for 5 to 10 seconds and let go. Until the MLED-1 restarts, the hotspot opens as **Apollo MLED-1 Hotspot** with no password, even if you renamed it. Join it and set a new password. If you changed **AP SSID**, type your own name back in at the same time, before you click **Save & Connect**. See [the button](../examples/button-and-factory-reset.md#get-back-in-with-the-hotspot).
+    You need it every time you join the hotspot. If you forget it, [reach the button](../examples/button-and-factory-reset.md#reach-the-button) inside the MLED-1's case, hold it for 5 to 10 seconds, and let go. Until the MLED-1 restarts, the hotspot opens as **Apollo MLED-1 Hotspot** with no password, even if you renamed it. Join it and set a new password. If you changed **AP SSID**, type your own name back in at the same time, before you click **Save & Connect**. See [the button](../examples/button-and-factory-reset.md#get-back-in-with-the-hotspot).
 
-The button trick works for anyone holding the MLED-1, so a password keeps out people in range of the hotspot, not people who can reach the board.
+The button trick works for anyone who can open the case, so a password keeps out people in range of the hotspot, not people who can reach the board.
 
 ## Good to know
 
@@ -60,7 +60,7 @@ The button trick works for anyone holding the MLED-1, so a password keeps out pe
 
 !!! success "Next step: save your favorite looks"
 
-    Without Wi-Fi, presets are the quickest way back to a look you like. Save a few and bring each one back with one tap, from the button, or at power-up.
+    Without Wi-Fi, presets are the quickest way back to a look you like. Save a few and bring each one back with one tap or at power-up.
 
     [Presets and playlists](../examples/presets-and-playlists.md){ .md-button .md-button--primary }
 

@@ -63,7 +63,7 @@ Pick the guide for what you want to do. Each one walks you through it step by st
 | **Phone detection** | Tells phones apart from tags, with a **Phone Present** sensor and a `phone_detected` event. |
 | **Supported tags** | Read, write, clean, and format NTAG / MIFARE Ultralight and MIFARE Classic 1K (default keys). Other NFC-A cards scan by UID only. NFC-B, NFC-F, and ISO 15693 (NFC-V) tags aren't detected. |
 | **Feedback** | RGB LED and buzzer, with adjustable brightness and volume. |
-| **Button** | Press it to show the connection status, then a green (OK) or red (fault) light for the NFC reader. Hold it for 10 seconds to factory reset (this erases Wi-Fi and settings; see [Reset Wi-Fi credentials](../troubleshooting/nfc1-reset-wi-fi-credentials/)). |
+| **Buttons** | Two, beside the USB-C port. **Boot**, next to the port: tap it to show the connection status, then a green (OK) or red (fault) light for the NFC reader. Hold it for 10 seconds, then let go, to factory reset (this erases Wi-Fi and settings; see [Reset Wi-Fi credentials](../troubleshooting/nfc1-reset-wi-fi-credentials/)). **Reset**, farther from the port: restarts the NFC-1. |
 | **Setup** | Set up Wi-Fi from your phone over Bluetooth or from a computer over USB (using Improv), or connect to the **Apollo NFC1 Hotspot** as a fallback. |
 | **Firmware** | Open source ESPHome, with Stable and Beta channels and over-the-air updates. Custom builds need ESPHome 2026.10.1 or newer. Source on [GitHub](https://github.com/ApolloAutomation/NFC-1). |
 

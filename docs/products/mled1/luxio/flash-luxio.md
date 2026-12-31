@@ -18,7 +18,7 @@ Luxio replaces WLED on the MLED-1. Here's what that means before you start:
 
 - **Your WLED setup doesn't carry over.** WLED's settings, presets, and playlists stay behind, and so does the WLED page. To keep a copy, open the MLED-1's WLED page, go to **Config → Security & Updates**, and use **Backup & Restore** before you flash.
 - **You add it again in your apps.** The WLED app, the WLED integration in Home Assistant, and the Apollo MLED-1 device in Homey's Apollo Automation app stop reaching the MLED-1. Luxio has its own apps, a Luxio app for Homey, and a Luxio integration for Home Assistant. [Use Luxio](../use-luxio/) shows how to add it again.
-- **The button stops controlling your strip.** On WLED, the button turns the strip on and off, brings the hotspot back, and factory resets the MLED-1. Under Luxio it still works for boot mode when you plug in USB.
+- **The button stops controlling your strip.** On WLED, the button inside the case turns the strip on and off, brings the hotspot back, and factory resets the MLED-1. Under Luxio it still works for boot mode when you plug in USB.
 - **Setup happens over USB.** Luxio Studio installs the firmware, puts the MLED-1 on your Wi-Fi, and sets up your strip over the same USB cable, so the **Apollo MLED-1 Hotspot** goes away.
 - **You can switch back anytime.** The Apollo installer puts WLED back in a few minutes. See [go back to WLED](../use-luxio/#go-back-to-wled).
 
@@ -122,15 +122,9 @@ If every LED follows along, your MLED-1 is running Luxio.
 
 ### The install stops with an error
 
-Click **Installation log** in the **Set up Luxio** window to see where it stopped. Then close the window, start the MLED-1 in boot mode, which makes it wait for new firmware, and flash again from step 3:
+Click **Installation log** in the **Set up Luxio** window to see where it stopped. Then close the window, put the MLED-1 in [boot mode](../../troubleshooting/boot-mode/), which makes it wait for new firmware, and flash again from step 3. You'll take the cover off to reach its **BOOT** button.
 
-1\. Unplug the MLED-1 from USB.
-
-2\. Press and hold the MLED-1's button.
-
-3\. While still holding the button, plug the USB cable back in, then let go.
-
-The same steps are in [update or reflash the MLED-1](../../troubleshooting/reflash/#if-the-installer-cant-connect). Once the install finishes, unplug the MLED-1 and plug it back in so it starts up normally, then click **Connect to Luxio**.
+Once the install finishes, unplug the MLED-1 and plug it back in so it starts up normally, then click **Connect to Luxio**.
 
 ### The strip stays dark, or only some LEDs light
 

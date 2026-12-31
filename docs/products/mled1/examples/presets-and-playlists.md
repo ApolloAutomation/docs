@@ -6,7 +6,7 @@ description: Save looks on your Apollo MLED-1 as presets, bring them back with o
 
 <span class="difficulty lvl-1">Difficulty: Level 1</span>
 
-A preset saves a whole look: colors, effect, palette, brightness, and segments. A playlist steps through several presets on a timer. Once you've saved a few, you can bring any of them back with one tap on the WLED page, from Home Assistant, from the button, or every time the MLED-1 powers up. By the end of this guide, you'll have a preset and a playlist saved on your Apollo MLED-1.
+A preset saves a whole look: colors, effect, palette, brightness, and segments. A playlist steps through several presets on a timer. Once you've saved a few, you can bring any of them back with one tap on the WLED page, from Home Assistant, or every time the MLED-1 powers up. By the end of this guide, you'll have a preset and a playlist saved on your Apollo MLED-1.
 
 !!! note "Before you start"
 
@@ -83,7 +83,7 @@ If you use Home Assistant, an automation is usually the easier place to schedule
 
 ## Put a preset on the button
 
-Under **Config → Time & Macros → Button Action Presets**, pick a preset for **Short press**, **Long press**, or **Double press** of the MLED-1's button, and click **Save**. Don't give all three the same preset, or the button can't open the hotspot or factory reset anymore. See [the button and factory reset](button-and-factory-reset.md).
+Under **Config → Time & Macros → Button Action Presets**, pick a preset for **Short press**, **Long press**, or **Double press** of the MLED-1's button, and click **Save**. The button sits inside the case, so you take the cover off to press it. Don't give all three the same preset, or the button can't open the hotspot or factory reset anymore. See [the button and factory reset](button-and-factory-reset.md).
 
 ## Back up your presets
 

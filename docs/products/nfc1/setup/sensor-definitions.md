@@ -24,7 +24,7 @@ Once your Apollo NFC-1 is in Home Assistant, its device page has controls, senso
     | **Clean Tag** | Arms a clean of the next tag you present, which removes the data on it so you can reuse it. |
     | **Format Tag** | Arms a format of the next tag you present. On NTAG and MIFARE Ultralight tags, format does the same as clean. On MIFARE Classic tags, it sets the tag up to hold NFC data. See [Clean and format tags](../../examples/clean-and-format-tags/). |
     | **Cancel Tag Operation** | Cancels an armed write, clean, or format and puts the NFC-1 back in **Read** mode. |
-    | **RGB Light** | The NFC-1's RGB LED, with **Slow Pulse**, **Fast Pulse**, and **Armed Pulse** effects. While **LED Feedback** is on, scans and tag tasks take over the LED. Turn off **LED Feedback** (on the **Configuration** card) to use it as a regular light. The startup status color and a short button tap still light the LED briefly even with **LED Feedback** off. See [What the LED and buzzer mean](../../examples/led-and-buzzer/). |
+    | **RGB Light** | The NFC-1's RGB LED, with **Slow Pulse**, **Fast Pulse**, and **Armed Pulse** effects. While **LED Feedback** is on, scans and tag tasks take over the LED. Turn off **LED Feedback** (on the **Configuration** card) to use it as a regular light. The startup status color and a tap of the **boot** button still light the LED even with **LED Feedback** off, and after a tap the reader check stays lit until you scan a tag. See [What the LED and buzzer mean](../../examples/led-and-buzzer/). |
     | **NFC Event** | Sends an event to Home Assistant for each tag scan, tag removal, phone tap, emulated read, and step of a tag task. Use it as a trigger in automations. See [NFC Event types](../../examples/read-and-write-tags/#nfc-event-types) and [Automations and actions](../../examples/automations-and-actions/). |
 
 === "Sensors"
@@ -81,7 +81,7 @@ Once your Apollo NFC-1 is in Home Assistant, its device page has controls, senso
     | **Loop Time** | How long the device's main loop takes to run, updated every 60 seconds. Disabled by default. |
     | **Restart** | Restarts the device. Helpful for troubleshooting or refreshing the connection. |
     | **Restart (Safe Mode)** | Restarts into safe mode for 5 minutes. The NFC-1 connects to Wi-Fi but skips its normal features, so you can install firmware over the network if a bad update keeps it from starting. Disabled by default. |
-    | **Factory Reset** | Erases settings and Wi-Fi details and returns the device to its firmware defaults. Disabled by default. Holding the NFC-1's button for 10 seconds and then letting go does the same (don't hold it while plugging in, which starts boot mode). See [Reset Wi-Fi credentials](../../troubleshooting/nfc1-reset-wi-fi-credentials/). |
+    | **Factory Reset** | Erases settings and Wi-Fi details and returns the device to its firmware defaults. Disabled by default. Holding the NFC-1's **boot** button (the one next to the USB-C port) for 10 seconds and then letting go does the same (don't hold it while plugging in, which starts boot mode). See [Reset Wi-Fi credentials](../../troubleshooting/nfc1-reset-wi-fi-credentials/). |
 
 !!! success "Next step: put your NFC-1 to work"
 

@@ -34,7 +34,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 | **Connectivity** | Wi-Fi |
 | **Setup** | Improv over USB serial from the Apollo installer, plus the open **Apollo MLED-1 Hotspot** at `4.3.2.1` |
 | **Status LED** | None. The board stays dark until your strip lights up. |
-| **Button** | On and off, random color, setup hotspot, and factory reset. See [the button](examples/button-and-factory-reset.md). |
+| **Button** | **BOOT**, on the circuit board inside the case, next to the USB-C port. Take the cover off to reach it. Used for boot mode, and by WLED for on and off, random color, setup hotspot, and factory reset. See [the button](examples/button-and-factory-reset.md). |
 | **Default strip setup** | 30 **WS281x RGB** LEDs, **GRB** color order. Change it to match your strip in [set up your LED strip](setup/led-strip.md). |
 | **Home Assistant** | WLED integration. See [Home Assistant](examples/home-assistant.md). |
 | **Homey** | Apollo Automation app, version 2.5.0 and later |

@@ -40,7 +40,7 @@ With card emulation on, your Apollo NFC-1 acts like an NFC tag. Tap a phone on i
 
 5\. Unlock a phone, check that NFC is on in its settings, and hold the back of the phone flat on the NFC-1.
 
-When the phone reads the link, the LED flashes cyan (light blue) and the buzzer beeps twice (if **LED Feedback** and **Buzzer** are on), and **Last Operation** shows **Emulated tag read by phone**. The phone opens your link.
+When the phone reads the link, the LED flashes cyan and the buzzer beeps twice (if **LED Feedback** and **Buzzer** are on), and **Last Operation** shows **Emulated tag read by phone**. The phone opens your link.
 
 **Card Emulation** stays on after a restart, so you only set it up once.
 
@@ -100,7 +100,7 @@ Each time a phone reads the whole link, the NFC-1 gives you feedback:
 
 | Where | What you see |
 | --- | --- |
-| LED | One cyan (light blue) flash |
+| LED | One cyan flash |
 | Buzzer | Two quick high beeps |
 | **Last Operation** | **Emulated tag read by phone** |
 | **NFC Event** | Shows the event type `emulated_tag_scanned` |

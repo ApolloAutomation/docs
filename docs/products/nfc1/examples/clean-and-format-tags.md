@@ -24,7 +24,7 @@ What each option does depends on the type of tag.
 
 Mifare Classic cards use passwords called keys to protect their data. On each sector it can unlock, **Clean** sets them back to the factory passwords that other systems expect. Cards formatted by the NFC-1 keep the default key, so **Clean** fully erases them. See [supported tags](../../additional-info/supported-tags/#mifare-classic) for which keys the NFC-1 can unlock.
 
-On NTAG and Ultralight tags, the two buttons do exactly the same thing, so pick either one.
+On NTAG and Ultralight tags, **Clean** and **Format** do exactly the same thing, so pick either one.
 
 On Mifare Classic cards, they are different. **Clean** returns the card to the state it left the factory in, which is what another access or door system expects. **Format** sets the card up to hold NFC data, such as a URL or a Home Assistant tag.
 
