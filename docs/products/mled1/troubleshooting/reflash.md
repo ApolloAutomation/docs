@@ -51,19 +51,9 @@ If you kept your settings, the MLED-1 rejoins your Wi-Fi and Home Assistant on i
 
 ### If the installer can't connect
 
-If no serial port shows up, or the installer stops with an error while connecting, first try a different USB cable, since many only carry power. If that doesn't help, start the MLED-1 in boot mode, which makes it wait for new firmware:
+If no serial port shows up, or the installer stops with an error while connecting, first try a different USB cable, since many only carry power. If that doesn't help, put the MLED-1 in [boot mode](../boot-mode/), which makes it wait for new firmware. You'll take the cover off to reach its **BOOT** button. Then click **Connect & Install** again and pick the serial port.
 
-1\. Unplug the MLED-1 from USB.
-
-2\. Press and hold the MLED-1's button.
-
-3\. While still holding the button, plug the USB cable back in, then let go.
-
-4\. Click **Connect & Install** again and pick the serial port.
-
-<!-- TODO(video): mled-1-boot-mode.mp4, a hand holding the MLED-1's button while plugging in the USB-C cable, then letting go. Needs hardware; confirm on a real MLED-1 that this starts download mode before publishing. -->
-
-The MLED-1 stays in boot mode until it restarts, so unplug it and plug it back in once the installer shows **Installation complete!**.
+The MLED-1 stays in boot mode until it restarts, so unplug it and plug it back in once the installer shows **Installation complete!**. Then put the cover back on with [the reassembly steps](../teardown/#reassembly).
 
 ### Go back to WLED after Luxio
 

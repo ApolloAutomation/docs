@@ -109,7 +109,7 @@ Here's a quick reference. The [LED and buzzer guide](../led-and-buzzer/) covers 
 | --- | --- | --- |
 | One green flash | One short beep | A tag was scanned. |
 | One purple flash | One lower beep | A phone was detected (only when **Card Emulation** is off). |
-| One light blue flash | Two quick beeps | A phone read the emulated tag. |
+| One cyan flash | Two quick beeps | A phone read the emulated tag. |
 | Pulsing blue, orange, or magenta | Two rising beeps | A write (blue), clean (orange), or format (magenta) is armed and waiting for a tag. |
 | Two green flashes | Three quick rising beeps | The task ran. For a write, this plays before the NFC-1 checks the tag, so look at **Last Operation** for **Write verified**. For clean and format, it means the check passed. |
 | Three red flashes | Two slow, low falling beeps | The task failed or was refused. |

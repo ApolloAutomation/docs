@@ -16,9 +16,23 @@ This guide takes your Apollo MLED-1 from the box to a working light in Homey: yo
 
     The MLED-1 is rated for 5V and 3A. Connect a 5V addressable LED strip, and unplug the MLED-1 before you connect or move any wires.
 
+The MLED-1's WAGO connector has a small push button and a wire hole for each of your strip's three wires. You'll need a small flathead screwdriver to press the push buttons.
+
+!!! danger "Press lightly, and never lift"
+
+    The push buttons look like levers, but they only move down, and only a little. A light press with the tip of the screwdriver opens the clamp. Pressing hard or prying a push button up can break the connector.
+
 1\. Find your strip's three wires: power (5V), data, and ground.
 
-2\. Insert each wire into its matching terminal on the MLED-1's WAGO connector.
+2\. Match each wire to its hole. The case marks them **5V**, **IO13** (data), and **GND**, and the holes sit in the slot beside the push buttons.
+
+![The MLED-1 case with arrows labeling its three wire holes: 5V at the top, IO13 (data) in the middle, and GND at the bottom](/assets/mled-1-case-labels.jpg)
+
+3\. For each wire, rest the tip of the screwdriver on the dimple in its push button and press down lightly. While you hold it down, push the wire all the way into its hole, then let go of the push button. Give the wire a gentle tug to check that it's held.
+
+<video src="/assets/mled-1-wire-led-strip.mp4" autoplay loop muted playsinline aria-label="A small screwdriver pressing lightly down on each push button on the MLED-1's WAGO connector in turn while the strip's power, data, and ground wires go into the matching holes: 5V at the top, IO13 in the middle, and GND at the bottom"></video>
+
+If a wire won't go in, don't press harder. Twist its strands together, line it up with the hole, and try again. To take a wire out, press the same push button lightly and pull the wire free.
 
 The MLED-1 drives the strip's data line from GPIO 13, and the firmware already has that set, so there's no pin to choose later.
 

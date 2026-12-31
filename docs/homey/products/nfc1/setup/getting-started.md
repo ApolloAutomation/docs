@@ -12,7 +12,7 @@ This guide takes your Apollo NFC-1 from the box to a working tag reader in Homey
 
 ## Connect to your network
 
-There are two ways to get your NFC-1 on Wi-Fi. Pick whichever suits you, you only need to do one.
+There are two ways to get your NFC-1 on Wi-Fi. Pick whichever suits you; you only need to do one.
 
 - **USB** uses the Apollo installer in your browser. It also installs the latest firmware, so it's the way to go if you want to reflash the NFC-1.
 - **Hotspot** works on any phone or computer. The NFC-1 broadcasts its own Wi-Fi network, you join it, then enter your Wi-Fi details.

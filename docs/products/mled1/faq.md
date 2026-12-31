@@ -58,7 +58,7 @@ They stay **Unavailable** until you save a preset (or playlist) on the MLED-1. S
 
 ## What does the button do?
 
-A short press turns the strip on or off. Holding it for 5 to 10 seconds and letting go opens the setup hotspot, and holding it for more than 10 seconds factory resets the MLED-1. See [the button and factory reset](examples/button-and-factory-reset.md).
+The button is tiny and sits inside the case, so you take the cover off to reach it. A short press turns the strip on or off. Holding it for 5 to 10 seconds and letting go opens the setup hotspot, and holding it for more than 10 seconds factory resets the MLED-1. See [the button and factory reset](examples/button-and-factory-reset.md).
 
 ## How do I find the MLED-1 on my network?
 
@@ -67,6 +67,10 @@ Its hostname is `wled-` followed by the last six characters of its MAC address, 
 ## How do I update the firmware?
 
 Use the [Apollo installer](https://install.apolloautomation.com/#/mled-1) over USB, or upload Apollo's update file from the MLED-1's WLED page over Wi-Fi. Both keep your settings, and so does the **Firmware** update in Home Assistant. From firmware 16.0.2, the **Auto update** button on WLED's update page works too. See [update or reflash the MLED-1](troubleshooting/reflash.md).
+
+## The installer can't find my MLED-1. What do I do?
+
+Try a different USB cable first, since many cables only carry power, and close any other browser tab or app that's connected to the MLED-1. If no serial port shows up, put the MLED-1 in [boot mode](troubleshooting/boot-mode.md) and try again.
 
 ## Can I put stock WLED on the MLED-1?
 
@@ -82,9 +86,9 @@ Luxio is a third-party project, so help with Luxio comes from the [Luxio project
 
 You have three options:
 
-- **With the button:** hold it for more than 10 seconds, then let go.
 - **From the WLED page:** open **Config → Security & Updates**, tick **Factory reset**, and save.
-- **Over USB:** reflash it with **Erase device** ticked, following [update or reflash the MLED-1](troubleshooting/reflash.md).
+- **Over USB:** reflash it with **Erase device** ticked, following [update or reflash the MLED-1](troubleshooting/reflash.md). This also installs fresh firmware.
+- **With the button:** take the cover off to reach it, hold it for more than 10 seconds, then let go.
 
 Each one erases all settings and presets, and the MLED-1 brings back **Apollo MLED-1 Hotspot** so you can set it up again. See [the button and factory reset](examples/button-and-factory-reset.md#factory-reset).
 

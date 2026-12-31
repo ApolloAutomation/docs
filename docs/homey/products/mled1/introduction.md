@@ -34,6 +34,7 @@ The Apollo MLED-1 is a mini LED controller for addressable LED strips. It runs A
 | **Connectivity** | Wi-Fi |
 | **Setup** | Improv over USB serial from the Apollo installer, plus the open **Apollo MLED-1 Hotspot** at `4.3.2.1` |
 | **Status LED** | None. The board stays dark until your strip lights up. |
+| **Button** | **BOOT**, on the circuit board inside the case, next to the USB-C port. Take the cover off to reach it. Hold it while you plug in to put the MLED-1 in [boot mode](../troubleshooting/boot-mode/). |
 | **Homey** | Apollo Automation app, version 2.5.0 and later |
 | **Firmware** | Apollo's build of WLED, open source under the EUPL-1.2. Source on [GitHub](https://github.com/ApolloAutomation/MLED-1). |
 | **Other firmware** | [Luxio](https://luxio.lighting/), with Data Pin 13. See [flash Luxio on your MLED-1](../luxio/flash-luxio/). |

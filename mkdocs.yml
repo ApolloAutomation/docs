@@ -597,7 +597,9 @@ nav:
           - Troubleshooting:
             - Common Problems: products/mled1/troubleshooting/common-problems.md
             - Update or Reflash: products/mled1/troubleshooting/reflash.md
+            - MLED-1 Boot Mode: products/mled1/troubleshooting/boot-mode.md
             - Find IP Address and Hostname: products/mled1/troubleshooting/find-ip-address-and-hostname.md
+            - Teardown and Reassembly Of MLED-1: products/mled1/troubleshooting/teardown.md
       - mmWave Sensors:
           - MSR-1:
               - Introduction: products/msr1/introduction.md
@@ -738,6 +740,7 @@ nav:
             - NFC-1 Boot Mode: products/nfc1/troubleshooting/nfc1-boot-mode.md
             - Factory Re-Flash NFC-1: products/nfc1/troubleshooting/nfc1-reflash.md
             - Reset Wi-Fi Credentials: products/nfc1/troubleshooting/nfc1-reset-wi-fi-credentials.md
+            - Teardown and Reassembly Of NFC-1: products/nfc1/troubleshooting/nfc1-teardown.md
       - Plant Sensors:
           - PLT-1:
               - Introduction: products/plt1/introduction.md
@@ -957,7 +960,9 @@ nav:
             - Use Luxio: homey/products/mled1/luxio/use-luxio.md
           - Troubleshooting:
             - Update or Reflash: homey/products/mled1/troubleshooting/reflash.md
+            - MLED-1 Boot Mode: homey/products/mled1/troubleshooting/boot-mode.md
             - Find IP Address and Hostname: homey/products/mled1/troubleshooting/find-ip-address-and-hostname.md
+            - Teardown and Reassembly Of MLED-1: homey/products/mled1/troubleshooting/teardown.md
       - mmWave Sensors:
           - MSR-2:
               - Introduction: homey/products/msr2/introduction.md
@@ -1039,6 +1044,7 @@ nav:
             - NFC-1 Boot Mode: homey/products/nfc1/troubleshooting/nfc1-boot-mode.md
             - Factory Re-Flash NFC-1: homey/products/nfc1/troubleshooting/nfc1-reflash.md
             - Reset Wi-Fi Credentials: homey/products/nfc1/troubleshooting/nfc1-reset-wi-fi-credentials.md
+            - Teardown and Reassembly Of NFC-1: homey/products/nfc1/troubleshooting/nfc1-teardown.md
       - Plant Sensors:
           - PLT-1:
               - Introduction: homey/products/plt1/introduction.md

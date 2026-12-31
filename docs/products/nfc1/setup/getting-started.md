@@ -8,7 +8,7 @@ This guide takes your Apollo NFC-1 from the box to a working tag reader in Home 
 
 ## Connect to your network
 
-There are three ways to get your NFC-1 on Wi-Fi. Pick whichever suits you, you only need to do one.
+There are three ways to get your NFC-1 on Wi-Fi. Pick whichever suits you; you only need to do one.
 
 - **Improv via BLE** sets the NFC-1 up over Bluetooth straight from Home Assistant. It needs Bluetooth on your Home Assistant host or an ESP32 Bluetooth proxy.
 - **USB** uses the Apollo installer in your browser. It also installs the latest firmware, so it's the way to go if you want to reflash the NFC-1.
@@ -93,6 +93,8 @@ The first time your NFC-1 starts, and again after a factory reset, its LED check
 
 3\. Once the NFC-1 is on your Wi-Fi, the LED lights solid green again and stays on until you scan your first tag.
 
+<video src="/assets/nfc-1-first-start-led.mp4" autoplay loop muted playsinline aria-label="The NFC-1's status light shining through the Apollo logo on its cover, with step captions: green when the NFC reader started, blinking light blue while it waits for Wi-Fi, then green again once it's on Wi-Fi"></video>
+
 !!! warning "Red means the NFC reader didn't start"
 
     If the LED lights red, or blinks between light blue and red, the NFC reader didn't start. The **NFC Reader** diagnostic entity on the device page shows the same thing. Reach out on [Discord](https://link.apolloautomation.com/discord) or at support@apolloautomation.com so we can help.
@@ -109,7 +111,7 @@ Once you've scanned a tag, the LED shows how the NFC-1 is connected for 5 second
 
 !!! tip "Check it again any time"
 
-    Tap the NFC-1's button to show the connection color again. A few seconds later the LED lights green if the NFC reader is working, or red if it isn't, and stays on until you scan a tag.
+    Tap the NFC-1's **boot** button, the one next to the USB-C port, to show the connection color again. A few seconds later the LED lights green if the NFC reader is working, or red if it isn't, and stays on until you scan a tag.
 
 ## Scan your first tag
 
@@ -127,4 +129,4 @@ Home Assistant also lists the tag under **Settings → Tags**, so you can name i
 
     Your NFC-1 is reading tags. Next, run an automation from a tap, write your own tags, and turn on card emulation.
 
-    [Read and write tags](../../examples/read-and-write-tags/){ .md-button .md-button--primary }
+    [Everything your NFC-1 can do](../../examples/read-and-write-tags/){ .md-button .md-button--primary }

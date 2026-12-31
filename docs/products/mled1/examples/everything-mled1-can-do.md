@@ -35,6 +35,8 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 | [Update or reflash](../troubleshooting/reflash.md) | Install the latest firmware over Wi-Fi or USB. |
 | [Common problems](../troubleshooting/common-problems.md) | Fix wrong colors, a dim strip, or a missing hotspot. |
 | [Find the IP address and hostname](../troubleshooting/find-ip-address-and-hostname.md) | Find the MLED-1 on your network. |
+| [Boot mode](../troubleshooting/boot-mode.md) | Put the MLED-1 in boot mode when the installer can't connect. |
+| [Teardown and reassembly](../troubleshooting/teardown.md) | Open the case to reach the circuit board, and put it back together. |
 | [Flash Luxio](../luxio/flash-luxio.md) | Swap WLED for Luxio, open source firmware with its own apps, from your browser. |
 | [Use Luxio](../luxio/use-luxio.md) | Control Luxio from its apps, Homey, Home Assistant, or Matter, and go back to WLED. |
 
@@ -54,7 +56,7 @@ Most of what you'll do happens on the MLED-1's own WLED page. Open it in any bro
 | Blink the strip when a door opens | [Home Assistant alerts](home-assistant-alerts.md) |
 | Know why **Preset** and **Playlist** show **Unavailable** in Home Assistant | [Home Assistant](home-assistant.md#the-entities) |
 | Control the strip from my phone without Home Assistant | [WLED app](wled-app.md) |
-| Turn the strip on or off without a phone | [Button and factory reset](button-and-factory-reset.md) or a [WizMote remote](../addons/wizmote-remote.md) |
+| Turn the strip on or off without a phone | [WizMote remote](../addons/wizmote-remote.md) |
 | Use the strip somewhere with no Wi-Fi | [Use without Wi-Fi](../setup/use-without-wifi.md) |
 | Erase everything and start over | [Button and factory reset](button-and-factory-reset.md#factory-reset) |
 | Make two strips match | [Sync WLED devices](sync-wled-devices.md) |
