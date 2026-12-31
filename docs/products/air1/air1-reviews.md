@@ -16,3 +16,5 @@ description: YouTuber reviews and feedback about the AIR-1 sensor from Apollo Au
 ## [MostlyChris AIR-1 review](https://youtu.be/1-lTbOyfvVI?si=NfIgSMSN-f6aNeah)
 
 ## [Michael Leen AIR-1 review](https://youtu.be/zdvcg1i6fGU?si=4wqaDjEBiA5qfH8q)
+
+## [DomotikPro AIR-1 review (in Italian)](https://domotikpro.it/guida/apollo-air-1-qualita-aria-home-assistant-recensione)
